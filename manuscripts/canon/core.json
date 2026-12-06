@@ -224,6 +224,14 @@
       {
         "name": "Captain Black Beard",
         "detail": "His brotherly fellow energy-pirate captain from Caramel Cove—who sails The Blue Pearl across Charging Harbors while trading holo-calls, tea toasts, and Golden Whale lore with Starbeard."
+      },
+      {
+        "name": "Warden Valen",
+        "detail": "Steadfast co-founder of the Winged-Heart Sanctuary—horse-meadow guide, star-sailor, and champion of Young Warriors."
+      },
+      {
+        "name": "Clara Quill",
+        "detail": "Radiant storyteller, coach, and keeper of the Winged-Heart Sanctuary’s twilight lantern circles."
       }
     ],
     "sources": [
@@ -963,6 +971,14 @@
       {
         "name": "Noodle",
         "detail": "Happy recipient of Noodle's giant, velvety Great Dane lean-ins."
+      },
+      {
+        "name": "Clara Quill",
+        "detail": "Close partner in hosting warm 'Rise & Reclaim' lantern circles and welcoming communities."
+      },
+      {
+        "name": "Warden Valen",
+        "detail": "Trusted servant-leader and sanctuary co-founder supporting explorers across every horizon."
       }
     ],
     "sources": [
@@ -1949,6 +1965,239 @@
         "Always keep Captain Black Beard's short tousled dark hair, sculpted full beard, expressive eyebrows, and warm infectious grin consistent between comic and storybook appearances.",
         "Include his gold anchor pendant on a leather cord inside his open burgundy shirt collar, his midnight-navy gold-braided coat, and his brass tea mug for cozy moments.",
         "Keep his ship The Blue Pearl gleaming metallic electric-blue with falcon-wing doors and its iconic roof trunk and pennant."
+      ]
+    }
+  },
+  {
+    "id": "warden-valen",
+    "name": "Warden Valen",
+    "aliases": [
+      "Valen",
+      "Captain Valen"
+    ],
+    "kind": "person",
+    "role": "Keeper of the Winged-Heart Sanctuary, horse-meadow guide & star-sailor",
+    "summary": "A steady hand on a gentle horse’s neck, a calm breath before the wind shifts, and a servant’s heart that reminds every young explorer how brave they already are.",
+    "appearance": "A broad-shouldered, deeply welcoming guardian with salt-and-pepper hair styled upward in a textured quiff, a neatly trimmed silver-and-charcoal goatee, warm laughing dark eyes (occasionally wearing dark rectangular glasses outdoors), a quilted midnight-slate vest pinned with a small winged silver heart-flame medallion over a pale sky-blue rolled-sleeve shirt, utility belt, and sturdy riding boots.",
+    "image": "assets/characters/warden-valen.png",
+    "imageAlt": "Warden Valen smiles warmly in his twilight sanctuary meadow wearing his quilted guardian vest and winged heart-flame medallion, resting a gentle hand on a star-dappled horse beside a lantern-lit sailboat cove.",
+    "imagePosition": "56% 30%",
+    "storyIds": [],
+    "newHorizons": true,
+    "established": [
+      "Introduced in New Horizons studio canon as the steadfast co-founder of the Winged-Heart Sanctuary—a safe harbor of gentle star-horses, wooden wind-skiffs, calm breathwork, and Young Warrior mentorship."
+    ],
+    "backstory": [
+      "After years answering distant calls for help across stormy skies, Warden Valen built the Winged-Heart Sanctuary beside a quiet cove so weary guardians, teachers, and young adventurers would always have a place to catch their breath and remember their own strength.",
+      "Valen teaches servant leadership by example: he never rushes a nervous foal or a quiet child. Whether steering a wooden skiff across calm starlit water, guiding a steady breath when the sea turns choppy, or kneeling beside a hearth-lantern to listen, Valen believes true courage begins with kindness."
+    ],
+    "relationships": [
+      {
+        "name": "Clara Quill",
+        "detail": "His radiant partner and co-founder of the Winged-Heart Sanctuary, pairing his calm harbor strength with her art and lantern story circles."
+      },
+      {
+        "name": "Starbeard",
+        "detail": "Kindred guardian and fellow captain who brings his crew to the sanctuary cove to rest, sail, and share encouragement."
+      },
+      {
+        "name": "Starblaze",
+        "detail": "Trusted collaborator in building welcoming bridges for families and guardians across the galaxy."
+      },
+      {
+        "name": "Uncle Tio",
+        "detail": "Enthusiastic friend who wears the winged heart-flame spirit proudly and brings big hugs to every sanctuary gathering."
+      },
+      {
+        "name": "Uni",
+        "detail": "Delights in visiting Valen's gentle star-dappled horses in the twilight meadow."
+      },
+      {
+        "name": "Deacon",
+        "detail": "Fellow keeper of steady peace, listening hearts, and warm lantern-light."
+      }
+    ],
+    "sources": [],
+    "notes": [
+      "New Horizons studio lore: Warden Valen's winged silver heart-flame clasp is a pure storybook emblem of servant leadership and gentle strength."
+    ],
+    "production": {
+      "summary": "Ground Warden Valen in approachable servant-leader warmth—salt-and-pepper upward quiff, silver-trimmed goatee, quilted midnight-slate guardian vest, rolled sky-blue sleeves, and winged silver heart-flame chest medallion.",
+      "palette": [
+        {
+          "name": "Sanctuary Slate Navy",
+          "hex": "#21324A",
+          "usage": "Quilted guardian vest & twilight cove sky"
+        },
+        {
+          "name": "Quiff Silver Pewter",
+          "hex": "#B9C0C9",
+          "usage": "Salt-and-pepper hair streaks, goatee & winged crest"
+        },
+        {
+          "name": "Heart-Flame Crimson",
+          "hex": "#B52B2B",
+          "usage": "Center of the winged heart-flame medallion"
+        },
+        {
+          "name": "Hearth Lantern Amber",
+          "hex": "#E8A845",
+          "usage": "Inner flame, fence lanterns & calm breathwork glow"
+        },
+        {
+          "name": "Harbor Sky Chambray",
+          "hex": "#A9C5D9",
+          "usage": "Rolled-sleeve collared shirt"
+        },
+        {
+          "name": "Meadow Saddle Brown",
+          "hex": "#6E462B",
+          "usage": "Leather belt, sturdy riding boots & chestnut horse"
+        }
+      ],
+      "sheets": [
+        {
+          "stage": "Pencil Sheet",
+          "title": "Turnaround, Expressions, Horse & Sailing Poses",
+          "caption": "Three-angle full-body turnaround, four expressive headshots (joyful smile, attentive listening, serene breathwork, outdoor dark-framed glasses), guiding a calm horse, and steering a wooden sailboat.",
+          "src": "assets/studio/warden-valen/pencil-sheet.png",
+          "alt": "Penciled animator model sheet of Warden Valen showing three-angle turnaround, four expressions including breathwork calm and rectangular glasses, guiding a horse, and sailing a wooden boat."
+        },
+        {
+          "stage": "Rough Study",
+          "title": "Ink & Watercolor Meadow Breathwork & Young Warriors Study",
+          "caption": "Loose sepia-ink and watercolor studies showing Warden Valen standing calmly with a dappled horse amid golden wind-ribbons and kneeling beside a hearth-lantern to welcome young explorers.",
+          "src": "assets/studio/warden-valen/watercolor-study.png",
+          "alt": "Loose sepia ink and watercolor concept study of Warden Valen standing peacefully with a dappled horse and kneeling beside a glowing lantern greeting young explorers."
+        },
+        {
+          "stage": "Polished Art",
+          "title": "Canonical Portrait — Twilight Horse Meadow & Sailboat Cove",
+          "caption": "Finished storybook portrait establishing Warden Valen's exact colors, winged silver heart-flame medallion, gentle star-dappled horse, and lantern-lit sailboat harbor.",
+          "src": "assets/studio/warden-valen/polished-portrait.png",
+          "alt": "Polished storybook portrait of Warden Valen smiling beside a star-dappled chestnut horse with lantern-lit sailboats in a starry cove behind them."
+        }
+      ],
+      "guardrails": [
+        "Keep Warden Valen's salt-and-pepper upward-styled quiff and silver-and-charcoal goatee consistent across every pose.",
+        "His winged silver heart-flame chest medallion is always purely symbolic (no text on the emblem).",
+        "He may wear dark rectangular glasses in casual outdoor scenes while keeping his warm, open-eyed grin."
+      ]
+    }
+  },
+  {
+    "id": "clara-quill",
+    "name": "Clara Quill",
+    "aliases": [
+      "Clara",
+      "Coach Clara"
+    ],
+    "kind": "person",
+    "role": "Story-chronicler, art-weaver & guide of the Rise & Reclaim lantern circles",
+    "summary": "A bright cobalt coat, a glowing storyteller’s quill, and a twilight lantern circle where every voice—young or weary—learns to paint its story back into light.",
+    "appearance": "A radiant, slender, approachable storyteller and coach with long dark espresso-brown hair falling past her shoulders in soft waves with warm caramel highlights, bright dark brown eyes, thin silver hoop earrings, a vibrant royal cobalt-blue tailored explorer's tunic embroidered with golden constellations and tiny musical notes, a delicate winged silver heart-flame brooch at her collar, woven bracelets, a leather journal satchel, and comfortable lace-up boots.",
+    "image": "assets/characters/clara-quill.png",
+    "imageAlt": "Clara Quill smiles radiantly in her royal cobalt-blue star-and-music embroidered tunic inside a lantern-lit pavilion holding a glowing quill and art journal overlooking grazing horses and a starry cove.",
+    "imagePosition": "56% 32%",
+    "storyIds": [],
+    "newHorizons": true,
+    "established": [
+      "Introduced in New Horizons studio canon as co-founder of the Winged-Heart Sanctuary—a gifted educator, coach, chronicler, and art-weaver who hosts the 'Rise & Reclaim' twilight lantern circles."
+    ],
+    "backstory": [
+      "Clara Quill spent years as both a watchful truth-chronicler and a joyful teacher of art, music, and teamwork before helping Warden Valen build the Winged-Heart Sanctuary. She noticed that the heaviest worries grow lighter the moment someone has a safe circle, a paintbrush, a steady breath, and a friend who truly listens.",
+      "At dusk, Clara lights floating amber paper lanterns in the timber sanctuary pavilion and invites children and grown-ups alike to paint swirling ribbons of color, fold new pages into their journals, and reclaim the bright chapters ahead."
+    ],
+    "relationships": [
+      {
+        "name": "Warden Valen",
+        "detail": "Her steadfast partner and co-founder of the Winged-Heart Sanctuary."
+      },
+      {
+        "name": "Starblaze",
+        "detail": "Close ally and fellow champion of warm, honest connection circles and community resilience."
+      },
+      {
+        "name": "Starbeard",
+        "detail": "Fellow storyteller who swaps adventure tales and encouragement whenever the crew docks at the sanctuary."
+      },
+      {
+        "name": "Juliet",
+        "detail": "Delights in Clara's glowing art easel, music ribbons, and starry storybooks."
+      },
+      {
+        "name": "Hana",
+        "detail": "Kindred young artist who loves sharing sketches and glowing paper cranes in Clara's studio pavilion."
+      },
+      {
+        "name": "Teacher Mira",
+        "detail": "Shares Clara's deep love for creative classrooms where every learner blossoms at their own pace."
+      }
+    ],
+    "sources": [],
+    "notes": [
+      "New Horizons studio lore: Clara Quill weaves art, music, coaching, and storytelling into the shared Winged-Heart Sanctuary."
+    ],
+    "production": {
+      "summary": "Keep Clara Quill luminous, energetic, and welcoming—long espresso-brown caramel-highlighted waves, vibrant royal cobalt-blue constellation-and-music tunic, winged silver heart-flame collar brooch, and glowing storyteller's quill.",
+      "palette": [
+        {
+          "name": "Quill Royal Cobalt",
+          "hex": "#1B56B5",
+          "usage": "Tailored explorer's tunic with constellation & musical-note piping"
+        },
+        {
+          "name": "Espresso Caramel Wave",
+          "hex": "#3C261A",
+          "usage": "Long center-parted wavy dark brown hair with caramel highlights"
+        },
+        {
+          "name": "Lantern Circle Amber",
+          "hex": "#F4B44B",
+          "usage": "Floating paper lanterns, musical sparkles & warm pavilion glow"
+        },
+        {
+          "name": "Heart-Flame Crimson",
+          "hex": "#C23232",
+          "usage": "Center flame inside her winged silver collar brooch"
+        },
+        {
+          "name": "Parchment Ivory",
+          "hex": "#F1E6D2",
+          "usage": "Blouse beneath tunic & open art-journal pages"
+        },
+        {
+          "name": "Satchel Chestnut",
+          "hex": "#75482A",
+          "usage": "Leather storyteller's journal satchel & easel timber"
+        }
+      ],
+      "sheets": [
+        {
+          "stage": "Pencil Sheet",
+          "title": "Turnaround, Coach Expressions & Art-Quill Poses",
+          "caption": "Three-angle full-body turnaround with satchel and lace-up boots, four warm expressions (beaming smile, attentive listener, cheering coach, creative wonder), seated lantern journaling, and painting floating stars & music notes.",
+          "src": "assets/studio/clara-quill/pencil-sheet.png",
+          "alt": "Penciled animator model sheet of Clara Quill showing three-angle turnaround, four warm expressions, seated journaling with a glowing quill by a lantern, and painting floating stars and musical notes."
+        },
+        {
+          "stage": "Rough Study",
+          "title": "Ink & Watercolor Lantern Circle & Meadow Easel Study",
+          "caption": "Loose ink-and-watercolor vignettes of Clara lifting a glowing amber lantern over a twilight story circle and painting swirling color-and-music ribbons at a breezy outdoor easel.",
+          "src": "assets/studio/clara-quill/watercolor-study.png",
+          "alt": "Loose ink and watercolor concept study of Clara Quill hosting a glowing twilight lantern circle with children and painting swirling musical color ribbons at a meadow easel."
+        },
+        {
+          "stage": "Polished Art",
+          "title": "Canonical Portrait — Lantern Pavilion & Glowing Quill",
+          "caption": "Finished storybook portrait defining Clara Quill's radiant smile, cobalt constellation-and-music tunic, winged heart-flame brooch, and starry horse-meadow pavilion.",
+          "src": "assets/studio/clara-quill/polished-portrait.png",
+          "alt": "Polished storybook portrait of Clara Quill smiling inside an open-air lantern-lit pavilion holding a glowing silver quill and open art journal."
+        }
+      ],
+      "guardrails": [
+        "Preserve Clara's long center-parted espresso-brown waves with warm caramel highlights, thin hoop earrings, and radiant smile (no glasses).",
+        "Her signature color is bright royal cobalt-blue accented with golden constellations, musical notes, and her symbolic winged silver heart-flame brooch (no text)."
       ]
     }
   }

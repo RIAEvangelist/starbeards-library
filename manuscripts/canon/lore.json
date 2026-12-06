@@ -49,7 +49,7 @@
       "era": "New Horizons",
       "title": "The Expanded Crew & Herbie the AI Shuttle",
       "storyId": "",
-      "summary": "As the shared library grows into new stories, Starblaze (Blaze) steps out from behind the communicator alongside Herbie—a cheerful, self-piloting AI transport shuttle—joined by young explorers Otto and Hana, Noodle the giant goofy Great Dane who believes she is a lap dog, warm-hearted Uncle Tio (“Un Gran Abrazo!”), science-wizard E, and steady, wise Deacon."
+      "summary": "As the shared library grows into new stories, Starblaze (Blaze) steps out from behind the communicator alongside Herbie—a cheerful, self-piloting AI transport shuttle—joined by young explorers Otto and Hana, Noodle the giant goofy Great Dane who believes she is a lap dog, warm-hearted Uncle Tio (“Un Gran Abrazo!”), science-wizard E, steady Deacon, and Winged-Heart Sanctuary founders Warden Valen and Clara Quill."
     }
   ],
   "worldsAndVessels": [
@@ -92,6 +92,11 @@
       "name": "Caramel Cove, Yose Might & The Blue Pearl",
       "category": "Energy Pirate Realms & Ship",
       "summary": "Captain Black Beard’s coastal harbor kingdom of Caramel Cove, snow-wrapped geyser sanctuary Yose Might, and the glowing Supercharger Galleons connected by his metallic-blue falcon-wing cruiser The Blue Pearl."
+    },
+    {
+      "name": "The Winged-Heart Sanctuary",
+      "category": "Sanctuary & Cove",
+      "summary": "A peaceful twilight horse-meadow, wooden sailboat cove, and open-air lantern pavilion kept by Warden Valen and Clara Quill—where Young Warriors and weary travelers practice calm breathwork, ride gentle star-dappled horses, paint swirling music-ribbons, and share Rise & Reclaim story circles."
     }
   ],
   "guardrails": [
@@ -130,6 +135,10 @@
     {
       "title": "Captain Black Beard & The Blue Pearl",
       "rule": "Captain Black Beard keeps thick curly dark hair, a sculpted full dark beard, midnight-navy gold-braided captain’s coat, open burgundy shirt with gold anchor pendant, and his hammered-brass tea mug. His falcon-wing electric cruiser The Blue Pearl stays distinct from Herbie and the Cosmic Wanderer."
+    },
+    {
+      "title": "Warden Valen, Clara Quill & the Winged-Heart Emblem",
+      "rule": "Warden Valen wears a quilted midnight-slate vest over rolled sky-blue sleeves; Clara Quill wears vibrant royal cobalt-blue embroidered with constellations and tiny musical notes. Both wear the symbolic winged silver heart-flame clasp/brooch cleanly without lettering."
     }
   ]
 }
