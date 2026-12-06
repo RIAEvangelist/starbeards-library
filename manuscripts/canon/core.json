@@ -1833,10 +1833,10 @@
     "kind": "person",
     "role": "Energy-pirate captain of Caramel Cove & master of The Blue Pearl",
     "summary": "A roaring laugh, a steaming brass mug of tea in the Yose Might snow, and a captain who calls a thousand-mile badge quest 'absolutely ridiculous'—and sails anyway.",
-    "appearance": "A charismatic, broad-shouldered captain with thick curly dark hair, a full sculpted dark beard, bold expressive eyebrows, and an infectious grin. He wears an ornate midnight-navy double-breasted captain's coat trimmed in gleaming gold braid and shoulder laurel crests, an open burgundy shirt, a gold anchor pendant on a leather cord, heavy sea-boots, and almost always keeps a hammered-brass tea mug within reach.",
+    "appearance": "A charismatic, broad-shouldered captain with short tousled dark hair, a full neatly sculpted dark beard, bold expressive eyebrows, and an infectious easygoing grin. He wears an ornate midnight-navy double-breasted captain's coat trimmed in gleaming gold braid and shoulder laurel crests, an open burgundy shirt, a gold anchor pendant on a leather cord, heavy sea-boots, and keeps a hammered-brass tea mug—and often an affectionate orange-and-white workshop tabby cat—close at hand.",
     "image": "assets/characters/captain-blackbeard.png",
     "imageAlt": "Captain Black Beard grins warmly on a lantern-lit pier at Caramel Cove holding a steaming brass tea mug with The Blue Pearl glowing behind him.",
-    "imagePosition": "42% 32%",
+    "imagePosition": "48% 34%",
     "storyIds": [
       "blackbeardGoldenWhale"
     ],
@@ -1882,7 +1882,7 @@
       "Captain Black Beard's canonical visual look bridges both his comic-book energy-pirate chronicles and the painterly storybook style of JuJu's Grand Adventures."
     ],
     "production": {
-      "summary": "Keep Captain Black Beard bold, charismatic, and warm-hearted—curly dark hair, full dark beard, midnight-navy & gold braided captain's coat, burgundy shirt, gold anchor pendant, and steaming brass tea mug.",
+      "summary": "Keep Captain Black Beard bold, charismatic, and warm-hearted—short tousled dark hair, full dark beard, midnight-navy & gold braided captain's coat, burgundy shirt, gold anchor pendant, steaming brass tea mug, and his friendly orange-and-white workshop cat.",
       "palette": [
         {
           "name": "Blue Pearl Navy",
@@ -1946,7 +1946,7 @@
         }
       ],
       "guardrails": [
-        "Always keep Captain Black Beard's thick curly dark hair, sculpted full beard, expressive eyebrows, and warm infectious grin consistent between comic and storybook appearances.",
+        "Always keep Captain Black Beard's short tousled dark hair, sculpted full beard, expressive eyebrows, and warm infectious grin consistent between comic and storybook appearances.",
         "Include his gold anchor pendant on a leather cord inside his open burgundy shirt collar, his midnight-navy gold-braided coat, and his brass tea mug for cozy moments.",
         "Keep his ship The Blue Pearl gleaming metallic electric-blue with falcon-wing doors and its iconic roof trunk and pennant."
       ]
