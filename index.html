@@ -507,7 +507,7 @@
                 <section class="bookshelf library-collection library-collection-other" aria-labelledby="other-stories-title">
                     <div class="shelf-heading">
                         <div>
-                            <p class="shelf-kicker">Collection three · 4 books</p>
+                            <p class="shelf-kicker">Collection three · 5 books</p>
                             <h2 id="other-stories-title">Other Stories</h2>
                         </div>
                         <p class="shelf-hint">Discover how old friends first met, and follow new adventures beyond the familiar stars.</p>
@@ -578,6 +578,22 @@
                                 <button class="shelf-read-button" type="button" data-open-book="prismGalaxy">Read this book</button>
                             </div>
                         </article>
+                        <article class="book-card book-card-blackbeard">
+                            <button class="book-jacket" type="button" data-open-book="blackbeardGoldenWhale" aria-label="Open Capt. Blackbeard & the Golden Whale">
+                                <img src="./assets/blackbeard-golden-whale/jacket.png" alt="Capt. Blackbeard and Starbeard sail aboard the electric blue cruiser The Blue Pearl as the gleaming Golden Whale leaps over cosmic waves." loading="lazy">
+                                <span class="book-jacket-shade" aria-hidden="true"></span>
+                                <span class="book-volume">Capt. Blackbeard Chronicles · Issue One</span>
+                                <span class="book-open-prompt">Open comic <span aria-hidden="true">→</span></span>
+                            </button>
+                            <div class="book-details">
+                                <div>
+                                    <p class="book-tag book-tag-new">Illustrated Comic · 9 pages + cover</p>
+                                    <h3>Capt. Blackbeard &amp; the Golden Whale</h3>
+                                    <p>From Caramel Cove to snow-wrapped Yose Might and the Utah Charging Galleons—Capt. Blackbeard sails The Blue Pearl with Starbeard on holo-call in pursuit of rare badges, a well-earned kettle of tea, and the legendary Golden Whale.</p>
+                                </div>
+                                <button class="shelf-read-button" type="button" data-open-book="blackbeardGoldenWhale">Read this comic</button>
+                            </div>
+                        </article>
                     </div>
                     <div class="shelf-plank" aria-hidden="true"></div>
                 </section>
@@ -614,7 +630,7 @@
                 </div>
                 <form class="character-filters" id="character-filters" role="search">
                     <label>Find a character<input id="character-search" type="search" placeholder="A name, a role, a curious creature…" autocomplete="off"></label>
-                    <label><span id="character-story-label">In this story</span><select id="character-story" aria-labelledby="character-story-label"><option value="">All ten stories</option></select></label>
+                    <label><span id="character-story-label">In this story</span><select id="character-story" aria-labelledby="character-story-label"><option value="">All eleven stories</option></select></label>
                     <button type="reset">Show everyone</button>
                 </form>
                 <p class="character-count" id="character-count" role="status" aria-live="polite">Opening the field guide…</p>
@@ -3826,6 +3842,94 @@
                 <p data-narrate>They would have many adventures together. A long, long time would pass before one of those adventures involved a very suspicious purple sock. Their first had begun with a cup that needed help—and ended with three friends who knew they could ask each other for it.</p>
                 <button class="again-button" type="button" data-story-action="again">
                     Adventure together again
+                    <span aria-hidden="true">↺</span>
+                </button>
+            </div>
+        </section>
+    </template>
+
+    <template id="book-blackbeard-golden-whale-template">
+        <section class="story-page comic-page cover-page" data-page-label="Cover" aria-labelledby="blackbeard-cover-title">
+            <img class="comic-art" src="./assets/blackbeard-golden-whale/cover.png" alt="Comic cover: Call Me Starbeard — Capt. Blackbeard & the Golden Whale. Capt. Blackbeard grips a harpoon aboard The Blue Pearl beside Starbeard writing in a glowing compass logbook while the Golden Whale leaps over swirling waves.">
+            <div class="sr-only">
+                <h2 id="blackbeard-cover-title" data-narrate>Capt. Blackbeard and the Golden Whale — Issue One</h2>
+                <p data-narrate>Call me Starbeard. Capt. Blackbeard and Starbeard sail aboard The Blue Pearl in pursuit of rare charging badges, a steaming kettle of tea, and the legendary Golden Whale.</p>
+            </div>
+        </section>
+
+        <section class="story-page comic-page" data-page-label="Page 1 · Caramel Cove" aria-labelledby="blackbeard-page-1-title">
+            <img class="comic-art" src="./assets/blackbeard-golden-whale/page-01.png" alt="Comic page 1: Caramel Cove, Blackbeard's kingdom, after the Zero Raids. On a visit to Oregon he spots the Yose Might rare completion badge challenge.">
+            <div class="sr-only">
+                <h2 id="blackbeard-page-1-title" data-narrate>Page One: Caramel Cove</h2>
+                <p data-narrate>In the years after the Zero Raids, Captain Blackbeard was seldom heard from. Caramel Cove, Blackbeard's kingdom. On a visit to Oregon, he was helping a supporter of his kingdom when a new race appeared for the system's finest energy pirates: the Yose Might Rare Completion Badge. Absolutely ridiculous, Blackbeard grins.</p>
+            </div>
+        </section>
+
+        <section class="story-page comic-page" data-page-label="Page 2 · The Blue Pearl" aria-labelledby="blackbeard-page-2-title">
+            <img class="comic-art" src="./assets/blackbeard-golden-whale/page-02.png" alt="Comic page 2: Sunday 11:00 A.M. on the Oregon Coast. Blackbeard straps his pirate chest atop The Blue Pearl and sets sail anyway toward Yose Might and Caramel Cove.">
+            <div class="sr-only">
+                <h2 id="blackbeard-page-2-title" data-narrate>Page Two: He Went Anyway</h2>
+                <p data-narrate>The Oregon Coast, Sunday, eleven in the morning. This is an absurd plan, says Blackbeard, strapping his trunk atop The Blue Pearl and plotting the route from the Oregon Coast to Yose Might and Caramel Cove before Tuesday morning. But that badge—he went anyway.</p>
+            </div>
+        </section>
+
+        <section class="story-page comic-page" data-page-label="Page 3 · Plumbing Wars" aria-labelledby="blackbeard-page-3-title">
+            <img class="comic-art" src="./assets/blackbeard-golden-whale/page-03.png" alt="Comic page 3: At a charging harbor, Starbeard hails Blackbeard by hologram to celebrate winning the Thanksgiving Plumbing Wars, recalling Larry the Great Wizard of Plumbing at the Starship Barracks.">
+            <div class="sr-only">
+                <h2 id="blackbeard-page-3-title" data-narrate>Page Three: The Thanksgiving Plumbing Wars</h2>
+                <p data-narrate>At a charging harbor, Starbeard calls by hologram: At last! The Thanksgiving Plumbing Wars are won! Larry would have had words, Blackbeard laughs, remembering Larry, the Great Wizard of Plumbing, back in the Starship Barracks declaring, Elbows everywhere! Barbaric! Looks like your plumbing could rival the biggest geysers in Yose Might.</p>
+            </div>
+        </section>
+
+        <section class="story-page comic-page" data-page-label="Page 4 · Ports and Passages" aria-labelledby="blackbeard-page-4-title">
+            <img class="comic-art" src="./assets/blackbeard-golden-whale/page-04.png" alt="Comic page 4: From the Captain's Log—ports and passages through redwoods, Weed, Bend, across a dry desert ocean to Ontario, previewing buffabeasts, meests, and ancient geysers.">
+            <div class="sr-only">
+                <h2 id="blackbeard-page-4-title" data-narrate>Page Four: Ports and Passages</h2>
+                <p data-narrate>From the Captain's Log: ports and passages through Weed and Bend, crossing a dry ocean to Ontario in Treasure Valley. Ahead lie buffabeasts, meests, and ancient geysers. Now that is plumbing, Blackbeard grins as potato country stretches ahead and the clock counts down.</p>
+            </div>
+        </section>
+
+        <section class="story-page comic-page" data-page-label="Page 5 · Supercharger Galleon" aria-labelledby="blackbeard-page-5-title">
+            <img class="comic-art" src="./assets/blackbeard-golden-whale/page-05.png" alt="Comic page 5: Rest at a glowing Supercharger Galleon with a Drive Safe Brother message from Starbeard, morning along the Snake River in Burley, wind turbines, and stopping for a mural photo in Idaho Falls.">
+            <div class="sr-only">
+                <h2 id="blackbeard-page-5-title" data-narrate>Page Five: The Supercharger Galleon</h2>
+                <p data-narrate>For a few hours, the race could wait at a glowing Supercharger Galleon. Starbeard messages, Drive safe, brother. At five in the morning, Blackbeard rolls onward past the Snake River in Burley and pauses in Idaho Falls for a mural photo. Don't forget photos, reminds Starbeard. Not a chance. Next: Yose Might.</p>
+            </div>
+        </section>
+
+        <section class="story-page comic-page" data-page-label="Page 6 · Yose Might Tea" aria-labelledby="blackbeard-page-6-title">
+            <img class="comic-art" src="./assets/blackbeard-golden-whale/page-06.png" alt="Comic page 6: Snow blankets the road thirty miles from Yose Might. Blackbeard earns the Yose Might badge at 2:13 P.M., raises The Blue Pearl's falcon wing, and celebrates with a steaming kettle of tea on the roof.">
+            <div class="sr-only">
+                <h2 id="blackbeard-page-6-title" data-narrate>Page Six: A Well-Earned Kettle of Tea</h2>
+                <p data-narrate>Thirty miles to Yose Might, snow falls everywhere. Arriving at the Yose Might Charging Galleon, Blackbeard earns the Yose Might Badge at two thirteen in the afternoon. Time to celebrate properly—raising The Blue Pearl's wing in the snow with a steaming glass kettle on the roof as Starbeard toasts a well-earned kettle of tea.</p>
+            </div>
+        </section>
+
+        <section class="story-page comic-page" data-page-label="Page 7 · The Turn South" aria-labelledby="blackbeard-page-7-title">
+            <img class="comic-art" src="./assets/blackbeard-golden-whale/page-07.png" alt="Comic page 7: Turning south without winter tires, Blackbeard discovers a mural-less stop of computorial treachery before capturing Utah murals in Nephi, Parowan, and Panguitch.">
+            <div class="sr-only">
+                <h2 id="blackbeard-page-7-title" data-narrate>Page Seven: The Turn South</h2>
+                <p data-narrate>No winter tires; the geysers can wait. Just the right edge of foolish, laughs Starbeard. After a moment of computorial treachery at a blank brick wall, Blackbeard fills the Captain's Photo Log with classic Utah murals in Nephi, Historic Parowan, and Panguitch.</p>
+            </div>
+        </section>
+
+        <section class="story-page comic-page" data-page-label="Page 8 · Call Me Starbeard" aria-labelledby="blackbeard-page-8-title">
+            <img class="comic-art" src="./assets/blackbeard-golden-whale/page-08.png" alt="Comic page 8: At the Utah Charging Galleon, Blackbeard vows to beat seventy-one mural photos, Starbeard replies Call me Starbeard, and playing The Golden Whale track makes Blackbeard laugh right through his tea.">
+            <div class="sr-only">
+                <h2 id="blackbeard-page-8-title" data-narrate>Page Eight: Call Me Starbeard</h2>
+                <p data-narrate>At the Utah Charging Galleon, Blackbeard reads the record: Shawn Kitchen, Gold Wing, seventy-one mural photos. I can beat that! Then I'll be your Ishmael, grins Starbeard—call me Starbeard. Parked and plugged in, Blackbeard hits play on The Golden Whale—Do Not Play Until Parked—and bursts out laughing mid-sip: You didn't say anything about tea!</p>
+            </div>
+        </section>
+
+        <section class="story-page comic-page ending-page" data-page-label="Page 9 · To Be Continued" aria-labelledby="blackbeard-page-9-title">
+            <img class="comic-art" src="./assets/blackbeard-golden-whale/page-09.png" alt="Comic page 9: Earning the Bryce Canyon and Las Vegas Strip badges, logging 38 unique superchargers, 52 sessions, 1,969 kWh, and $0 spent over 31 days—To Be Continued.">
+            <div class="sr-only">
+                <h2 id="blackbeard-page-9-title" data-narrate>Page Nine: To Be Continued</h2>
+                <p data-narrate>Cruising through Utah and earning both the Bryce Canyon Badge and the Las Vegas Strip Badge, Blackbeard checks the Captain's Log for the last thirty-one days: thirty-eight unique superchargers, fifty-two sessions, one thousand nine hundred sixty-nine kilowatt-hours, and zero dollars spent. Shawn wants to see the rest, Starbeard smiles. Good, answers Captain Blackbeard—we're just getting started. To be continued.</p>
+            </div>
+            <div class="comic-end-actions">
+                <button class="again-button" type="button" data-story-action="again">
+                    Read Issue One again
                     <span aria-hidden="true">↺</span>
                 </button>
             </div>

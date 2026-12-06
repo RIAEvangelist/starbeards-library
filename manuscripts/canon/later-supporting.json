@@ -581,5 +581,135 @@
       "Preserve the story's passage between the robot's legs when staging an adaptation, even where the illustration's lower mechanism is ambiguous.",
       "Do not silently merge this helper with the painting robot or the seedling-carrying team."
     ]
+  },
+  {
+    "id": "the-blue-pearl",
+    "name": "The Blue Pearl",
+    "aliases": [
+      "Blue Pearl"
+    ],
+    "kind": "being",
+    "role": "Captain Black Beard's electric falcon-wing pirate cruiser",
+    "summary": "A gleaming metallic-blue electric star-cruiser flying a flaming lightning pennant, fitted with a wooden roof trunk, brass lanterns, and gull-wing doors ideal for snowy mountain tea.",
+    "appearance": "A sleek metallic-blue electric cruiser with rising falcon-wing rear doors, a brass-bound wooden pirate trunk and rolled sleeping gear strapped to the roof rack, twin warm roof lanterns, glowing cyan charging ports, and Captain Black Beard's black flaming-lightning jolly-roger pennant.",
+    "image": "assets/characters/the-blue-pearl.png",
+    "imageAlt": "The Blue Pearl splashes along a rain-slicked redwood coastal road flying Captain Black Beard's flaming lightning pennant with a wooden trunk strapped to its roof.",
+    "imagePosition": "50% 50%",
+    "storyIds": [
+      "blackbeardGoldenWhale"
+    ],
+    "established": [
+      "The Blue Pearl carries Captain Black Beard from the Oregon Coast through Weed, Bend, Ontario, Burley, Idaho Falls, snow-wrapped Yose Might, Utah's mural towns, Bryce Canyon, and Las Vegas—logging 38 unique Charging Harbors, 52 sessions, and 1,969 kWh for zero dollars spent.",
+      "At Yose Might, Black Beard raises The Blue Pearl's falcon-wing door to shelter a steaming glass kettle of tea on the snowy roof, and later parks and plugs in at the Utah Charging Galleon before playing 'The Golden Whale.'"
+    ],
+    "backstory": [
+      "Equal parts sleek electric voyager and cozy pirate cabin on wheels, The Blue Pearl turns every midnight Supercharger Galleon into a safe harbor where a tired captain can catch a few hours of sleep before rolling out at five in the morning."
+    ],
+    "relationships": [
+      {
+        "name": "Captain Black Beard",
+        "detail": "Its devoted captain and tireless road-quest navigator."
+      },
+      {
+        "name": "Herbie",
+        "detail": "Fellow electric transport voyager traveling the glowing Charging Harbors."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "blackbeardGoldenWhale",
+        "location": "Issue One: Cover & Pages 2–9"
+      }
+    ],
+    "notes": [
+      "Keep The Blue Pearl distinct from Herbie (red-and-silver VW shuttle), Cosmic Wanderer, and Starlight Wanderer."
+    ]
+  },
+  {
+    "id": "wizard-larry",
+    "name": "Larry, the Great Wizard of Plumbing",
+    "aliases": [
+      "Larry",
+      "The Great Wizard of Plumbing"
+    ],
+    "kind": "person",
+    "role": "Legendary master plumber of the Starship Barracks",
+    "summary": "A grand white-bearded sage of pipes, wrenches, and blueprints who refuses to tolerate unnecessary elbows.",
+    "appearance": "An older wizardly craftsman with long flowing silver-white hair and a waist-length beard, a heavy leather tool belt loaded with brass pipe-wrenches and fittings, and sweeping blueprint-commanding gestures.",
+    "image": "assets/characters/wizard-larry.png",
+    "imageAlt": "Larry, the Great Wizard of Plumbing, spreads pipe blueprints across a table in the Starship Barracks between Captain Black Beard and Starbeard.",
+    "imagePosition": "48% 35%",
+    "storyIds": [
+      "blackbeardGoldenWhale"
+    ],
+    "established": [
+      "Remembered warmly by Captain Black Beard and Starbeard during their holographic call celebrating victory in the Thanksgiving Plumbing Wars.",
+      "In the Starship Barracks flashback, Larry examines a sprawling pipe blueprint between Black Beard and Starbeard while two barracks cats watch, declaring 'Elbows everywhere! Barbaric!' before vowing to replumb the whole kingdom."
+    ],
+    "backstory": [
+      "Larry taught both captains that a proper flow—whether of water, electricity, or friendship—works best when you clear away needless twists and do the repair right the first time."
+    ],
+    "relationships": [
+      {
+        "name": "Captain Black Beard",
+        "detail": "Former Starship Barracks apprentice who still quotes Larry whenever plumbing gets dramatic."
+      },
+      {
+        "name": "Starbeard",
+        "detail": "Fond barracks companion who remembers Larry's legendary disdain for extra pipe elbows."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "blackbeardGoldenWhale",
+        "location": "Issue One: Page 3 (Starship Barracks flashback)"
+      }
+    ],
+    "notes": [
+      "Comic flashback lore from Capt. Blackbeard & the Golden Whale, Issue One."
+    ]
+  },
+  {
+    "id": "golden-whale",
+    "name": "The Golden Whale",
+    "aliases": [
+      "Golden Whale"
+    ],
+    "kind": "creature",
+    "role": "Mythical winged gold-cruiser leviathan of the mural chase",
+    "summary": "A gleaming golden motorcycle-whale leaping above foaming starlight waves—and the legendary inspiration behind 'Call me Starbeard.'",
+    "appearance": "A colossal, shimmering golden hybrid of a touring motorcycle and a breaching whale with sculpted golden tail flukes, bright chrome pipes, and sunlit ocean spray flying off its gleaming flanks.",
+    "image": "assets/characters/golden-whale.png",
+    "imageAlt": "The gleaming Golden Whale, a magical golden motorcycle-whale hybrid, leaps dramatically through foaming blue ocean spray.",
+    "imagePosition": "50% 45%",
+    "storyIds": [
+      "blackbeardGoldenWhale"
+    ],
+    "established": [
+      "Graces the cover of Capt. Blackbeard & the Golden Whale and appears as a glowing golden hologram on Page 8 and Page 9 when Black Beard resolves to beat the seventy-one-mural record and Starbeard grins, 'Then I'll be your Ishmael. Call me Starbeard.'",
+      "Also lends its name to the 4:19 'Do Not Play Until Parked' audio track that makes Captain Black Beard burst out laughing mid-sip of tea."
+    ],
+    "backstory": [
+      "In energy-pirate lore, sighting the Golden Whale means an ordinary road trip has officially crossed the border into legend—and that a captain's photo log is about to become unforgettable."
+    ],
+    "relationships": [
+      {
+        "name": "Captain Black Beard",
+        "detail": "Inspired his friendly mural-hunting quest across the western Charging Harbors."
+      },
+      {
+        "name": "Starbeard",
+        "detail": "Cast himself as Ishmael to chronicle the Golden Whale voyage."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "blackbeardGoldenWhale",
+        "location": "Issue One: Cover & Pages 8–9"
+      }
+    ],
+    "notes": [
+      "Mythical comic symbol and playful Moby-Dick homage within Capt. Blackbeard & the Golden Whale."
+    ]
   }
 ]

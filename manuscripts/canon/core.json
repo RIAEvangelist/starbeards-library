@@ -167,7 +167,8 @@
       "moonlit",
       "sockCaper",
       "pluto",
-      "prismGalaxy"
+      "prismGalaxy",
+      "blackbeardGoldenWhale"
     ],
     "established": [
       "On his first voyage as captain, young Star Beard arrives at Starling Academy with a crate of learning crystals, a secondhand ship and considerable confidence in his parking. Admiral Pigeon immediately notices something he has missed: tiny robots crossing the landing pad. Their first rescue together teaches him to slow down, share the route-finding and ask what a frightened new learner actually needs.",
@@ -219,6 +220,10 @@
       {
         "name": "E",
         "detail": "Clever science-wizard ally who upgrades ship gadgets—and keeps a tiny brass fire extinguisher within arm's reach."
+      },
+      {
+        "name": "Captain Black Beard",
+        "detail": "His brotherly fellow energy-pirate captain from Caramel Cove—who sails The Blue Pearl across Charging Harbors while trading holo-calls, tea toasts, and Golden Whale lore with Starbeard."
       }
     ],
     "sources": [
@@ -1816,5 +1821,135 @@
       ]
     },
     "newHorizons": true
+  },
+  {
+    "id": "captain-blackbeard",
+    "name": "Captain Black Beard",
+    "aliases": [
+      "Capt. Black Beard",
+      "Capt. Blackbeard",
+      "Blackbeard"
+    ],
+    "kind": "person",
+    "role": "Energy-pirate captain of Caramel Cove & master of The Blue Pearl",
+    "summary": "A roaring laugh, a steaming brass mug of tea in the Yose Might snow, and a captain who calls a thousand-mile badge quest 'absolutely ridiculous'—and sails anyway.",
+    "appearance": "A charismatic, broad-shouldered captain with thick curly dark hair, a full sculpted dark beard, bold expressive eyebrows, and an infectious grin. He wears an ornate midnight-navy double-breasted captain's coat trimmed in gleaming gold braid and shoulder laurel crests, an open burgundy shirt, a gold anchor pendant on a leather cord, heavy sea-boots, and almost always keeps a hammered-brass tea mug within reach.",
+    "image": "assets/characters/captain-blackbeard.png",
+    "imageAlt": "Captain Black Beard grins warmly on a lantern-lit pier at Caramel Cove holding a steaming brass tea mug with The Blue Pearl glowing behind him.",
+    "imagePosition": "42% 32%",
+    "storyIds": [
+      "blackbeardGoldenWhale"
+    ],
+    "newHorizons": true,
+    "established": [
+      "In Capt. Blackbeard & the Golden Whale (Issue One), Captain Black Beard rules the coastal harbor kingdom of Caramel Cove in the years after the Zero Raids. While visiting the Oregon Coast to help a supporter of his kingdom, he spots a legendary race for the system's finest energy pirates: the Yose Might Rare Completion Badge.",
+      "Declaring the deadline 'an absurd plan,' Black Beard straps his wooden pirate trunk atop his electric-blue cruiser The Blue Pearl and sails anyway—navigating through Weed, Bend, across a dry desert ocean to Ontario, resting at a glowing Supercharger Galleon, and cruising past the Snake River and Idaho Falls while trading holo-calls and brotherhood check-ins with Starbeard.",
+      "Arriving through sudden snow to earn the Yose Might Badge at 2:13 P.M., he raises The Blue Pearl's falcon-wing door to brew a celebratory glass kettle of tea right on the snowy roof. Turning south through Utah (logging Nephi, Historic Parowan, Panguitch, Bryce Canyon, and the Las Vegas Strip across 38 unique Charging Harbors for zero dollars spent), he vows to beat the seventy-one-mural record—prompting Starbeard to declare, 'Then I'll be your Ishmael. Call me Starbeard'—and bursts out laughing mid-sip when Starbeard's 'Golden Whale' track catches him off guard."
+    ],
+    "backstory": [
+      "Long before the Yose Might badge chase, Captain Black Beard and Starbeard served side by side in the Starship Barracks alongside Larry, the Great Wizard of Plumbing, learning to fix impossible machines and laugh through flooded floors and outrageous detours alike.",
+      "Whether helping a stranded traveler rebuild an electric bike in a rainy coastal workshop or chasing rare harbor stamps across snowy mountain passes, Black Beard's creed is simple: take care of your friends, pack a proper tea kettle, and never pass up a quest that lands on 'just the right edge of foolish.'"
+    ],
+    "relationships": [
+      {
+        "name": "Starbeard",
+        "detail": "Brotherly fellow captain, holo-call navigator, and enthusiastic chronicler of Black Beard's badge quests and Golden Whale rivalry."
+      },
+      {
+        "name": "The Blue Pearl",
+        "detail": "His gleaming metallic-blue falcon-wing electric star-cruiser, trusty sleeping berth, and mobile snowy-mountain tea stand."
+      },
+      {
+        "name": "Larry, the Great Wizard of Plumbing",
+        "detail": "Legendary mentor from the Starship Barracks remembered whenever pipework gets chaotic."
+      },
+      {
+        "name": "The Golden Whale",
+        "detail": "The mythical winged gold-cruiser legend that inspires Black Beard's great mural-logging chase."
+      },
+      {
+        "name": "Herbie",
+        "detail": "Kindred electric road-voyager sharing the same love of glowing Charging Harbors and scenic mountain passes."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "blackbeardGoldenWhale",
+        "location": "Issue One: Cover & Comic Pages 1–9 (Caramel Cove, Oregon Coast, Supercharger Galleon, Yose Might, Utah Charging Galleon & Las Vegas)"
+      }
+    ],
+    "notes": [
+      "Captain Black Beard's canonical visual look bridges both his comic-book energy-pirate chronicles and the painterly storybook style of JuJu's Grand Adventures."
+    ],
+    "production": {
+      "summary": "Keep Captain Black Beard bold, charismatic, and warm-hearted—curly dark hair, full dark beard, midnight-navy & gold braided captain's coat, burgundy shirt, gold anchor pendant, and steaming brass tea mug.",
+      "palette": [
+        {
+          "name": "Blue Pearl Navy",
+          "hex": "#162A4C",
+          "usage": "Ornate double-breasted electric-pirate long coat"
+        },
+        {
+          "name": "Galleon Braid Gold",
+          "hex": "#E2B249",
+          "usage": "Lapel piping, buttons, shoulder laurel crest & anchor pendant"
+        },
+        {
+          "name": "Harbor Burgundy",
+          "hex": "#7D2330",
+          "usage": "Open-collar pirate shirt beneath the coat"
+        },
+        {
+          "name": "Blackbeard Obsidian",
+          "hex": "#1D1B1F",
+          "usage": "Thick curly dark hair and sculpted full beard"
+        },
+        {
+          "name": "Electric Charge Cyan",
+          "hex": "#4EDCF5",
+          "usage": "Charging Harbor glow & holo-call transmissions"
+        },
+        {
+          "name": "Kettle Brass",
+          "hex": "#C8963E",
+          "usage": "Hammered brass tea mug & trunk corner plates"
+        }
+      ],
+      "sheets": [
+        {
+          "stage": "Pencil Sheet",
+          "title": "Turnaround, Expressions & Harpoon-Staff Poses",
+          "caption": "Front, three-quarter, and back proportion turnaround with coat details, four charismatic expressions (absurd-plan grin, roaring laugh, beard-stroking strategist, brotherly smile), snowy lantern tea toast, and harpoon-staff stride.",
+          "src": "assets/studio/captain-blackbeard/pencil-sheet.png",
+          "alt": "Penciled animator model sheet of Captain Black Beard showing three-angle turnaround, four expressions, raising a steaming anchor tea mug, and striding with a compass-star harpoon staff."
+        },
+        {
+          "stage": "Rough Study",
+          "title": "Ink & Watercolor Caramel Cove & Yose Might Study",
+          "caption": "Loose sepia-ink and watercolor studies pairing Black Beard overlooking Caramel Cove at sunset with his celebratory snowy Yose Might tea break beside The Blue Pearl's raised falcon-wing doors.",
+          "src": "assets/studio/captain-blackbeard/watercolor-study.png",
+          "alt": "Loose sepia ink and watercolor concept study of Captain Black Beard overlooking Caramel Cove at sunset and sipping tea beside The Blue Pearl in the snow."
+        },
+        {
+          "stage": "Polished Art",
+          "title": "Storybook Portrait — Caramel Cove Twilight Pier",
+          "caption": "Finished *JuJu's Grand Adventures* painterly gouache-and-ink portrait defining Captain Black Beard's exact colors alongside The Blue Pearl on the pier.",
+          "src": "assets/studio/captain-blackbeard/polished-portrait.png",
+          "alt": "Polished storybook portrait of Captain Black Beard grinning with a steaming brass tea mug on a lantern-lit pier at Caramel Cove beside The Blue Pearl."
+        },
+        {
+          "stage": "Polished Art",
+          "title": "Issue #1 Cover — Capt. Blackbeard & the Golden Whale",
+          "caption": "Original comic cover showing Captain Black Beard and Starbeard aboard The Blue Pearl beneath the leaping Golden Whale.",
+          "src": "assets/blackbeard-golden-whale/cover.png",
+          "alt": "Original Issue One comic cover of Capt. Blackbeard & the Golden Whale with Starbeard and The Blue Pearl."
+        }
+      ],
+      "guardrails": [
+        "Always keep Captain Black Beard's thick curly dark hair, sculpted full beard, expressive eyebrows, and warm infectious grin consistent between comic and storybook appearances.",
+        "Include his gold anchor pendant on a leather cord inside his open burgundy shirt collar, his midnight-navy gold-braided coat, and his brass tea mug for cozy moments.",
+        "Keep his ship The Blue Pearl gleaming metallic electric-blue with falcon-wing doors and its iconic roof trunk and pennant."
+      ]
+    }
   }
 ]

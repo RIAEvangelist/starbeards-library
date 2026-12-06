@@ -1,7 +1,7 @@
 {
   "title": "Canonical Lore & Studio Art Bible",
   "eyebrow": "Starbeard’s Library · World, Chronology & Character Consistency",
-  "dek": "The shared guide to ten published voyages and the new adventures ahead—chronology, worlds, vessels, continuity guardrails, and studio model sheets built to keep every character true across future books.",
+  "dek": "The shared guide to eleven published voyages and the new adventures ahead—chronology, worlds, vessels, continuity guardrails, and studio model sheets built to keep every character true across future books.",
   "timeline": [
     {
       "era": "Origins · Book One",
@@ -38,6 +38,12 @@
       "title": "Moonlit Blossoms, Missing Socks & Pluto’s Labyrinth",
       "storyId": "moonlit",
       "summary": "Long after The Runaway Cup, the crew restores the Melodians’ missing note on the Moonlit Blossom Planet, reunites with Admiral Pigeon (and hears Starblaze over the communicator) during The Great Galactic Sock Caper, and journeys beyond Pluto to meet the Sensei, the Lumi, Zogo, Estrella, the Cosmic Elder—and the loyal little blue companion JuJu finally named Star."
+    },
+    {
+      "era": "Other Stories · Energy Pirate Chronicles",
+      "title": "Capt. Blackbeard & the Golden Whale (Issue One)",
+      "storyId": "blackbeardGoldenWhale",
+      "summary": "In the years after the Zero Raids, Captain Black Beard sails The Blue Pearl from the Oregon Coast through glowing Supercharger Galleons to snowy Yose Might and Utah’s mural ports—sharing holo-calls, Thanksgiving Plumbing War memories of Wizard Larry, a steaming roof-kettle of tea, and the legendary Golden Whale chase with Starbeard."
     },
     {
       "era": "New Horizons",
@@ -81,6 +87,11 @@
       "name": "Herbie — The AI Transport Shuttle",
       "category": "AI Vessel & Character",
       "summary": "A cheerful, retro-futuristic electric-and-starlight transport shuttle with a self-piloting AI mind—part love-bus, part cozy exploration van—capable of carrying the whole crew, Noodle’s giant pillow, and gear across planetary roads and starways."
+    },
+    {
+      "name": "Caramel Cove, Yose Might & The Blue Pearl",
+      "category": "Energy Pirate Realms & Ship",
+      "summary": "Captain Black Beard’s coastal harbor kingdom of Caramel Cove, snow-wrapped geyser sanctuary Yose Might, and the glowing Supercharger Galleons connected by his metallic-blue falcon-wing cruiser The Blue Pearl."
     }
   ],
   "guardrails": [
@@ -115,6 +126,10 @@
     {
       "title": "Privacy & Pure Fiction Boundary",
       "rule": "While several beloved characters draw warmth and visual inspiration from real family and friends, private reference photographs and real-world personal details always remain outside the published repository and public site."
+    },
+    {
+      "title": "Captain Black Beard & The Blue Pearl",
+      "rule": "Captain Black Beard keeps thick curly dark hair, a sculpted full dark beard, midnight-navy gold-braided captain’s coat, open burgundy shirt with gold anchor pendant, and his hammered-brass tea mug. His falcon-wing electric cruiser The Blue Pearl stays distinct from Herbie and the Cosmic Wanderer."
     }
   ]
 }

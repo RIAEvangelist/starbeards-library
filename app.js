@@ -50,6 +50,10 @@ const BOOKS = {
     prismGalaxy: {
         title: 'The Runaway Cup',
         templateId: 'book-prism-galaxy-template'
+    },
+    blackbeardGoldenWhale: {
+        title: 'Capt. Blackbeard & the Golden Whale',
+        templateId: 'book-blackbeard-golden-whale-template'
     }
 };
 
