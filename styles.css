@@ -27,6 +27,7 @@ html {
     min-height: 100%;
     background: var(--night-deep);
     scroll-behavior: smooth;
+    scroll-padding-bottom: calc(2rem + env(safe-area-inset-bottom, 0px));
 }
 
 body {
@@ -201,6 +202,7 @@ body.is-characters {
 .character-scroll {
     overflow-y: auto;
     overscroll-behavior: contain;
+    scroll-padding-bottom: calc(2rem + env(safe-area-inset-bottom, 0px));
     scrollbar-color: var(--focus-color) var(--background);
 }
 
@@ -1068,7 +1070,7 @@ body.is-characters {
     bottom: 0;
     min-height: 92px;
     padding-top: 1.6rem;
-    padding-bottom: max(1rem, env(safe-area-inset-bottom));
+    padding-bottom: max(1.65rem, calc(env(safe-area-inset-bottom) + 1.25rem));
     background: linear-gradient(0deg, rgba(3, 7, 25, 0.94), rgba(3, 7, 25, 0.68) 72%, transparent);
 }
 
@@ -1781,6 +1783,36 @@ body.is-characters {
     transform: scale(1.15);
 }
 
+.site-copyright {
+    position: fixed;
+    z-index: 60;
+    right: max(1rem, env(safe-area-inset-right));
+    bottom: max(0.32rem, env(safe-area-inset-bottom));
+    margin: 0;
+    color: rgba(255, 249, 233, 0.72);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 0.68rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    line-height: 1.15;
+    text-shadow: 0 1px 4px rgba(2, 6, 22, 0.9);
+    pointer-events: none;
+}
+
+.site-copyright small {
+    font-size: inherit;
+}
+
+body.is-characters .site-copyright {
+    right: max(1.4rem, env(safe-area-inset-right));
+    padding: 0.12rem 0.4rem;
+    border-radius: 999px;
+    background: var(--background);
+    background: color-mix(in srgb, var(--background) 82%, transparent);
+    color: var(--muted-text-color, rgba(255, 249, 233, 0.72));
+    text-shadow: none;
+}
+
 .noscript-message {
     position: fixed;
     z-index: 100;
@@ -2185,7 +2217,7 @@ body.is-characters {
     .reader-controls {
         min-height: 64px;
         padding-top: 0.8rem;
-        padding-bottom: 0.55rem;
+        padding-bottom: max(1.45rem, calc(env(safe-area-inset-bottom) + 1.1rem));
     }
 
     .cover-copy {
