@@ -83,8 +83,10 @@ export function createCharacterDirectory(books) {
     }
 
     function renderProfile() {
+        const legacyIdMap = { 'mysterious-little-companion': 'star' };
+        const lookupId = legacyIdMap[selectedId] || selectedId;
         const character = characters.find(function findCharacter(record) {
-            return record.id === selectedId;
+            return record.id === lookupId;
         });
         profile.replaceChildren();
         const back = textElement('a', '← All characters', 'character-text-link');
@@ -118,7 +120,7 @@ export function createCharacterDirectory(books) {
         aside.className = 'character-profile-aside';
         const figure = document.createElement('figure');
         figure.append(characterImage(character, 'character-profile-image'));
-        figure.append(textElement('figcaption', character.image ? 'An illustration from the stories' : 'This character’s appearance is still open to imagination.'));
+        figure.append(textElement('figcaption', character.image ? 'A portrait from Starbeard’s library' : 'This character’s appearance is still open to imagination.'));
         aside.append(figure);
         aside.append(paragraphSection('Look closely', [character.appearance]));
         if (character.relationships.length) {
