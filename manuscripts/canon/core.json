@@ -34,6 +34,22 @@
       {
         "name": "Uni",
         "detail": "A close traveling companion whose magic and listening work beautifully with Juliet's observations."
+      },
+      {
+        "name": "Star",
+        "detail": "The little blue-teal explorer JuJu officially named Star so nobody would ever forget Star again."
+      },
+      {
+        "name": "Hana",
+        "detail": "A creative, observant fellow young explorer who folds glowing origami paper cranes."
+      },
+      {
+        "name": "Otto",
+        "detail": "An exuberant younger explorer fascinated by rockets and dinosaur constellations."
+      },
+      {
+        "name": "Noodle",
+        "detail": "The giant goofy Great Dane who loves resting her enormous head right in JuJu's lap."
       }
     ],
     "sources": [
@@ -56,7 +72,77 @@
     ],
     "notes": [
       "These are fictional character details. The stories do not specify Juliet's exact age or a family relationship to Starbeard. The library's JuJu branding is not a source for private biography."
-    ]
+    ],
+    "production": {
+      "summary": "Keep Juliet bright-eyed, curious, and agile across both her cozy constellation cape-and-coat look and her protective cosmic motorcycle riding gear.",
+      "palette": [
+        {
+          "name": "Starlight Navy",
+          "hex": "#1B3B6F",
+          "usage": "Star-embroidered explorer coat & armored riding jacket"
+        },
+        {
+          "name": "Adventure Crimson",
+          "hex": "#A9263B",
+          "usage": "Signature red rescue cape & #11 electric motorcycle fairing"
+        },
+        {
+          "name": "Constellation Gold",
+          "hex": "#E7BC56",
+          "usage": "Embroidered stars, coat clasp & headlight glow"
+        },
+        {
+          "name": "Chestnut Curl",
+          "hex": "#6D4127",
+          "usage": "Wavy brown hair & warm hazel-brown eyes"
+        },
+        {
+          "name": "Oatmeal Knit",
+          "hex": "#D8C5A3",
+          "usage": "Layered cozy sweater beneath her coat"
+        },
+        {
+          "name": "Saddle Boot Brown",
+          "hex": "#5C3A24",
+          "usage": "Sturdy lace-up & buckled explorer boots"
+        }
+      ],
+      "sheets": [
+        {
+          "stage": "Pencil Sheet",
+          "title": "Turnaround, Expressions & Action Poses",
+          "caption": "Front, three-quarter, and back proportion guides with four signature expressions (wonder, listening, brave grin, cozy rest) and cape-billowing action studies.",
+          "src": "assets/studio/juliet/pencil-sheet.png",
+          "alt": "Penciled animator model sheet of Juliet showing front, three-quarter, and back turnarounds, four expressive headshots, and two joyful action poses."
+        },
+        {
+          "stage": "Rough Study",
+          "title": "Soft-Pastel Movement & Star-Chart Study",
+          "caption": "Loose soft-pastel and colored-pencil studies exploring the weight and sweep of Juliet's crimson cape—quietly mapping glowing constellations on the left and leaping into starlight on the right.",
+          "src": "assets/studio/juliet/pastel-study.png",
+          "alt": "Loose soft-pastel concept study of Juliet drawing glowing constellations on a star chart and leaping with her crimson starry cape billowing."
+        },
+        {
+          "stage": "Polished Art",
+          "title": "Cosmic Rider — Red #11 Electric Motorcycle",
+          "caption": "Juliet geared up in her star-painted helmet (clear visor raised so her smile always shines), constellation riding jacket, and gloves aboard her sleek crimson #11 electric sportbike.",
+          "src": "assets/studio/juliet/polished-motorcycle.png",
+          "alt": "Polished storybook illustration of Juliet smiling beneath a star-painted helmet with raised visor while riding a crimson #11 electric motorcycle along a starlight ribbon road."
+        },
+        {
+          "stage": "Polished Art",
+          "title": "Starbeard & Juliet — Two-Bike Dusk Adventure",
+          "caption": "Canonical scale and outfit harmony for Starbeard and Juliet riding side-by-side in full cosmic gear with their parked electric star-motorcycles beneath a golden crescent moon.",
+          "src": "assets/studio/juliet/polished-with-starbeard.png",
+          "alt": "Polished storybook illustration of Starbeard and Juliet standing proudly together in cosmic riding jackets beside Starbeard's black-and-white red-rimmed electric cruiser and Juliet's crimson #11 bike."
+        }
+      ],
+      "guardrails": [
+        "Always preserve Juliet's wavy brown hair, light nose freckles, warm brown eyes, and joyful attentive expression.",
+        "Her signature red cape ties cleanly at the collar and never drags awkwardly; in riding mode she wears her midnight-blue constellation riding jacket, gloves, and star-painted helmet with the visor raised for expressions.",
+        "Her cosmic sportbike carries the sleek number 11 on the crimson fairing with clean electric propulsion and a soft stardust trail."
+      ]
+    }
   },
   {
     "id": "starbeard",
@@ -109,6 +195,30 @@
       {
         "name": "Pip",
         "detail": "A new mind he helps rescue and a friend who helps him in return."
+      },
+      {
+        "name": "Starblaze",
+        "detail": "His sharp-minded first mate and co-navigator across galaxies—whether over the communicator or charting stars together aboard Herbie."
+      },
+      {
+        "name": "Herbie",
+        "detail": "Their cheerful sentient AI transport shuttle who carries the crew across cosmic highways and mountain passes."
+      },
+      {
+        "name": "Noodle",
+        "detail": "His deeply affectionate, goofy Great Dane service dog who insists on curling up like a tiny lap dog."
+      },
+      {
+        "name": "Uncle Tio",
+        "detail": "Warm-hearted cosmic uncle whose signature 'Un Gran Abrazo!' welcomes the crew back from every voyage."
+      },
+      {
+        "name": "Deacon",
+        "detail": "A deeply cherished, wise lantern-keeper and steady friend in their shared story."
+      },
+      {
+        "name": "E",
+        "detail": "Clever science-wizard ally who upgrades ship gadgets—and keeps a tiny brass fire extinguisher within arm's reach."
       }
     ],
     "sources": [
@@ -145,7 +255,77 @@
       "Star Beard / Starbeard and Captain / Admiral follow each book's wording. This profile preserves those story presentations without inventing a career promotion to explain every title. Admiral Pigeon remains a distinct individual.",
       "The Cosmic Wanderer, the Starlight Wanderer, the blanket rocket, the patchwork star-sloop and the young captain's unnamed ship have no established renaming or replacement chronology. No vessel identity is silently merged.",
       "Doughnut's new captain voice and first sash describe its magical clothing/confidence arc. They do not supersede the explicit first voyage in The Runaway Cup. Pluto's 'not a pirate' statement remains true to that book's presentation."
-    ]
+    ],
+    "production": {
+      "summary": "Starbeard anchors the entire library—keep his copper-ginger hair, star-catching full beard, rectangular glasses, and warm fatherly posture consistent across captain's coat, motorcycle gear, and starlit battle armor.",
+      "palette": [
+        {
+          "name": "Captain's Midnight",
+          "hex": "#182D4F",
+          "usage": "Long star-embroidered captain's coat & battle-armor undersuit"
+        },
+        {
+          "name": "Copper Starbeard",
+          "hex": "#B95A2B",
+          "usage": "Wavy copper-ginger hair and full star-sparkled beard"
+        },
+        {
+          "name": "Astral Brass Gold",
+          "hex": "#E3B24C",
+          "usage": "Constellation embroidery, armor pauldrons & spyglass"
+        },
+        {
+          "name": "Crimson Rim Accent",
+          "hex": "#B82934",
+          "usage": "Electric cruiser wheel rims & ceremonial sash"
+        },
+        {
+          "name": "Obsidian Frame",
+          "hex": "#22252C",
+          "usage": "Signature rectangular glasses & armored riding leathers"
+        },
+        {
+          "name": "Nebula Teal",
+          "hex": "#2F7B88",
+          "usage": "Scarf accents & subtle stardust highlights"
+        }
+      ],
+      "sheets": [
+        {
+          "stage": "Pencil Sheet",
+          "title": "Turnaround, Expressions & Captain Poses",
+          "caption": "Three-angle proportion turnaround (front, three-quarter, back) with glasses alignment, expressive headshots, spyglass lookout, and warm captain gestures.",
+          "src": "assets/studio/starbeard/pencil-sheet.png",
+          "alt": "Penciled animator model sheet of Starbeard showing front, three-quarter, and back turnarounds, expressive headshots, and action poses."
+        },
+        {
+          "stage": "Rough Study",
+          "title": "Ink & Watercolor Cloak & Lantern Study",
+          "caption": "Loose sepia-ink and watercolor studies testing beard-map sparkle, coat movement, and warm lantern lighting on textured paper.",
+          "src": "assets/studio/starbeard/watercolor-study.png",
+          "alt": "Loose sepia ink and watercolor concept study of Starbeard exploring coat movement and warm starlight illumination."
+        },
+        {
+          "stage": "Polished Art",
+          "title": "Electric Star-Cruiser — Cosmic Motorcycle Mode",
+          "caption": "Starbeard riding his sleek black-and-white electric cruiser with signature crimson-red wheel rims and glowing constellation fairing beneath a twilight sky.",
+          "src": "assets/studio/starbeard/polished-motorcycle.png",
+          "alt": "Polished storybook illustration of Starbeard in a constellation riding jacket cruising on a black-and-white electric motorcycle with crimson red rims."
+        },
+        {
+          "stage": "Polished Art",
+          "title": "Starlit Battle Armor — Guardian Mode",
+          "caption": "Starbeard in ornate midnight-blue and astral-brass ceremonial battle armor—keeping his approachable smile, glasses, and star-woven beard intact for high-stakes cosmic quests.",
+          "src": "assets/studio/starbeard/polished-battle-armor.png",
+          "alt": "Polished storybook illustration of Starbeard wearing ornate midnight-blue and gold star-engraved cosmic battle armor beneath swirling nebulae."
+        }
+      ],
+      "guardrails": [
+        "Never omit Starbeard's dark rectangular glasses or his full copper-ginger beard (with tiny golden stars catching the light in his full captain eras).",
+        "Even in battle armor or motorcycle leathers, Starbeard's silhouette stays warm, protective, and storybook-friendly—never grim or menacing.",
+        "Keep his electric cruiser distinctly two-tone black-and-white with bold crimson wheel rims and silent glowing starlight energy."
+      ]
+    }
   },
   {
     "id": "uni",
@@ -218,7 +398,63 @@
     ],
     "notes": [
       "Mane descriptions vary by book; no source establishes a permanent color change. The Sock Caper's preceding illness is acknowledged without inventing a diagnosis or an unrecorded earlier episode. Uni does not appear in The Runaway Cup or the Pigeon origins trilogy."
-    ]
+    ],
+    "production": {
+      "summary": "Snowy-white coat, spiraled golden horn, expressive ears, and strictly equine hooves—never fingers or hands.",
+      "palette": [
+        {
+          "name": "Snowy Coat White",
+          "hex": "#F5F2EC",
+          "usage": "Soft luminous unicorn body & warm cream shading"
+        },
+        {
+          "name": "Sunbeam Horn Gold",
+          "hex": "#E7B742",
+          "usage": "Spiraled magical horn & warm glow aura"
+        },
+        {
+          "name": "Pluto Lavender",
+          "hex": "#9B7CC8",
+          "usage": "Flowing mane, tail & favorite star-patterned socks"
+        },
+        {
+          "name": "Moonlit Sky Blue",
+          "hex": "#6BA3D6",
+          "usage": "Cool twilight mane ribbons & moonbeam highlights"
+        },
+        {
+          "name": "Rosegold Ribbon",
+          "hex": "#E587A6",
+          "usage": "Rainbow mane accent in Moonlit Blossom stories"
+        },
+        {
+          "name": "Silver Hoof Slate",
+          "hex": "#7D7A84",
+          "usage": "Rounded natural hooves"
+        }
+      ],
+      "sheets": [
+        {
+          "stage": "Pencil Sheet",
+          "title": "Turnaround, Expressions & Purple-Sock Studies",
+          "caption": "Four turnaround angles, expressive headshots (including her sleepy yawn in favorite purple star-socks over round hooves), rearing horn-glow, and cozy starry-blanket nap.",
+          "src": "assets/studio/uni/pencil-sheet.png",
+          "alt": "Penciled character model sheet of Uni showing turnaround views, expressive headshots including yawning in purple star socks, rearing with glowing horn, and napping under a starry blanket."
+        },
+        {
+          "stage": "Polished Art",
+          "title": "Canonical Cozy Portrait — Purple Star Socks",
+          "caption": "Uni resting peacefully under her constellation quilt wearing her favorite purple socks with silver stars and golden toes.",
+          "src": "assets/characters/uni.png",
+          "alt": "Polished storybook portrait of snowy-white Uni resting under a starry quilt wearing purple star-patterned socks."
+        }
+      ],
+      "guardrails": [
+        "Strictly natural unicorn anatomy: four rounded hooves, never hands, fingers, or thumbs.",
+        "Golden spiraled horn glows softly near magic—bright for navigation, gentle for bedtime.",
+        "Respect per-book mane presentations (rainbow ribbons in Moonlit Blossom Planet; lavender-purple tones in Pluto and Sock Caper)."
+      ]
+    }
   },
   {
     "id": "star",
@@ -269,7 +505,57 @@
     "notes": [
       "Formerly listed as 'The Mysterious Little Companion' before JuJu officially named the little blue creature Star.",
       "Keep Star distinct from Admiral Pigeon, Pip, and every other named companion."
-    ]
+    ],
+    "production": {
+      "summary": "Compact, spiky-fluffy blue-teal explorer with oversized expressive dark eyes and tiny paws—finally named Star by JuJu so nobody forgets Star again!",
+      "palette": [
+        {
+          "name": "Starlight Teal Fur",
+          "hex": "#4B97A8",
+          "usage": "Main spiky-fluffy blue-teal coat"
+        },
+        {
+          "name": "Twilight Spine Blue",
+          "hex": "#2B5B78",
+          "usage": "Deeper shading along ears, back tufts & paws"
+        },
+        {
+          "name": "Muzzle Cream",
+          "hex": "#DCE8E6",
+          "usage": "Soft pale muzzle & belly highlights"
+        },
+        {
+          "name": "Deep Cosmos Eye",
+          "hex": "#171B26",
+          "usage": "Huge dark expressive eyes with bright star catchlights"
+        },
+        {
+          "name": "Star-Juice Violet",
+          "hex": "#A96CD9",
+          "usage": "Favorite sparkling café drink"
+        }
+      ],
+      "sheets": [
+        {
+          "stage": "Pencil Sheet",
+          "title": "Turnaround, Expressions & Starship Chair Poses",
+          "caption": "Front, side, and back compact proportions, four expressive moods (hopeful, dramatic sigh, sparkle delight, cushion nap), sipping star juice, and clinging determinedly to the captain's chair.",
+          "src": "assets/studio/star/pencil-sheet.png",
+          "alt": "Penciled character model sheet of Star showing front, side, and back turnarounds, four numbered expressions, sipping sparkling star juice, and clinging to a starship chair."
+        },
+        {
+          "stage": "Polished Art",
+          "title": "Canonical Portrait — Cosmic Café Star Juice",
+          "caption": "Star brightening up beside a tall glass of sparkling violet star juice with a bendy straw.",
+          "src": "assets/characters/star.png",
+          "alt": "Polished storybook portrait of Star, a small fluffy blue-teal creature with big dark eyes sipping sparkling purple star juice through a straw."
+        }
+      ],
+      "guardrails": [
+        "Keep Star small enough to perch comfortably on a starship chair headrest or curl up on a single throw cushion.",
+        "Pointed tufted ears, big glossy dark eyes, pale muzzle, and compact round paws—distinct from Pip and Admiral Pigeon."
+      ]
+    }
   },
   {
     "id": "admiral-pigeon",
@@ -354,7 +640,63 @@
     ],
     "notes": [
       "The origins series notes govern natural anatomy, coos, living family and chronology. His body never becomes humanoid as rank increases. Space bubbles are vehicles, not clothes. Pigeon has not met Star Beard before The Runaway Cup. No exact age or numbered year is established."
-    ]
+    ],
+    "production": {
+      "summary": "An ordinary, dignified rock pigeon whose heroism comes from keen observation and looking back for the flock—strictly natural bird anatomy at every rank.",
+      "palette": [
+        {
+          "name": "Pebble Slate Gray",
+          "hex": "#8D949E",
+          "usage": "Body plumage and soft breast feathers"
+        },
+        {
+          "name": "Iridescent Neck Teal",
+          "hex": "#45A39B",
+          "usage": "Shimmering turquoise collar sheen"
+        },
+        {
+          "name": "Iridescent Violet",
+          "hex": "#8C6CA8",
+          "usage": "Purple-magenta neck shimmer"
+        },
+        {
+          "name": "Wingbar Charcoal",
+          "hex": "#2B3038",
+          "usage": "Two bold dark wing bars, tail tip & beak"
+        },
+        {
+          "name": "Natural Pigeon Coral",
+          "hex": "#C96A6D",
+          "usage": "Natural unshod pink-red bird feet"
+        },
+        {
+          "name": "Bubble Trim Brass",
+          "hex": "#C99A44",
+          "usage": "Ring trim on his transparent space flight bubble vehicle"
+        }
+      ],
+      "sheets": [
+        {
+          "stage": "Pencil Sheet",
+          "title": "Natural Anatomy Turnaround, Coos & Flight Bubble",
+          "caption": "Three-angle natural rock-pigeon turnaround, four expressive headshots, the signature 'three steps, stop, and look back' over one wing, and flying completely inside his brass-trimmed space bubble.",
+          "src": "assets/studio/admiral-pigeon/pencil-sheet.png",
+          "alt": "Penciled character model sheet of Admiral Pigeon in natural rock-pigeon anatomy with zero clothes, showing turnarounds, four expressions, looking back over one wing, and flying inside a glass space bubble."
+        },
+        {
+          "stage": "Polished Art",
+          "title": "Admiral Appointment beside His Perch Plate",
+          "caption": "Canonical presentation of rank: Admiral Pigeon stands unadorned beside his engraved perch plate while Captain Vela and the flock celebrate.",
+          "src": "assets/admiral-pigeon-origins/book-3/chapter-11.png",
+          "alt": "Polished illustration of Admiral Pigeon standing beside his engraved brass admiral perch plate surrounded by the celebrating flock."
+        }
+      ],
+      "guardrails": [
+        "ZERO clothes, ZERO hats, ZERO uniforms, ZERO human hands, and ZERO body-worn medals—ever.",
+        "Rank insignia appear exclusively on engraved perch plates, cabin doors, and ship registries.",
+        "Space flight bubbles are round transparent vehicles that enclose the whole bird cleanly; wings stay inside the bubble."
+      ]
+    }
   },
   {
     "id": "pip",
@@ -409,7 +751,57 @@
     ],
     "notes": [
       "Use 'the cup' before the naming scene. The name, awakening and meeting cannot be moved into the trilogy. The corrected art requires one handle, two legs and no arms. Pip is distinct from ordinary cups, Captain Marr's ship Teacup and Pluto's little animal."
-    ]
+    ],
+    "production": {
+      "summary": "A newly awakened turquoise porcelain AI teacup with gold circuit filigree, exactly one golden handle, two articulated brass legs/feet, and zero arms.",
+      "palette": [
+        {
+          "name": "Starling Turquoise",
+          "hex": "#4DB5B5",
+          "usage": "Glazed porcelain teacup body"
+        },
+        {
+          "name": "Circuit Filigree Gold",
+          "hex": "#D8AD4C",
+          "usage": "Delicate geometric circuit inlay, rim & single curved handle"
+        },
+        {
+          "name": "Articulated Brass",
+          "hex": "#B68639",
+          "usage": "Jointed legs and sturdy little rounded feet"
+        },
+        {
+          "name": "Bounce-Ring Cyan",
+          "hex": "#66E0F4",
+          "usage": "Glowing magical hop rings & narrow lantern light beam"
+        },
+        {
+          "name": "Academy Velvet Navy",
+          "hex": "#25395E",
+          "usage": "Favorite quiet window cushion"
+        }
+      ],
+      "sheets": [
+        {
+          "stage": "Pencil Sheet",
+          "title": "Orthographic Cup Turnaround, Faces & Hop Studies",
+          "caption": "Front, side, and back orthographic views confirming single handle and twin articulated brass feet, four teacup expressions, joyful bounce-ring hop, and rim lantern-beam.",
+          "src": "assets/studio/pip/pencil-sheet.png",
+          "alt": "Penciled character model sheet of Pip showing front, side, and back views of the turquoise filigree teacup with one golden handle, two brass feet, zero arms, four faces, bounce-ring hop, and lantern-beam."
+        },
+        {
+          "stage": "Polished Art",
+          "title": "Canonical Portrait — Hovering Above the Cushion",
+          "caption": "Pip beaming happily above a starry academy cushion with gold filigree catching the warm classroom light.",
+          "src": "assets/characters/pip.png",
+          "alt": "Polished storybook portrait of Pip, a turquoise teacup with gold filigree, one handle, and two brass feet hovering happily above a starry cushion."
+        }
+      ],
+      "guardrails": [
+        "STRICT ANATOMY: Exactly ONE golden handle, TWO articulated brass legs/feet, and ZERO arms.",
+        "Blue magic emits as soft bounce rings under the feet, protective bubbles, or a narrow guiding beam from the rim."
+      ]
+    }
   },
   {
     "id": "teacher-mira",
@@ -463,6 +855,966 @@
     ],
     "notes": [
       "Mira's age, family, birthplace and earlier career are not supplied. Her new backstory concerns fictional teaching practices, without inventing a real person's biography."
-    ]
+    ],
+    "production": {
+      "summary": "Starling Academy's warm, steady mentor—short curly silver hair, golden-ochre constellation coat with teal cuffs, and an unhurried, welcoming presence.",
+      "palette": [
+        {
+          "name": "Academy Ochre",
+          "hex": "#C88E3B",
+          "usage": "Long star-embroidered teaching coat"
+        },
+        {
+          "name": "Luma Teal Cuff",
+          "hex": "#2E7880",
+          "usage": "Embroidered cuff trim and collar accents"
+        },
+        {
+          "name": "Silver Curl",
+          "hex": "#D5D9E0",
+          "usage": "Short curly silver hair"
+        },
+        {
+          "name": "Warm Linen Cream",
+          "hex": "#EFE3CC",
+          "usage": "Collared blouse and folded welcome blanket"
+        },
+        {
+          "name": "Starling Brass",
+          "hex": "#D9A944",
+          "usage": "Academy star brooch"
+        }
+      ],
+      "sheets": [
+        {
+          "stage": "Pencil Sheet",
+          "title": "Turnaround, Gentle Expressions & Teaching Poses",
+          "caption": "Three-angle turnaround showing coat embroidery and star brooch, four patient expressions, kneeling for one quiet 'hello,' and walking with her academy blanket and notebook.",
+          "src": "assets/studio/teacher-mira/pencil-sheet.png",
+          "alt": "Penciled character model sheet of Teacher Mira showing three-angle turnaround, four warm expressions, kneeling in greeting, and carrying a folded blanket and notebook."
+        },
+        {
+          "stage": "Polished Art",
+          "title": "Canonical Portrait — Starling Academy Classroom",
+          "caption": "Teacher Mira smiling warmly in her ochre star-patterned coat inside Starling Academy.",
+          "src": "assets/characters/teacher-mira.png",
+          "alt": "Polished storybook portrait of silver-haired Teacher Mira smiling in her ochre star-patterned coat at Starling Academy."
+        }
+      ],
+      "guardrails": [
+        "Keep Mira's body language unhurried, attentive, and grounded—especially when kneeling to meet small or shy learners at eye level.",
+        "Preserve her short curly silver hair, ochre star-embroidered coat, teal cuffs, and star brooch."
+      ]
+    }
+  },
+  {
+    "id": "starblaze",
+    "name": "Starblaze (Blaze)",
+    "aliases": [
+      "Starblaze",
+      "Blaze",
+      "First Mate Starblaze"
+    ],
+    "kind": "person",
+    "role": "First mate, cosmic navigator & keeper of the honest log",
+    "summary": "A steady voice on the communicator, a radiant grin at the star-chart console, and an official log that even the captain cannot edit to escape a good joke.",
+    "appearance": "First heard only over the communicator in The Great Galactic Sock Caper; in New Horizons studio art, Blaze steps into full view with stylish dark cat-eye glasses, a close-cropped silhouette or black knit headscarf wrap, warm sparkling eyes, a deep forest-teal tunic, and a flowing burnt-amber and crimson cape embroidered with golden constellations.",
+    "image": "assets/characters/starblaze.png",
+    "imageAlt": "Starblaze (Blaze) smiles warmly in her dark cat-eye glasses, deep-teal tunic, and burnt-amber star-embroidered cape beside an antique brass communicator.",
+    "imagePosition": "50% 35%",
+    "storyIds": [
+      "sockCaper"
+    ],
+    "established": [
+      "Starblaze contacts Captain Starbeard through a communicator after instruments detect a missing sock. Starblaze accepts Uni's improved mission name and stays with the investigation by radio.",
+      "Starblaze explains that small clothes can hide inside larger ones and that static electricity can make a dry sock cling to another object. When Uni finds her purple sock on Starbeard's cape, Starblaze identifies the actual cause: it stuck there after leaving the dryer.",
+      "The First Mate's Log records both the recovery of Uni's sock and the rescue of somebody else's red-and-white striped sock. Starblaze also records that the captain is suspiciously fuzzy and refuses his request to remove that observation."
+    ],
+    "backstory": [
+      "Starblaze—called Blaze by her closest crewmates—learned the craft of keeping a ship's log by recording the little things grand expedition accounts tend to miss: a tired explorer's rest, a clever question, the exact moment static electricity turned a laundry mystery into a galactic quest.",
+      "When she steps out from behind the communicator to join Starbeard and the expanded crew on planetary and starway journeys aboard Herbie, Blaze brings equal parts calm scientific clarity, warm laughter, and unshakable courage. She charts routes that leave room for both bold leaps and gentle detours."
+    ],
+    "relationships": [
+      {
+        "name": "Starbeard",
+        "detail": "Captain, partner in exploration, and frequent subject of her famously honest First Mate's Log."
+      },
+      {
+        "name": "Herbie",
+        "detail": "The cheerful sentient AI shuttle whose holographic star-map dashboard Blaze loves to co-navigate."
+      },
+      {
+        "name": "Uni",
+        "detail": "Accepts her mission name, explains the static-electricity clues, and celebrates rescuing the wrong sock."
+      },
+      {
+        "name": "Hana",
+        "detail": "Shares a quiet love of thoughtful observation, art, and wonder."
+      },
+      {
+        "name": "Otto",
+        "detail": "Cheers on his boundless curiosity and rocket-building inventions."
+      },
+      {
+        "name": "Noodle",
+        "detail": "Happy recipient of Noodle's giant, velvety Great Dane lean-ins."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "sockCaper",
+        "location": "manuscripts/book-2-great-galactic-sock-caper.md: communicator introduction, laundry-room explanation, wrong-sock rescue, static reveal, and closing log; index.html #sock-caper-page-4-title, #sock-caper-page-7-title, #sock-caper-page-8-title, #sock-caper-page-11-title, #sock-caper-page-12-title."
+      }
+    ],
+    "notes": [
+      "Same character as First Mate Starblaze from The Great Galactic Sock Caper; her physical appearance and visual model sheets belong to New Horizons studio canon while preserving the Sock Caper's radio-only presentation.",
+      "Blaze and Herbie are distinct characters: Herbie is an independent sentient AI transport shuttle."
+    ],
+    "production": {
+      "summary": "Blaze pairs radiant warmth with crisp navigator poise—keep her dark cat-eye glasses, burnt-amber starry cape, and deep teal tunic consistent across communicator logs and Herbie voyages.",
+      "palette": [
+        {
+          "name": "Starblaze Amber",
+          "hex": "#B95D29",
+          "usage": "Flowing constellation-embroidered cape"
+        },
+        {
+          "name": "Navigator Teal",
+          "hex": "#1D5E63",
+          "usage": "Structured long explorer tunic"
+        },
+        {
+          "name": "Obsidian Cat-Eye",
+          "hex": "#1F2127",
+          "usage": "Signature cat-eye glasses & knit wrap/scarf"
+        },
+        {
+          "name": "Logbook Brass Gold",
+          "hex": "#E2B552",
+          "usage": "Constellation stitching, clasp & brass communicator"
+        },
+        {
+          "name": "Saddle Leather",
+          "hex": "#5D3B26",
+          "usage": "Belt, logbook binding & explorer boots"
+        }
+      ],
+      "sheets": [
+        {
+          "stage": "Pencil Sheet",
+          "title": "Turnaround, Expressions & Navigator Poses",
+          "caption": "Three-angle proportion turnaround, four warm expressive headshots with cat-eye glasses consistency, communicator check-in, and star-chart striding pose.",
+          "src": "assets/studio/starblaze/pencil-sheet.png",
+          "alt": "Penciled animator model sheet of Starblaze (Blaze) showing front, three-quarter, and back turnarounds, four expressions, and action poses."
+        },
+        {
+          "stage": "Rough Study",
+          "title": "Ink & Watercolor Communicator & Cloak Study",
+          "caption": "Loose sepia-ink and watercolor studies showing Blaze smiling over her brass communicator and First Mate's Logbook, paired with a billowing stardust movement study.",
+          "src": "assets/studio/starblaze/watercolor-study.png",
+          "alt": "Loose sepia-ink and watercolor concept study of Starblaze at her brass communicator and striding beneath a golden stardust ribbon."
+        },
+        {
+          "stage": "Polished Art",
+          "title": "Canonical Portrait — First Mate Starblaze",
+          "caption": "Finished storybook portrait defining Blaze's exact amber-and-teal color harmonies and warm, witty expression.",
+          "src": "assets/studio/starblaze/polished-portrait.png",
+          "alt": "Polished storybook portrait of Starblaze (Blaze) wearing cat-eye glasses, deep-teal tunic, and burnt-amber star-embroidered cape."
+        },
+        {
+          "stage": "Polished Art",
+          "title": "Starbeard & Blaze Aboard Herbie",
+          "caption": "Starbeard and Blaze charting a glowing spiral nebula together from Herbie's panoramic cockpit while Noodle naps peacefully on a starry quilt in the open rear bay.",
+          "src": "assets/studio/starblaze/polished-in-herbie.png",
+          "alt": "Polished storybook illustration of Starbeard and Starblaze cruising through starry clouds inside Herbie, the red-and-silver VW ID. Buzz shuttle, with Noodle asleep in the back."
+        }
+      ],
+      "guardrails": [
+        "Keep Blaze's dark cat-eye glasses clean, symmetrical, and expressive—never obscure her bright eyes.",
+        "Her cape flows in rich burnt-amber and crimson-sienna embroidered with fine golden constellations over a deep forest-teal tunic.",
+        "Honor both her close-cropped look and her cozy black knit wrap/scarf depending on the setting."
+      ]
+    },
+    "newHorizons": true
+  },
+  {
+    "id": "herbie",
+    "name": "Herbie",
+    "aliases": [
+      "Herbie the AI Shuttle",
+      "Shuttle Herbie"
+    ],
+    "kind": "being",
+    "role": "Sentient AI cosmic transport shuttle",
+    "summary": "Part retro-futuristic cosmic love-bus, part cheerful self-piloting friend—always ready to hover above mountain passes with room for the whole crew and Noodle's giant pillow.",
+    "appearance": "A gleaming two-tone crimson-red and moon-silver electric bus shuttle inspired by a classic rounded van silhouette: bold V-shaped hood line, circular golden compass-star medallion on the nose, expressive glowing golden-blue LED headlamps, a brass star-antenna on the silver roof, retractable teal-and-gold hover-rings beneath all four wheels, and a warm starlit family cabin.",
+    "image": "assets/characters/herbie.png",
+    "imageAlt": "Herbie, a cheerful red-and-silver two-tone cosmic AI transport shuttle with glowing golden headlamps and teal hover-rings, hovers above a moonlit mountain launch pad.",
+    "imagePosition": "50% 55%",
+    "storyIds": [],
+    "established": [
+      "Introduced in New Horizons studio canon as an independent sentient AI character—not merely a vehicle—who serves as the crew's loyal planetary and starway transport shuttle."
+    ],
+    "backstory": [
+      "Herbie woke up with a built-in fondness for scenic detours, cozy cabin lighting, and making sure nobody gets left behind at the launch pad. While starships like the Cosmic Wanderer cross deep galactic trenches, Herbie excels at landing smoothly on winding mountain overlooks, gliding over twilight clouds on whispering teal hover-rings, and rolling open its wide sliding side door right beside a campfire.",
+      "Herbie communicates through cheerful musical chimes from its brass roof star-antenna, subtle warm winks of its golden LED headlamps, and helpful floating star-maps projected across the dashboard. The middle cabin floor is permanently measured to fit Noodle's giant star-patterned pillow."
+    ],
+    "relationships": [
+      {
+        "name": "Starbeard",
+        "detail": "Captain and joyful co-pilot who trusts Herbie to find the scenic starlight route."
+      },
+      {
+        "name": "Starblaze",
+        "detail": "Navigator who pairs her First Mate's Log with Herbie's holographic dashboard charts."
+      },
+      {
+        "name": "Noodle",
+        "detail": "Favorite back-seat passenger, with an extra-wide starry floor cushion reserved just for her."
+      },
+      {
+        "name": "Pip",
+        "detail": "Fellow magical AI mind—Herbie loves chiming gently so Pip never feels startled."
+      },
+      {
+        "name": "E",
+        "detail": "Tinker-wizard friend who occasionally upgrades Herbie's hover-rings (under strict fire-extinguisher supervision)."
+      }
+    ],
+    "sources": [],
+    "notes": [
+      "New Horizons studio lore: Herbie is its own distinct sentient AI character, separate from Starblaze, the Cosmic Wanderer, and the Starlight Wanderer."
+    ],
+    "production": {
+      "summary": "Herbie conveys personality through sleek automotive charm—expressive LED headlamp glow and musical antenna chimes—never a literal cartoon mouth on the bumper.",
+      "palette": [
+        {
+          "name": "Herbie Cherry Crimson",
+          "hex": "#9E1F2E",
+          "usage": "Lower two-tone hull, doors & classic V-hood line"
+        },
+        {
+          "name": "Moonbeam Silver",
+          "hex": "#CFD6DF",
+          "usage": "Upper roof, hood inset & pillars"
+        },
+        {
+          "name": "Compass Star Gold",
+          "hex": "#E3B652",
+          "usage": "Nose medallion, roof star-antenna & warm headlamp glow"
+        },
+        {
+          "name": "Hover-Ring Teal",
+          "hex": "#58D5C9",
+          "usage": "Glowing magnetic lift rings beneath the wheels"
+        },
+        {
+          "name": "Cabin Warm Tan",
+          "hex": "#C88E55",
+          "usage": "Cozy sunlit interior seats & rolled star charts"
+        }
+      ],
+      "sheets": [
+        {
+          "stage": "Pencil Sheet",
+          "title": "Orthographic Turnaround, Headlamp Moods & Cabin Cutaway",
+          "caption": "Front, rear, side, and three-quarter turnaround views, four expressive headlamp/antenna moods (welcome, wink, night cruise, launch chime), hover-ring deployment, and Noodle's cabin cushion.",
+          "src": "assets/studio/herbie/pencil-sheet.png",
+          "alt": "Penciled orthographic vehicle and character model sheet for Herbie showing front, side, and rear views, four headlamp mood expressions, hover rings, and open sliding cabin cutaway."
+        },
+        {
+          "stage": "Rough Study",
+          "title": "Ink & Watercolor Liftoff & Cozy Cabin Wash",
+          "caption": "Loose ink-and-watercolor exploration of Herbie lifting off a dusk stone overlook on glowing teal rings alongside a warm hanging-lantern interior study.",
+          "src": "assets/studio/herbie/watercolor-study.png",
+          "alt": "Loose ink and watercolor concept study of Herbie hovering off a twilight mountain overlook alongside a warm cutaway cabin study."
+        },
+        {
+          "stage": "Polished Art",
+          "title": "Canonical Shuttle Portrait — Moonlit Launch Pad",
+          "caption": "Finished storybook portrait defining Herbie's exact crimson-and-silver two-tone bodywork, golden compass-star nose emblem, and soft stardust trail.",
+          "src": "assets/studio/herbie/polished-shuttle.png",
+          "alt": "Polished storybook portrait of Herbie hovering on glowing teal rings above a starry mountain overlook."
+        }
+      ],
+      "guardrails": [
+        "Always use the circular golden compass-star medallion on Herbie's front nose—never real-world automaker logos or license plate text.",
+        "Express Herbie's emotions solely through subtle headlamp warmth/winks, gentle hover bounce, and roof star-antenna chimes (no drawn mouths on the grille).",
+        "Preserve the crisp crimson-red lower body / moon-silver upper roof split and cozy warm cabin glow."
+      ]
+    },
+    "newHorizons": true
+  },
+  {
+    "id": "otto",
+    "name": "Otto",
+    "aliases": [],
+    "kind": "person",
+    "role": "Curious young explorer & dinosaur-constellation spotter",
+    "summary": "A bright-eyed little adventurer with a fearless giggle, pockets full of moon-pebbles, and an uncanny talent for spotting dinosaurs in every star cluster.",
+    "appearance": "A joyful young boy with short sandy-gold hair and a lively cowlick, rosy freckled cheeks, a cozy ochre-and-cream striped sweater beneath teal star-quilted overalls, a navy-and-gold star-patched explorer vest, a starry little backpack, and sturdy brown lace-up adventure boots.",
+    "image": "assets/characters/otto.png",
+    "imageAlt": "Otto smiles brightly in his striped sweater, star-quilted teal overalls, and starry explorer vest surrounded by glowing stars.",
+    "imagePosition": "50% 35%",
+    "storyIds": [],
+    "established": [
+      "Introduced in New Horizons studio canon keeping his own name, Otto, as one of the youngest explorers joining the expanded crew."
+    ],
+    "backstory": [
+      "Otto believes every good expedition begins with a sturdy tower of blocks, a pocketful of shiny moon-pebbles, and a very loud countdown before launch. Where older navigators see classical star charts, Otto immediately points out Brontosaurus Nebulae and T-Rex Comets—and somehow his dinosaur landmarks always lead the crew straight to something marvelous.",
+      "He loves running alongside Noodle (who is easily twice his height and delighted to match his bounce), trading sketches with Hana, and asking Starbeard whether the next planet has both snacks and rockets."
+    ],
+    "relationships": [
+      {
+        "name": "Hana",
+        "detail": "Big-hearted older fellow explorer who shares origami starlight cranes with him."
+      },
+      {
+        "name": "Juliet",
+        "detail": "Fellow young star-mapper who cheers on his newest constellation discoveries."
+      },
+      {
+        "name": "Starblaze",
+        "detail": "Warm navigator who records Otto's dinosaur constellations right into the official log."
+      },
+      {
+        "name": "Starbeard",
+        "detail": "Captain who always leaves room in the cockpit for one more eager countdown."
+      },
+      {
+        "name": "Noodle",
+        "detail": "Giant, goofy playmate who happily lowers her enormous nose to Otto's level for boops."
+      }
+    ],
+    "sources": [],
+    "notes": [
+      "New Horizons studio lore: Otto keeps his own name as a joyful storybook explorer."
+    ],
+    "production": {
+      "summary": "Keep Otto's proportions lively, toddler-to-young-child agile, and brimming with curiosity—sandy cowlick, striped knit sleeves, and star-quilted teal overalls.",
+      "palette": [
+        {
+          "name": "Explorer Teal Denim",
+          "hex": "#336E7B",
+          "usage": "Star-quilted overalls"
+        },
+        {
+          "name": "Honeycomb Ochre",
+          "hex": "#C98D32",
+          "usage": "Striped cozy knit sweater"
+        },
+        {
+          "name": "Sandy Cowlick Gold",
+          "hex": "#B78346",
+          "usage": "Short tousled hair"
+        },
+        {
+          "name": "Midnight Star Vest",
+          "hex": "#21365A",
+          "usage": "Star-patched vest & adventure backpack"
+        },
+        {
+          "name": "Rocket Brass",
+          "hex": "#E7BE58",
+          "usage": "Toy starlight rocket & embroidered stars"
+        },
+        {
+          "name": "Trail Boot Brown",
+          "hex": "#6E4326",
+          "usage": "Lace-up adventure boots"
+        }
+      ],
+      "sheets": [
+        {
+          "stage": "Pencil Sheet",
+          "title": "Turnaround, Expressions & Dinosaur-Spotting Poses",
+          "caption": "Three-pose full-body turnaround with star backpack detail, four adorable expressions (amazed wonder, giggling joyful, determined explorer, cozy sleepy), pointing to a star dinosaur, and running with his toy rocket.",
+          "src": "assets/studio/otto/pencil-sheet.png",
+          "alt": "Penciled animator model sheet of Otto showing front, three-quarter, and back turnarounds, four labeled expressions, pointing at a dinosaur constellation, and running with a toy rocket."
+        },
+        {
+          "stage": "Rough Study",
+          "title": "Soft-Pastel Rocket Blocks & Dino-Star Study",
+          "caption": "Loose soft-pastel studies of Otto stacking glowing moon-pebbles beside a starlight toy rocket and skipping joyfully beneath golden dinosaur constellations.",
+          "src": "assets/studio/otto/pastel-study.png",
+          "alt": "Loose soft-pastel concept study of Otto building with glowing blocks and moon pebbles and skipping beneath golden dinosaur constellations."
+        },
+        {
+          "stage": "Polished Art",
+          "title": "Canonical Portrait — Young Explorer Otto",
+          "caption": "Finished storybook portrait establishing Otto's warm freckled smile, sandy cowlick, and cozy starry outfit.",
+          "src": "assets/studio/otto/polished-portrait.png",
+          "alt": "Polished storybook portrait of Otto smiling warmly in his starry explorer outfit."
+        }
+      ],
+      "guardrails": [
+        "Maintain Otto's youthful proportions, playful cowlick, bright freckles, and open joyous energy.",
+        "Striped ochre-and-cream sleeves peek out beneath his star-quilted teal overalls and optional star-patched vest."
+      ]
+    },
+    "newHorizons": true
+  },
+  {
+    "id": "hana",
+    "name": "Hana",
+    "aliases": [],
+    "kind": "person",
+    "role": "Observant artist & origami paper-crane navigator",
+    "summary": "A quiet, creative gaze, a glowing silver crescent hairpin, and a sketchbook whose folded paper cranes drift off the page to light aurora paths.",
+    "appearance": "A graceful, thoughtful young explorer with long flowing straight dark chestnut-brown hair tucked behind one ear with a glowing silver crescent-moon hairpin, expressive warm dark eyes, a sage-teal and twilight-plum constellation-piped cardigan over a soft cream shirt, a worn leather sketchbook satchel, and buckled twilight-indigo boots.",
+    "image": "assets/characters/hana.png",
+    "imageAlt": "Hana sits by a panoramic aurora window sketching with a glowing silver quill as luminous origami paper cranes float from her notebook into the night sky.",
+    "imagePosition": "62% 38%",
+    "storyIds": [],
+    "established": [
+      "Introduced in New Horizons studio canon keeping her own name, Hana, as a creative, observant young explorer joining the expanded crew."
+    ],
+    "backstory": [
+      "Hana notices the quiet harmonies that louder adventures hurry past: the way an aurora shifts from mint to violet before a breeze arrives, or how a shy creature watches from behind a doorway before deciding to say hello. Whenever the crew visits a new world, Hana sketches its patterns in her satchel notebook with a luminous silver-tipped quill.",
+      "Her favorite magic is gentle and handmade—folding star-chart scraps into tiny glowing origami paper cranes that flutter ahead like lantern-guides to show tired travelers the warmest trail home."
+    ],
+    "relationships": [
+      {
+        "name": "Otto",
+        "detail": "Younger fellow explorer who delights in chasing her floating glowing paper cranes."
+      },
+      {
+        "name": "Juliet",
+        "detail": "Kindred star-chart artist—Juliet draws first impressions while Hana folds routes into light."
+      },
+      {
+        "name": "Starblaze",
+        "detail": "Encouraging mentor who admires Hana's sharp eye for detail."
+      },
+      {
+        "name": "Starbeard",
+        "detail": "Captain who always saves the best panoramic window seat for Hana's sketching."
+      },
+      {
+        "name": "Teacher Mira",
+        "detail": "Shares Hana's patient appreciation for learners who observe deeply before speaking."
+      }
+    ],
+    "sources": [],
+    "notes": [
+      "New Horizons studio lore: Hana keeps her own name as an observant storybook artist and navigator."
+    ],
+    "production": {
+      "summary": "Keep Hana's silhouette calm, poetic, and expressive—long straight dark hair, silver crescent hairpin, sage-teal and twilight-plum cardigan, and glowing origami cranes.",
+      "palette": [
+        {
+          "name": "Aurora Sage Teal",
+          "hex": "#5E9A96",
+          "usage": "Main knit cardigan body"
+        },
+        {
+          "name": "Twilight Plum",
+          "hex": "#664C78",
+          "usage": "Constellation-stitched cardigan yoke & cuffs"
+        },
+        {
+          "name": "Deep Chestnut Hair",
+          "hex": "#3B281E",
+          "usage": "Long straight flowing dark brown hair"
+        },
+        {
+          "name": "Crescent Moon Silver",
+          "hex": "#DCE6F2",
+          "usage": "Signature glowing crescent hairpin & drawing quill"
+        },
+        {
+          "name": "Origami Crane Gold",
+          "hex": "#F4DC96",
+          "usage": "Luminous folded starlight paper cranes"
+        },
+        {
+          "name": "Satchel Saddle Leather",
+          "hex": "#6C452C",
+          "usage": "Crossbody sketchbook satchel"
+        }
+      ],
+      "sheets": [
+        {
+          "stage": "Pencil Sheet",
+          "title": "Turnaround, Expressions & Origami Crane Poses",
+          "caption": "Three-angle turnaround with sketchbook satchel and buckled boots, four gentle expressions, sketching cross-legged with her glowing quill, and releasing a tiny starlight paper crane.",
+          "src": "assets/studio/hana/pencil-sheet.png",
+          "alt": "Penciled animator model sheet of Hana showing three-angle turnaround, four expressions, sketching with a glowing quill, and releasing a tiny paper crane."
+        },
+        {
+          "stage": "Rough Study",
+          "title": "Ink & Watercolor Origami Crane & Aurora Study",
+          "caption": "Loose ink-and-watercolor vignettes of Hana peacefully folding a glowing paper crane and gazing upward as a flock rises into a watery sage-and-plum aurora.",
+          "src": "assets/studio/hana/watercolor-study.png",
+          "alt": "Loose ink and watercolor concept study of Hana folding a glowing origami crane and watching cranes float into a watercolor aurora."
+        },
+        {
+          "stage": "Polished Art",
+          "title": "Canonical Portrait — Observatory Window & Paper Cranes",
+          "caption": "Finished storybook portrait defining Hana's warm almond eyes, silver crescent hairpin, sage-and-plum constellation cardigan, and floating starlight cranes.",
+          "src": "assets/studio/hana/polished-portrait.png",
+          "alt": "Polished storybook portrait of Hana seated by a panoramic aurora window sketching as glowing origami paper cranes float upward."
+        }
+      ],
+      "guardrails": [
+        "Always include Hana's small glowing silver crescent-moon hairpin tucked into her long straight dark brown hair.",
+        "Keep her mood gently confident, observant, and warm—she radiates calm creativity rather than frantic energy."
+      ]
+    },
+    "newHorizons": true
+  },
+  {
+    "id": "noodle",
+    "name": "Noodle",
+    "aliases": [
+      "Noodle the Great Dane"
+    ],
+    "kind": "creature",
+    "role": "Starbeard's Great Dane service dog & self-proclaimed lap dog",
+    "summary": "A towering, velvety, goofy Great Dane with a heart the size of a planet—completely convinced she is a tiny lap dog even though her head alone is the size of most people's laps.",
+    "appearance": "A tall, lanky, sleek dark charcoal-black Great Dane with long velvety floppy ears, soulful warm amber-brown eyes, a soft dusting of silver along her muzzle, white-tipped paws, a bright crimson starry bandana, and a quilted midnight-blue constellation service vest with a brass star badge.",
+    "image": "assets/characters/noodle.png",
+    "imageAlt": "Noodle, a sleek charcoal-black Great Dane wearing a crimson starry bandana and midnight-blue constellation vest, blissfully squeezes herself into a too-small starlit armchair.",
+    "imagePosition": "45% 45%",
+    "storyIds": [],
+    "established": [
+      "Introduced in New Horizons studio canon as Starbeard's loyal, endlessly goofy Great Dane service dog who adores attention and believes every chair, cushion, and lap was built just for her."
+    ],
+    "backstory": [
+      "Noodle takes her job looking after Starbeard very seriously—and takes receiving belly rubs, ear scratches, and lap-cuddles even more seriously. Whenever anyone sits down to read a star chart, Noodle carefully backs her impossibly long legs into place and drapes her enormous velvet head squarely across their knees with a blissful sigh.",
+      "Aboard Herbie, she claims the giant star-patterned floor pillow whenever she isn't sticking her nose gently over the front seats to check on navigation. One happy tail-wag from Noodle can clear an entire coffee table of loose maps, yet she steps around tiny friends like Star, Pip, and Admiral Pigeon with astonishing, tiptoeing gentleness."
+    ],
+    "relationships": [
+      {
+        "name": "Starbeard",
+        "detail": "Her beloved captain and favorite person to lean her entire hundred-pound weight against."
+      },
+      {
+        "name": "Herbie",
+        "detail": "Keeps a dedicated extra-large starry cushion right inside the sliding door for Noodle's road-trip naps."
+      },
+      {
+        "name": "Juliet",
+        "detail": "Generous giver of behind-the-ear scratches and co-conspirator in armchair cuddles."
+      },
+      {
+        "name": "Starblaze",
+        "detail": "Loves giving Noodle gentle forehead pets while charting routes."
+      },
+      {
+        "name": "Otto",
+        "detail": "Favorite zoomie partner who giggles whenever Noodle bows down to play."
+      },
+      {
+        "name": "Star",
+        "detail": "Tiny blue companion who sometimes naps right between Noodle's giant front paws."
+      }
+    ],
+    "sources": [],
+    "notes": [
+      "New Horizons studio lore: Noodle keeps her own name and unmistakable Great Dane lap-dog comedy."
+    ],
+    "production": {
+      "summary": "Emphasize Noodle's hilarious scale contrast—enormous affectionate head, impossibly long gangly Great Dane legs, soulful eyes begging for attention, and velvety dark coat.",
+      "palette": [
+        {
+          "name": "Velvet Dane Charcoal",
+          "hex": "#22262C",
+          "usage": "Sleek dark charcoal-black coat"
+        },
+        {
+          "name": "Muzzle Frost Silver",
+          "hex": "#9EA7B0",
+          "usage": "Gentle silver muzzle dusting & white toe tips"
+        },
+        {
+          "name": "Attention Crimson",
+          "hex": "#A82433",
+          "usage": "Constellation-stitched starry bandana"
+        },
+        {
+          "name": "Service Vest Navy",
+          "hex": "#1E3A63",
+          "usage": "Quilted midnight-blue service vest"
+        },
+        {
+          "name": "Star Badge Brass",
+          "hex": "#E0B24C",
+          "usage": "Brass star emblem & vest piping"
+        },
+        {
+          "name": "Soulful Amber",
+          "hex": "#C47D34",
+          "usage": "Warm adoring puppy-dog eyes"
+        }
+      ],
+      "sheets": [
+        {
+          "stage": "Pencil Sheet",
+          "title": "Great Dane Turnaround, Goofy Faces & 'Lap Dog' Poses",
+          "caption": "Tall, lanky three-pose turnaround, four expressive Great Dane headshots (happy tongue grin, giant puppy eyes, flipped-up floppy ear, heavy chin rest), squeezed upside-down into a tiny armchair, and playful play-bow zoomies.",
+          "src": "assets/studio/noodle/pencil-sheet.png",
+          "alt": "Penciled animator model sheet of Noodle the Great Dane showing standing and sitting turnarounds, four goofy expressions, squeezing into a tiny armchair, and a play-bow zoomie pose."
+        },
+        {
+          "stage": "Rough Study",
+          "title": "Soft-Pastel & Charcoal Cuddle & Zoomie Study",
+          "caption": "Loose chalk-pastel and charcoal vignettes contrasting Noodle's soulful 'please pet me' eyes on a starry quilt with her bounding gangly ears-flying joy.",
+          "src": "assets/studio/noodle/pastel-study.png",
+          "alt": "Loose pastel and charcoal concept study of Noodle resting her big head on a starry quilt looking up for pets and bounding joyfully with ears flying."
+        },
+        {
+          "stage": "Polished Art",
+          "title": "Canonical Portrait — The Giant Lap Dog",
+          "caption": "Finished storybook portrait capturing Noodle happily curled into an observatory armchair far too small for her long paws.",
+          "src": "assets/studio/noodle/polished-portrait.png",
+          "alt": "Polished storybook portrait of Noodle the charcoal-black Great Dane happily curled into a cozy too-small observatory armchair."
+        }
+      ],
+      "guardrails": [
+        "Preserve authentic Great Dane proportions: long noble snout, big velvety floppy ears, deep chest, and hilariously long legs and paws.",
+        "Always include her crimson starry bandana and (when on duty/voyage) her quilted midnight-blue constellation vest with brass star badge.",
+        "Keep her comedy warm and loving—she is clumsy only out of sheer enthusiasm for cuddles."
+      ]
+    },
+    "newHorizons": true
+  },
+  {
+    "id": "uncle-tio",
+    "name": "Uncle Tio",
+    "aliases": [
+      "Tio"
+    ],
+    "kind": "person",
+    "role": "Big-hearted cosmic uncle — 'Un Gran Abrazo!'",
+    "summary": "Arms thrown wide before you even finish stepping off the shuttle, a laugh that warms the whole starport, and a greeting everyone hears from across the galaxy: 'Un Gran Abrazo!'",
+    "appearance": "A warm, sturdy, endlessly welcoming uncle with neatly trimmed silver-salt-and-pepper hair and beard, crinkled laughing eyes, a quilted terracotta-and-deep-cobalt patchwork traveler's vest embroidered with golden starbursts over a cozy cream henley tunic, crossed leather satchel straps, and a glowing brass sun-compass medallion.",
+    "image": "assets/characters/uncle-tio.png",
+    "imageAlt": "Uncle Tio throws both arms wide open with a radiant smile on a lantern-lit starport veranda as golden stardust swirls around him.",
+    "imagePosition": "50% 35%",
+    "storyIds": [],
+    "established": [
+      "Introduced in New Horizons studio canon as the beloved family uncle famous for throwing his arms open wide and greeting every friend with 'Un Gran Abrazo!'"
+    ],
+    "backstory": [
+      "Uncle Tio measures a voyage not in light-years, but in how many people felt genuinely glad to see each other at the end of it. His twin leather satchels are packed with stories from far-flung starports, spare snacks for hungry young explorers, and a glowing brass sun-compass that always points toward whichever friend needs encouragement most.",
+      "Whether welcoming Starbeard's crew home onto a lantern-lit veranda or kneeling right down at eye level to let Otto and Juliet inspect his compass, Uncle Tio's signature 'Un Gran Abrazo!' turns every landing pad into family."
+    ],
+    "relationships": [
+      {
+        "name": "Starbeard",
+        "detail": "Cherished friend and fellow adventurer who always gets the biggest 'Un Gran Abrazo!' at dockside."
+      },
+      {
+        "name": "Juliet",
+        "detail": "Delights in his wide-open welcomes and glowing sun-compass tales."
+      },
+      {
+        "name": "Starblaze",
+        "detail": "Fellow keeper of warm welcomes and starport hospitality."
+      },
+      {
+        "name": "Otto",
+        "detail": "Loves kneeling beside Uncle Tio to inspect his compass and stories."
+      },
+      {
+        "name": "Hana",
+        "detail": "Often sketches the intricate sunburst stitching on Uncle Tio's patchwork vest."
+      },
+      {
+        "name": "Deacon",
+        "detail": "Kindred spirit of warmth, laughter, and steady kindness."
+      }
+    ],
+    "sources": [],
+    "notes": [
+      "New Horizons studio lore: Uncle Tio's catchphrase is always 'Un Gran Abrazo!'—keep his energy unmistakably joyful, generous, and welcoming."
+    ],
+    "production": {
+      "summary": "Open posture, crinkled laughing eyes, silver salt-and-pepper hair and tidy beard, and his signature quilted terracotta-and-cobalt starburst traveler's vest.",
+      "palette": [
+        {
+          "name": "Abrazo Terracotta",
+          "hex": "#A84928",
+          "usage": "Quilted patchwork traveler's vest"
+        },
+        {
+          "name": "Starport Cobalt",
+          "hex": "#254978",
+          "usage": "Contrasting constellation vest panels"
+        },
+        {
+          "name": "Sun-Compass Gold",
+          "hex": "#E7BA4F",
+          "usage": "Glowing brass medallion & starburst embroidery"
+        },
+        {
+          "name": "Silver Salt-and-Pepper",
+          "hex": "#C8CCD2",
+          "usage": "Short neat hair and smiling beard"
+        },
+        {
+          "name": "Henley Warm Cream",
+          "hex": "#E8DFCE",
+          "usage": "Rolled-sleeve cozy henley tunic"
+        },
+        {
+          "name": "Satchel Chestnut",
+          "hex": "#6A4024",
+          "usage": "Crossed leather straps & double explorer satchels"
+        }
+      ],
+      "sheets": [
+        {
+          "stage": "Pencil Sheet",
+          "title": "Turnaround, Warm Expressions & 'Un Gran Abrazo!' Poses",
+          "caption": "Three-angle turnaround showing crossed satchel straps and patchwork vest, four crinkled-eye expressions, striding forward with open hug arms, and kneeling to share his glowing sun-compass.",
+          "src": "assets/studio/uncle-tio/pencil-sheet.png",
+          "alt": "Penciled animator model sheet of Uncle Tio showing three-angle turnaround, four warm expressions, wide-open Un Gran Abrazo pose, and kneeling with his glowing sun-compass."
+        },
+        {
+          "stage": "Rough Study",
+          "title": "Ink & Watercolor Welcome & Storytelling Study",
+          "caption": "Loose sepia-ink and watercolor washes capturing his signature swirling-stardust open-arm stride and lantern-lit constellation storytelling.",
+          "src": "assets/studio/uncle-tio/watercolor-study.png",
+          "alt": "Loose sepia ink and watercolor concept study of Uncle Tio striding forward for a big hug and sitting by a lantern pointing at watercolor constellations."
+        },
+        {
+          "stage": "Polished Art",
+          "title": "Canonical Portrait — 'Un Gran Abrazo!'",
+          "caption": "Finished storybook portrait defining Uncle Tio's radiant smile, terracotta-and-cobalt patchwork vest, and welcoming golden stardust.",
+          "src": "assets/studio/uncle-tio/polished-portrait.png",
+          "alt": "Polished storybook portrait of Uncle Tio throwing both arms wide open on a lantern-lit starport veranda."
+        }
+      ],
+      "guardrails": [
+        "Keep Uncle Tio's hands open, expressive, and inviting—his silhouette should feel like a warm hug.",
+        "Always preserve the glowing brass sun-compass medallion on his crossed leather strap and his tidy silver salt-and-pepper beard."
+      ]
+    },
+    "newHorizons": true
+  },
+  {
+    "id": "e",
+    "name": "E",
+    "aliases": [
+      "Master E",
+      "Science-Wizard E"
+    ],
+    "kind": "person",
+    "role": "Supporting ally & master of science wizardry (and occasional sparks)",
+    "summary": "A brilliant tinker-wizard who can bend electricity, brass gears, and starlight chemistry to solve impossible problems—though something on the workbench may briefly catch fire along the way.",
+    "appearance": "A clever, cheerful young-adult inventor with short dark brown hair, dark rectangular glasses catching the glow of electric sparks, a neat short dark beard, brass safety goggles pushed up onto his forehead, and a buckled forest-teal laboratory coat with glowing copper circuit-constellation embroidery, rolled slightly singed cuffs, and pockets stuffed with wrenches and glowing vials.",
+    "image": "assets/characters/e.png",
+    "imageAlt": "E smiles sheepishly in his copper-circuit teal lab coat holding a crackling emerald Tesla flask while a tiny harmless flame puffs off a blueprint right beside his trusty brass fire extinguisher.",
+    "imagePosition": "50% 35%",
+    "storyIds": [],
+    "established": [
+      "Introduced in New Horizons studio canon as a recurring supporting character—a master of science wizardry who occasionally catches things on fire during wondrous experiments."
+    ],
+    "backstory": [
+      "Whenever Starbeard's crew encounters a jammed nebula coil, an obstinate crystal relay, or a machine that refuses to hum in key, they call E. To E, science and wizardry are simply the same joyful curiosity wearing safety goggles. His starship workshop gleams with copper coils, bubbling emerald flasks, and ingeniously cobbled-together contraptions that work brilliantly on the second try.",
+      "On the first try, a rolled blueprint or sleeve cuff has been known to burst into a cheerful, completely manageable puff of orange flame—which is why E always keeps a gleaming miniature brass fire extinguisher within arm's reach and wears the world's most endearing sheepish grin."
+    ],
+    "relationships": [
+      {
+        "name": "Starbeard",
+        "detail": "Trusted friend who brings E the galaxy's strangest mechanical puzzles—and stands two polite steps back during test ignition."
+      },
+      {
+        "name": "Herbie",
+        "detail": "Receives E's clever hover-ring tune-ups while keeping its cabin sprinklers politely on standby."
+      },
+      {
+        "name": "Pip",
+        "detail": "Fascinated fellow explorer of circuits, light beams, and why experiments sometimes go 'poof!'"
+      },
+      {
+        "name": "Starblaze",
+        "detail": "Faithfully logs both E's genius breakthroughs and his workbench fire count in the First Mate's Log."
+      },
+      {
+        "name": "Otto",
+        "detail": "Enthusiastic junior apprentice who thinks E's crackling blue sparks are the coolest magic in space."
+      }
+    ],
+    "sources": [],
+    "notes": [
+      "New Horizons studio lore: E is a recurring supporting character; all science-fire mishaps are strictly lighthearted, harmless picture-book comedy."
+    ],
+    "production": {
+      "summary": "Balance genuine brilliant-inventor charm with playful comedy: dark rectangular glasses, forehead brass goggles, copper-circuit teal lab coat, slightly singed cuffs, and his trusty mini brass fire extinguisher.",
+      "palette": [
+        {
+          "name": "Alchemist Lab Teal",
+          "hex": "#236868",
+          "usage": "Buckled science-wizard laboratory coat"
+        },
+        {
+          "name": "Circuit Copper",
+          "hex": "#C7783C",
+          "usage": "Glowing shoulder circuit embroidery & coils"
+        },
+        {
+          "name": "Tesla Flask Emerald",
+          "hex": "#49C76B",
+          "usage": "Bubbling glowing chemistry flasks"
+        },
+        {
+          "name": "Arc Spark Cyan",
+          "hex": "#54C7F2",
+          "usage": "Playful crackling electric arcs"
+        },
+        {
+          "name": "Oops-Fire Amber",
+          "hex": "#F08C2D",
+          "usage": "Comical harmless blueprint flames"
+        },
+        {
+          "name": "Extinguisher Brass",
+          "hex": "#C8953E",
+          "usage": "Safety goggles, wrenches & mini fire extinguisher"
+        }
+      ],
+      "sheets": [
+        {
+          "stage": "Pencil Sheet",
+          "title": "Turnaround, Eureka Faces & Fire-Extinguisher Poses",
+          "caption": "Three-angle turnaround with circuit-stitched coat and utility pockets, four expressions (eureka grin, goggles-down focus, soot-smudged sheepish smile, warm laugh), Tesla flask, and putting out a flaming scroll.",
+          "src": "assets/studio/e/pencil-sheet.png",
+          "alt": "Penciled animator model sheet of E showing three-angle turnaround, four expressions including a soot-smudged sheepish grin, holding a Tesla flask, and using a tiny brass fire extinguisher on a flaming scroll."
+        },
+        {
+          "stage": "Rough Study",
+          "title": "Sepia Ink & Spark-Wash Experiment Study",
+          "caption": "Energetic ink-and-watercolor sketches contrasting E's ecstatic goggles-down gear tinkering with his classic sheepish extinguisher moment beside a toasted blueprint.",
+          "src": "assets/studio/e/ink-study.png",
+          "alt": "Loose sepia ink and watercolor concept study of E tinkering excitedly with brass gears and electric sparks and grinning sheepishly with a brass fire extinguisher beside a smoking blueprint."
+        },
+        {
+          "stage": "Polished Art",
+          "title": "Canonical Portrait — Master of Science Wizardry",
+          "caption": "Finished storybook portrait defining E's warm clever likeness, copper-circuit teal lab coat, glowing emerald flask, and signature workbench flame.",
+          "src": "assets/studio/e/polished-portrait.png",
+          "alt": "Polished storybook portrait of E in his starship lab coat holding a crackling green flask beside a tiny flaming coil and brass fire extinguisher."
+        }
+      ],
+      "guardrails": [
+        "Keep E's dark rectangular glasses crisp (with brass goggles pushed up on his forehead unless actively tinkering).",
+        "Any workbench flames must look small, cozy, comical, and immediately under control with his signature miniature brass fire extinguisher nearby."
+      ]
+    },
+    "newHorizons": true
+  },
+  {
+    "id": "deacon",
+    "name": "Deacon",
+    "aliases": [
+      "Lantern-Keeper Deacon"
+    ],
+    "kind": "person",
+    "role": "Steadfast lantern-keeper, wise counselor & cherished friend",
+    "summary": "A steady hand holding a warm candle-lantern in twilight mist, a laugh that eases every worry, and the quiet wisdom that reminds travelers they never walk alone.",
+    "appearance": "A dignified, deeply warm older gentleman with silver hair, a full neatly kept silver-white beard, kind sparkling eyes, a slate-blue diamond-quilted starlight coat with gold embroidered lapels and cuffs over a cozy ribbed knit sweater, a woven cream-and-gold compass-star scarf, sturdy boots, and a glowing brass candle-lantern.",
+    "image": "assets/characters/deacon.png",
+    "imageAlt": "Deacon smiles with deep warmth and kindness in his slate-blue star-embroidered quilted coat and compass-star scarf while holding a glowing brass candle-lantern.",
+    "imagePosition": "50% 30%",
+    "storyIds": [],
+    "established": [
+      "Introduced in New Horizons studio canon as Deacon—a deeply cherished, wise, big-hearted guide and lantern-keeper woven into the heart of the crew's story."
+    ],
+    "backstory": [
+      "Deacon keeps a quiet beacon-hearth at the crossroads where weary star-travelers pause before choosing their next horizon. He never rushes a question or speaks over a quiet voice; instead, he pours two mugs of steaming tea, opens a well-worn book of stars, and listens until the listener discovers the courage they already carried inside.",
+      "When fog drifts across the skyways or a journey feels longer than expected, Deacon steps out onto the path with his warm brass candle-lantern held high—offering steady fellowship, hearty laughter, and a light gentle enough for even the youngest explorer to follow without fear."
+    ],
+    "relationships": [
+      {
+        "name": "Starbeard",
+        "detail": "Deeply trusted friend, confidant, and steady anchor of wisdom across every season."
+      },
+      {
+        "name": "Starblaze",
+        "detail": "Shares heartfelt tea-table counsel and deep mutual respect."
+      },
+      {
+        "name": "Juliet",
+        "detail": "Welcomes her big questions with gentle warmth and an unhurried smile."
+      },
+      {
+        "name": "Uncle Tio",
+        "detail": "Fellow bringer of laughter, comfort, and open-hearted hospitality."
+      },
+      {
+        "name": "Admiral Pigeon",
+        "detail": "Appreciates Deacon's steady habit of lighting the path so nobody falls behind."
+      }
+    ],
+    "sources": [],
+    "notes": [
+      "New Horizons studio lore: Deacon represents warmth, steadfast counsel, grace, and enduring friendship across the shared story world."
+    ],
+    "production": {
+      "summary": "Radiate calm strength, kindness, and dignity—silver hair and full beard, slate-blue diamond-quilted starlight coat, cream compass-star woven scarf, and warm brass candle-lantern.",
+      "palette": [
+        {
+          "name": "Twilight Slate Coat",
+          "hex": "#4B627A",
+          "usage": "Diamond-quilted star-embroidered long coat"
+        },
+        {
+          "name": "Lantern Candle Gold",
+          "hex": "#F1BD55",
+          "usage": "Warm brass candle-lantern glow & coat star trim"
+        },
+        {
+          "name": "Compass Scarf Cream",
+          "hex": "#E9DFCA",
+          "usage": "Woven compass-star scarf/stole"
+        },
+        {
+          "name": "Silver Wisdom",
+          "hex": "#D8DCE2",
+          "usage": "Silver hair and full warm beard"
+        },
+        {
+          "name": "Hearth Knit Slate",
+          "hex": "#334457",
+          "usage": "Ribbed cozy sweater underneath"
+        },
+        {
+          "name": "Warm Earth Boot",
+          "hex": "#6E5239",
+          "usage": "Trousers & sturdy traveler boots"
+        }
+      ],
+      "sheets": [
+        {
+          "stage": "Pencil Sheet",
+          "title": "Turnaround, Compassionate Expressions & Lantern Poses",
+          "caption": "Three-angle turnaround showing quilted star coat and woven compass-star scarf, four deeply warm expressions (reassuring smile, attentive listening, hearty laugh, calm courage), holding his lantern aloft, and sharing tea by firelight.",
+          "src": "assets/studio/deacon/pencil-sheet.png",
+          "alt": "Penciled animator model sheet of Deacon showing three-angle turnaround, four warm dignified expressions, holding a glowing lantern aloft, and sitting with warm tea by firelight."
+        },
+        {
+          "stage": "Rough Study",
+          "title": "Warm Ink & Lantern-Watercolor Study",
+          "caption": "Luminous loose ink-and-watercolor vignettes of Deacon lifting his golden candle-lantern against indigo twilight mist and smiling gently with a steaming teacup beside an open star book.",
+          "src": "assets/studio/deacon/watercolor-study.png",
+          "alt": "Loose ink and watercolor concept study of Deacon raising a glowing brass lantern against twilight mist and seated warmly with a steaming teacup and star book."
+        },
+        {
+          "stage": "Polished Art",
+          "title": "Canonical Portrait — Steadfast Lantern-Keeper",
+          "caption": "Finished storybook portrait defining Deacon's gentle dignity, slate-blue quilted star coat, compass-star scarf, and glowing lantern.",
+          "src": "assets/studio/deacon/polished-portrait.png",
+          "alt": "Polished storybook portrait of Deacon in his quilted slate-blue star coat and compass-star scarf holding a glowing brass candle-lantern."
+        }
+      ],
+      "guardrails": [
+        "Always portray Deacon with unhurried warmth, genuine smiling eyes, and grounded, reassuring posture.",
+        "Preserve his diamond-quilted slate-blue star coat, woven cream compass-star scarf, silver hair and full beard, and warm brass candle-lantern."
+      ]
+    },
+    "newHorizons": true
   }
 ]

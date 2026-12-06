@@ -1,46 +1,5 @@
 [
   {
-    "id": "starblaze",
-    "name": "Starblaze",
-    "kind": "being",
-    "role": "The first mate on the communicator",
-    "summary": "A steady voice, useful science, and an official log that even the captain cannot edit to escape a good joke.",
-    "appearance": "The story establishes a voice heard through a communicator. It gives Starblaze no physical description, species, or pronouns.",
-    "image": "assets/characters/starblaze.png",
-    "imageAlt": "An antique brass pocket communicator glows with bright blue-and-gold soundwaves as Starblaze’s voice comes through.",
-    "imagePosition": "50% 50%",
-    "storyIds": [
-      "sockCaper"
-    ],
-    "established": [
-      "Starblaze contacts Captain Starbeard through a communicator after instruments detect a missing sock. Starblaze accepts Uni's improved mission name and stays with the investigation by radio.",
-      "Starblaze explains that small clothes can hide inside larger ones and that static electricity can make a dry sock cling to another object. When Uni finds her purple sock on Starbeard's cape, Starblaze identifies the actual cause: it stuck there after leaving the dryer.",
-      "The First Mate's Log records both the recovery of Uni's sock and the rescue of somebody else's red-and-white striped sock. Starblaze also records that the captain is suspiciously fuzzy and refuses his request to remove that observation."
-    ],
-    "backstory": [
-      "Starblaze learned the craft of keeping a ship's log by recording the little things that grand expedition accounts tended to miss: a tired explorer's rest, a useful question, the moment a lost possession found its way toward home. Over time, those notes became as valuable as the route charts. Starblaze carries that habit into every mission, keeping the facts straight while leaving plenty of room for the crew's delightfully excessive names for ordinary problems."
-    ],
-    "relationships": [
-      {
-        "name": "Starbeard",
-        "detail": "Addresses him as captain, supports his investigation, and keeps an independent first mate's log."
-      },
-      {
-        "name": "Uni",
-        "detail": "Accepts her mission name, explains the clues, and recognizes the value of rescuing the wrong sock."
-      }
-    ],
-    "sources": [
-      {
-        "storyId": "sockCaper",
-        "location": "manuscripts/book-2-great-galactic-sock-caper.md: communicator introduction, laundry-room explanation, wrong-sock rescue, static reveal, and closing log; index.html #sock-caper-page-4-title, #sock-caper-page-7-title, #sock-caper-page-8-title, #sock-caper-page-11-title, #sock-caper-page-12-title."
-      }
-    ],
-    "notes": [
-      "Starblaze is distinct from Starbeard. A physical body, gender, species, and earlier meeting with the crew remain undescribed."
-    ]
-  },
-  {
     "id": "great-galactic-sock-thief",
     "name": "The Great Galactic Sock Thief of Sector Nine",
     "kind": "being",

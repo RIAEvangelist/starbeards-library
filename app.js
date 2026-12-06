@@ -1,5 +1,6 @@
 import arcaneThemeReady from 'arcane-os/modules/ThemeBootstrap.js';
 import { createCharacterDirectory } from './modules/character-directory.js';
+import { createLoreGuide } from './modules/lore-guide.js';
 import {
     createJuJuSpeech
 } from './speech-consumer.mjs';
@@ -53,7 +54,13 @@ const BOOKS = {
 };
 
 const pageBody = document.body;
-const characterDirectory = createCharacterDirectory(BOOKS);
+let loreGuide = null;
+const characterDirectory = createCharacterDirectory(BOOKS, function handleCastReady() {
+    loreGuide?.refresh();
+});
+loreGuide = createLoreGuide(BOOKS, function readCast() {
+    return characterDirectory.getCharacters();
+});
 const libraryView = document.querySelector('#library-view');
 const readerView = document.querySelector('#reader-view');
 const storyTrack = document.querySelector('#story-track');
@@ -791,6 +798,7 @@ function openBookById(bookId, sourceButton) {
     }
 
     characterDirectory.hide();
+    loreGuide.hide();
     if (window.location.hash !== '#book/' + bookId) {
         window.history.pushState(null, '', '#book/' + bookId);
     }
@@ -1117,6 +1125,15 @@ function handleResize() {
 
 function showLibraryRoute() {
     const hash = window.location.hash;
+    if (hash === '#lore' || hash.startsWith('#lore/')) {
+        returnToLibrary(false);
+        characterDirectory.hide();
+        libraryView.hidden = true;
+        characterDirectory.ensureLoaded();
+        loreGuide.show();
+        return;
+    }
+    loreGuide.hide();
     if (hash === '#characters' || hash.startsWith('#character/')) {
         returnToLibrary(false);
         libraryView.hidden = true;

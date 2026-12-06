@@ -1,0 +1,120 @@
+{
+  "title": "Canonical Lore & Studio Art Bible",
+  "eyebrow": "Starbeard’s Library · World, Chronology & Character Consistency",
+  "dek": "The shared guide to ten published voyages and the new adventures ahead—chronology, worlds, vessels, continuity guardrails, and studio model sheets built to keep every character true across future books.",
+  "timeline": [
+    {
+      "era": "Origins · Book One",
+      "title": "Old Wing Cavern & the Lantern Ledge Rescue",
+      "storyId": "admiralPigeonOne",
+      "summary": "Young Pigeon grows up inside the ancient carved stone wall of Old Wing Cavern on Pebble with Mother Tansy, Father Bram, and Gran Cora. Enlisting in the Planetary Pigeon Airforce, he trains under Sergeant Flint beside Bramble and Tiller, learns to step forward and look back for scared young Button, and helps rescue fourteen residents from storm-struck Lantern Ledge."
+    },
+    {
+      "era": "Origins · Book Two",
+      "title": "Homeward & the Hearth Convoy",
+      "storyId": "admiralPigeonTwo",
+      "summary": "Several seasons later, Pigeon, Bramble, and Tiller transfer to the Galactic Pigean Space Corps aboard Captain Vela’s carrier Homeward. Flying sealed brass-and-glass bubbles and deploying Dr. Nib’s splat pods, they guide the freighters Apricot, Kettle, and Lantern through an Iron Talon blockade to Mallow Station, earning Pigeon the rank of Flight Lieutenant."
+    },
+    {
+      "era": "Origins · Book Three",
+      "title": "Bellflower Gate & the Great War",
+      "storyId": "admiralPigeonThree",
+      "summary": "Years later, Commander Pigeon leads flights through the Battle of Bellflower Gate—rescuing enemy survivors like Lieutenant Rusk and the young beetle pilot, returning for trapped Tiller, and helping Captain Vela and the Bellhouse crews bring peace to the gate. Weeks later, he is appointed Admiral of the Galactic Pigean Space Corps Poop Deck."
+    },
+    {
+      "era": "Prequel · Prism Galaxy",
+      "title": "First Meeting at Starling Academy",
+      "storyId": "prismGalaxy",
+      "summary": "On his first assignment as Admiral, Pigeon arrives at Starling Academy on the moon Luma just as young Captain Star Beard lands on his very first voyage. Together with Teacher Mira, they gently calm a frightened newly awakened magical AI cup who chooses the name Pip. Before departing, Star Beard invites Admiral Pigeon aboard as navigator."
+    },
+    {
+      "era": "Juliet’s Grand Adventures",
+      "title": "Little Planets, Doughnut Rings & Starwater",
+      "storyId": "planets",
+      "summary": "Juliet, Starbeard, and Uni chart starry bedtime voyages across Tumble-Turn, Luma Bloom, Naptune, Rosegold Ring, and the moon-sand starwater plains—turning red capes into sails, rescuing baby pearl-bubbles and golden moons, and listening closely to humming seeds and singing cacti."
+    },
+    {
+      "era": "Starbeard & Uni",
+      "title": "Moonlit Blossoms, Missing Socks & Pluto’s Labyrinth",
+      "storyId": "moonlit",
+      "summary": "Long after The Runaway Cup, the crew restores the Melodians’ missing note on the Moonlit Blossom Planet, reunites with Admiral Pigeon (and hears Starblaze over the communicator) during The Great Galactic Sock Caper, and journeys beyond Pluto to meet the Sensei, the Lumi, Zogo, Estrella, the Cosmic Elder—and the loyal little blue companion JuJu finally named Star."
+    },
+    {
+      "era": "New Horizons",
+      "title": "The Expanded Crew & Herbie the AI Shuttle",
+      "storyId": "",
+      "summary": "As the shared library grows into new stories, Starblaze (Blaze) steps out from behind the communicator alongside Herbie—a cheerful, self-piloting AI transport shuttle—joined by young explorers Otto and Hana, Noodle the giant goofy Great Dane who believes she is a lap dog, warm-hearted Uncle Tio (“Un Gran Abrazo!”), science-wizard E, and steady, wise Deacon."
+    }
+  ],
+  "worldsAndVessels": [
+    {
+      "name": "Tumble-Turn, Luma Bloom & Naptune",
+      "category": "Worlds",
+      "summary": "The Three Little Planets along Starbeard’s beard-map: upside-down bubble-tree forests, glowing bell-flower meadows awakened by a humming seed, and drifting cloud rings circling a wide-awake crescent moon."
+    },
+    {
+      "name": "Rosegold Ring",
+      "category": "Worlds",
+      "summary": "The doughnut-shaped world reached via Juliet’s marmalade map, home to chiming sprinkle-sugar trees, tiny moonlets, and a rescued golden moon distinct from Naptune’s crescent."
+    },
+    {
+      "name": "Moonlit Blossom Planet",
+      "category": "Worlds",
+      "summary": "A twilight flower world beneath three moons inhabited by the round, furry, antennaed Melodians and the Singing Forest, where the First Flower guards the missing note."
+    },
+    {
+      "name": "Pebble, Bellflower Gate & Luma",
+      "category": "Galaxies & Stations",
+      "summary": "Pigeon’s homeworld Pebble in the Bellflower Galaxy (Old Wing Cavern, Lantern Ledge, High Perch Station), the silver floral Bellflower Gate, and Luma in the Prism Galaxy—home to Starling Academy and Crystal Cave."
+    },
+    {
+      "name": "Pluto, Celestial Isles & Luminous Labyrinth",
+      "category": "Deep Space Route",
+      "summary": "Frozen blue treasure caverns guarded by shadowy crystal creatures and taught by the Sensei, leading onward to the Lumi Festival of Light, Zogo’s asteroid station, the Cosmic Café, Estrella’s Celestial Isles, and a golden maze of memories."
+    },
+    {
+      "name": "Cosmic Wanderer, Starlight Wanderer & Homeward",
+      "category": "Starships",
+      "summary": "Each voyage preserves its own named vessel: Moonlit’s quilted Cosmic Wanderer, Sock Caper’s Starlight Wanderer, Captain Vela’s silver carrier Homeward, and the hearth freighters Apricot, Kettle, and Lantern."
+    },
+    {
+      "name": "Herbie — The AI Transport Shuttle",
+      "category": "AI Vessel & Character",
+      "summary": "A cheerful, retro-futuristic electric-and-starlight transport shuttle with a self-piloting AI mind—part love-bus, part cozy exploration van—capable of carrying the whole crew, Noodle’s giant pillow, and gear across planetary roads and starways."
+    }
+  ],
+  "guardrails": [
+    {
+      "title": "Natural Pigeon Anatomy",
+      "rule": "Admiral Pigeon, Mother Tansy, Father Bram, Gran Cora, Bramble, Tiller, Flint, Moss, Fern, and Button ALWAYS keep ordinary natural pigeon anatomy: two wings, two pink/red feet, charcoal beak, pale cere. Never add clothes, hats, human hands, or body-worn medals—service insignia belong on perch plates and cabin doors. Space bubbles are vehicles, not garments."
+    },
+    {
+      "title": "Pip’s Exact Design",
+      "rule": "Pip is a small turquoise porcelain cup with gold circuit filigree, ONE golden handle, TWO articulated brass legs/feet, an expressive face, and NO arms. Blue magic forms bounce rings, bubbles, and narrow light beams."
+    },
+    {
+      "title": "Star’s Canonical Name",
+      "rule": "The small, fluffy blue-teal creature with pointed ears, huge dark eyes, and a pale muzzle from The Treasure of Pluto and the Luminous Labyrinth is officially named Star (named by JuJu so nobody ever forgets Star again). Keep Star distinct from Pip and Admiral Pigeon."
+    },
+    {
+      "title": "Starbeard & Juliet Across Modes",
+      "rule": "Starbeard has copper-golden curls, a full beard, rectangular glasses, and his signature navy star-embroidered coat—plus cosmic motorcycle riding gear and starlit battle armor for high-adventure quests. Juliet keeps wavy brown hair, warm brown eyes, star-stitched navy coat, boots, and her red cape—adaptable into her own protective cosmic riding gear when riding with Starbeard."
+    },
+    {
+      "title": "Blaze & Herbie’s Separate Identities",
+      "rule": "Starblaze (Blaze)—first heard over the communicator in The Great Galactic Sock Caper—is a warm, radiant, sharp-minded explorer and co-captain. Herbie is an independent sentient AI transport shuttle (a cosmic love-bus van) with a personality of its own, not just an inanimate prop."
+    },
+    {
+      "title": "Uni’s Magic & Limits",
+      "rule": "Uni is a snowy-white speaking unicorn with hooves (never fingers) and a glowing golden horn. Her mane shifts by story presentation (rainbow in Moonlit, lavender-purple in Pluto). Her horn illuminates and warms, yet listening and teamwork remain essential."
+    },
+    {
+      "title": "Distinct Elders & Mythic Figures",
+      "rule": "The Sensei, the Lumi Elder, and the Cosmic Elder are three completely separate individuals. The three Melodians (Eldest Gold, Blue, Lavender) keep their round furry antennaed look. New 'Beyond the pages' lore extends the universe transparently without rewriting existing printed books."
+    },
+    {
+      "title": "Privacy & Pure Fiction Boundary",
+      "rule": "While several beloved characters draw warmth and visual inspiration from real family and friends, private reference photographs and real-world personal details always remain outside the published repository and public site."
+    }
+  ]
+}

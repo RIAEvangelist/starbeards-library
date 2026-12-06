@@ -356,7 +356,10 @@
                     <p class="library-kicker">The little library between stars</p>
                     <h1>Juliet’s<br>Grand Adventures</h1>
                     <p class="library-intro">Choose a shelf, choose a book, cuddle in, and turn the galaxy one illustrated page at a time.</p>
-                    <a class="meet-characters-link" href="#characters">Meet the characters <span aria-hidden="true">↗</span></a>
+                    <div class="library-links">
+                        <a class="meet-characters-link" href="#characters">Meet the characters <span aria-hidden="true">↗</span></a>
+                        <a class="meet-characters-link lore-bible-link" href="#lore">Canonical lore &amp; art bible <span aria-hidden="true">↗</span></a>
+                    </div>
                     <div class="library-music-slot" id="library-music-slot">
                         <button class="music-button" id="music-button" type="button" aria-label="Play background music" aria-pressed="false" aria-busy="false" aria-describedby="music-status">
                             <span class="music-button-icon" id="music-button-icon" aria-hidden="true">♪</span>
@@ -590,7 +593,10 @@
     <main class="character-view" id="character-view" hidden>
         <header class="character-bar">
             <a class="character-library-link" href="#library">← <span>Back to the library</span></a>
-            <a class="character-brand" href="#characters">Starbeard’s field guide <span aria-hidden="true">✦</span></a>
+            <nav class="character-bar-nav" aria-label="Field guide navigation">
+                <a class="character-brand" href="#characters">Starbeard’s field guide <span aria-hidden="true">✦</span></a>
+                <a class="character-nav-pill" href="#lore">Canonical lore &amp; art bible</a>
+            </nav>
         </header>
         <div class="character-scroll" id="character-scroll">
             <section class="character-directory" id="character-directory" aria-labelledby="character-directory-title">
@@ -623,6 +629,33 @@
             <article class="character-profile" id="character-profile" hidden aria-labelledby="character-profile-title"></article>
         </div>
     </main>
+
+    <main class="lore-view" id="lore-view" hidden>
+        <header class="character-bar">
+            <a class="character-library-link" href="#library">← <span>Back to the library</span></a>
+            <nav class="character-bar-nav" aria-label="Lore guide navigation">
+                <a class="character-nav-pill" href="#characters">Meet the characters</a>
+                <a class="character-brand" href="#lore">Canonical lore &amp; art bible <span aria-hidden="true">✦</span></a>
+            </nav>
+        </header>
+        <div class="lore-scroll" id="lore-scroll">
+            <div class="lore-content" id="lore-content"></div>
+        </div>
+    </main>
+
+    <dialog class="art-lightbox" id="art-lightbox" aria-labelledby="art-lightbox-title">
+        <div class="art-lightbox-shell">
+            <div class="art-lightbox-bar">
+                <div>
+                    <p class="character-eyebrow" id="art-lightbox-stage"></p>
+                    <h2 id="art-lightbox-title"></h2>
+                </div>
+                <button class="art-lightbox-close" id="art-lightbox-close" type="button" aria-label="Close full-size art">✕ Close</button>
+            </div>
+            <img class="art-lightbox-image" id="art-lightbox-image" src="" alt="">
+            <p class="art-lightbox-caption" id="art-lightbox-caption"></p>
+        </div>
+    </dialog>
 
     <main class="storybook" id="reader-view" hidden tabindex="-1">
         <header class="reader-bar">
