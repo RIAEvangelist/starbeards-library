@@ -1283,7 +1283,7 @@
     "kind": "person",
     "role": "Observant artist & origami paper-crane navigator",
     "summary": "A quiet, creative gaze, a glowing silver crescent hairpin, and a sketchbook whose folded paper cranes drift off the page to light aurora paths.",
-    "appearance": "A graceful, thoughtful young explorer with long flowing straight dark chestnut-brown hair tucked behind one ear with a glowing silver crescent-moon hairpin, expressive warm dark eyes, a sage-teal and twilight-plum constellation-piped cardigan over a soft cream shirt, a worn leather sketchbook satchel, and buckled twilight-indigo boots.",
+    "appearance": "A graceful, thoughtful young explorer with long flowing straight deep espresso-brown hair (a rich dark brown—a shade darker than chestnut, not pure jet black) tucked behind one ear with a glowing silver crescent-moon hairpin, expressive warm dark eyes, a sage-teal and twilight-plum constellation-piped cardigan over a soft cream shirt, a worn leather sketchbook satchel, and buckled twilight-indigo boots.",
     "image": "assets/characters/hana.png",
     "imageAlt": "Hana sits by a panoramic aurora window sketching with a glowing silver quill as luminous origami paper cranes float from her notebook into the night sky.",
     "imagePosition": "62% 38%",
@@ -1322,7 +1322,7 @@
       "New Horizons studio lore: Hana keeps her own name as an observant storybook artist and navigator."
     ],
     "production": {
-      "summary": "Keep Hana's silhouette calm, poetic, and expressive—long straight dark hair, silver crescent hairpin, sage-teal and twilight-plum cardigan, and glowing origami cranes.",
+      "summary": "Keep Hana's silhouette calm, poetic, and expressive—long straight deep espresso-brown hair (darker than chestnut, not pure black), silver crescent hairpin, sage-teal and twilight-plum cardigan, and glowing origami cranes.",
       "palette": [
         {
           "name": "Aurora Sage Teal",
@@ -1335,9 +1335,9 @@
           "usage": "Constellation-stitched cardigan yoke & cuffs"
         },
         {
-          "name": "Deep Chestnut Hair",
-          "hex": "#3B281E",
-          "usage": "Long straight flowing dark brown hair"
+          "name": "Deep Espresso Brown",
+          "hex": "#241712",
+          "usage": "Long straight flowing dark espresso-brown hair (darker than chestnut, not pure black)"
         },
         {
           "name": "Crescent Moon Silver",
@@ -1379,7 +1379,8 @@
         }
       ],
       "guardrails": [
-        "Always include Hana's small glowing silver crescent-moon hairpin tucked into her long straight dark brown hair.",
+        "Keep Hana's long straight hair a rich deep espresso-brown (#241712)—clearly darker than warm chestnut, while staying deep dark brown rather than pure jet black.",
+        "Always include Hana's small glowing silver crescent-moon hairpin tucked behind one ear.",
         "Keep her mood gently confident, observant, and warm—she radiates calm creativity rather than frantic energy."
       ]
     },
