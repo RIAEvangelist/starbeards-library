@@ -98,7 +98,88 @@ const COPY_CONTROL_GAP = 8;
 
 const BACKGROUND_MUSIC_VOLUME = 0.005;
 const VOICE_STORAGE_KEY = 'juju-grand-adventures.web-speech-voice';
+const THEME_STORAGE_KEY = 'juju-grand-adventures.color-scheme';
 const PASSAGE_BREAK_PAUSE_MS = 200;
+const themeToggleButtons = document.querySelectorAll('[data-theme-toggle]');
+const darkSchemeMedia = window.matchMedia('(prefers-color-scheme: dark)');
+
+function resolveEffectiveColorScheme() {
+    const explicit = document.documentElement.dataset.colorScheme;
+    if (explicit === 'light' || explicit === 'dark') {
+        return explicit;
+    }
+    return darkSchemeMedia.matches ? 'dark' : 'light';
+}
+
+function syncThemeToggleButtons() {
+    const scheme = resolveEffectiveColorScheme();
+    const isLight = scheme === 'light';
+    for (let index = 0; index < themeToggleButtons.length; index += 1) {
+        const button = themeToggleButtons[index];
+        button.textContent = isLight ? '☾ Midnight sky' : '☀ Daylight sky';
+        button.setAttribute('aria-pressed', String(isLight));
+        button.setAttribute(
+            'aria-label',
+            isLight
+                ? 'Switch to midnight cosmos dark theme'
+                : 'Switch to daylight star-chart light theme'
+        );
+    }
+}
+
+function applyColorSchemePreference(scheme, persist = false) {
+    if (scheme === 'light' || scheme === 'dark') {
+        document.documentElement.dataset.colorScheme = scheme;
+        if (persist) {
+            try {
+                window.localStorage.setItem(THEME_STORAGE_KEY, scheme);
+            } catch {
+                // Ignore private-browsing storage restrictions.
+            }
+        }
+    } else {
+        delete document.documentElement.dataset.colorScheme;
+        if (persist) {
+            try {
+                window.localStorage.removeItem(THEME_STORAGE_KEY);
+            } catch {
+                // Ignore private-browsing storage restrictions.
+            }
+        }
+    }
+    syncThemeToggleButtons();
+}
+
+function initColorSchemeToggle() {
+    const params = new URLSearchParams(window.location.search);
+    const queryScheme = params.get('theme') || params.get('color-scheme');
+    if (queryScheme === 'light' || queryScheme === 'dark') {
+        applyColorSchemePreference(queryScheme, false);
+    } else if (queryScheme === 'auto') {
+        applyColorSchemePreference(null, false);
+    } else if (!document.documentElement.dataset.colorScheme) {
+        try {
+            const saved = window.localStorage.getItem(THEME_STORAGE_KEY);
+            if (saved === 'light' || saved === 'dark') {
+                applyColorSchemePreference(saved, false);
+            }
+        } catch {
+            // Ignore storage access failures.
+        }
+    }
+    syncThemeToggleButtons();
+
+    for (let index = 0; index < themeToggleButtons.length; index += 1) {
+        themeToggleButtons[index].addEventListener('click', function handleThemeToggleClick() {
+            const nextScheme = resolveEffectiveColorScheme() === 'light' ? 'dark' : 'light';
+            applyColorSchemePreference(nextScheme, true);
+        });
+    }
+
+    darkSchemeMedia.addEventListener?.('change', syncThemeToggleButtons);
+}
+
+initColorSchemeToggle();
 
 let pages = [];
 let currentBookId = '';
