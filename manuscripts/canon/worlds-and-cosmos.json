@@ -49,11 +49,31 @@
     "production": {
       "summary": "Keep The Cosmic Wanderer warm, tactile, and storybook-crafted—dark timber, riveted brass portholes, quilted indigo-and-crimson cabin fabrics, and golden lantern light.",
       "palette": [
-        { "name": "Starship Timber", "hex": "#4A3123", "usage": "Curved hull planking & cabin ribs" },
-        { "name": "Porthole Brass", "hex": "#D49B42", "usage": "Round window frames, compass housings & rivets" },
-        { "name": "Quilted Midnight", "hex": "#1B2A64", "usage": "Star-embroidered bridge blankets & sails" },
-        { "name": "Lantern Amber", "hex": "#FFCA6B", "usage": "Hanging cabin lamps & navigation glow" },
-        { "name": "Cape Crimson", "hex": "#8F2D36", "usage": "Warm patchwork accent squares inside the cabin" }
+        {
+          "name": "Starship Timber",
+          "hex": "#4A3123",
+          "usage": "Curved hull planking & cabin ribs"
+        },
+        {
+          "name": "Porthole Brass",
+          "hex": "#D49B42",
+          "usage": "Round window frames, compass housings & rivets"
+        },
+        {
+          "name": "Quilted Midnight",
+          "hex": "#1B2A64",
+          "usage": "Star-embroidered bridge blankets & sails"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#FFCA6B",
+          "usage": "Hanging cabin lamps & navigation glow"
+        },
+        {
+          "name": "Cape Crimson",
+          "hex": "#8F2D36",
+          "usage": "Warm patchwork accent squares inside the cabin"
+        }
       ],
       "guardrails": [
         "Always preserve the warm quilted timber-and-brass cozy interior—never turn it into sterile metallic sci-fi.",
@@ -134,11 +154,31 @@
     "production": {
       "summary": "Keep The Starlight Wanderer cozy, lived-in, and warmly lit with swirling stardust blues, gold trim, and domestic cabin charm.",
       "palette": [
-        { "name": "Passageway Indigo", "hex": "#1B295F", "usage": "Hull shadows & deep-space backdrop" },
-        { "name": "Starlight Gold", "hex": "#F5C96A", "usage": "Hull trim, cabin lamps & propulsion rings" },
-        { "name": "Static Lavender", "hex": "#B49CF2", "usage": "Celestial passageway shimmer & wormhole glow" },
-        { "name": "Laundry Linen", "hex": "#EDE3CF", "usage": "Warm cabin textiles & star-charts" },
-        { "name": "Brass Comms", "hex": "#B67E3B", "usage": "Bridge instruments & ship communicator" }
+        {
+          "name": "Passageway Indigo",
+          "hex": "#1B295F",
+          "usage": "Hull shadows & deep-space backdrop"
+        },
+        {
+          "name": "Starlight Gold",
+          "hex": "#F5C96A",
+          "usage": "Hull trim, cabin lamps & propulsion rings"
+        },
+        {
+          "name": "Static Lavender",
+          "hex": "#B49CF2",
+          "usage": "Celestial passageway shimmer & wormhole glow"
+        },
+        {
+          "name": "Laundry Linen",
+          "hex": "#EDE3CF",
+          "usage": "Warm cabin textiles & star-charts"
+        },
+        {
+          "name": "Brass Comms",
+          "hex": "#B67E3B",
+          "usage": "Bridge instruments & ship communicator"
+        }
       ],
       "guardrails": [
         "Preserve the lived-in warmth—baskets, charts, lanterns, and a proper perch for Admiral Pigeon.",
@@ -217,11 +257,31 @@
     "production": {
       "summary": "Keep Homeward luminous silver, warm brass, and panoramic glass—built around bird-scaled perch decks and bubble launch bays.",
       "palette": [
-        { "name": "Carrier Silver", "hex": "#C8D3E3", "usage": "Sweeping outer hull & bulkhead arches" },
-        { "name": "Corps Brass", "hex": "#D29B44", "usage": "Launch rings, perch plates & bubble frames" },
-        { "name": "Ion Blue", "hex": "#4EB4FF", "usage": "Drive engines & space-bubble shields" },
-        { "name": "Bellflower Navy", "hex": "#16244F", "usage": "Deep galaxy backdrop & banner trim" },
-        { "name": "Hearth Gold", "hex": "#F7D277", "usage": "Deck illumination & ceremonial banners" }
+        {
+          "name": "Carrier Silver",
+          "hex": "#C8D3E3",
+          "usage": "Sweeping outer hull & bulkhead arches"
+        },
+        {
+          "name": "Corps Brass",
+          "hex": "#D29B44",
+          "usage": "Launch rings, perch plates & bubble frames"
+        },
+        {
+          "name": "Ion Blue",
+          "hex": "#4EB4FF",
+          "usage": "Drive engines & space-bubble shields"
+        },
+        {
+          "name": "Bellflower Navy",
+          "hex": "#16244F",
+          "usage": "Deep galaxy backdrop & banner trim"
+        },
+        {
+          "name": "Hearth Gold",
+          "hex": "#F7D277",
+          "usage": "Deck illumination & ceremonial banners"
+        }
       ],
       "guardrails": [
         "All bridge controls and decks use brass-and-wood perches suitable for natural pigeon feet.",
@@ -304,11 +364,31 @@
     "production": {
       "summary": "Keep civilian convoy ships round, practical, and welcoming—teapots, brass-ribbed freighters, warm amber cabin windows, and bright cargo canisters.",
       "palette": [
-        { "name": "Teacup Iron", "hex": "#2F3B52", "usage": "Teapot hull & armored cargo plating" },
-        { "name": "Convoy Brass", "hex": "#CFA054", "usage": "Ribbing, cargo latches & porthole frames" },
-        { "name": "Apricot Cargo", "hex": "#D87C46", "usage": "Civilian freight containers & hull stripes" },
-        { "name": "Lantern Cabin", "hex": "#FFE299", "usage": "Warm clinic windows & navigation lamps" },
-        { "name": "Gate Starlight", "hex": "#7CB8FF", "usage": "Convoy transit lane glow" }
+        {
+          "name": "Teacup Iron",
+          "hex": "#2F3B52",
+          "usage": "Teapot hull & armored cargo plating"
+        },
+        {
+          "name": "Convoy Brass",
+          "hex": "#CFA054",
+          "usage": "Ribbing, cargo latches & porthole frames"
+        },
+        {
+          "name": "Apricot Cargo",
+          "hex": "#D87C46",
+          "usage": "Civilian freight containers & hull stripes"
+        },
+        {
+          "name": "Lantern Cabin",
+          "hex": "#FFE299",
+          "usage": "Warm clinic windows & navigation lamps"
+        },
+        {
+          "name": "Gate Starlight",
+          "hex": "#7CB8FF",
+          "usage": "Convoy transit lane glow"
+        }
       ],
       "guardrails": [
         "Contrast civilian curves and warm portholes sharply against angular dark Iron Talon vessels.",
@@ -384,11 +464,31 @@
     "production": {
       "summary": "Keep Old Wing Cavern warm, ancient, and golden-lit—carved sandstone arches, cozy wooden shelves, fluttering blue storm curtains, and glowing brass lanterns.",
       "palette": [
-        { "name": "Carved Sandstone", "hex": "#B78863", "usage": "Cliff walls, stone arches & feather carvings" },
-        { "name": "Watch-Hall Lantern", "hex": "#FFBE55", "usage": "Hanging oil lamps & hearth glow" },
-        { "name": "Storm Curtain Blue", "hex": "#4E6B94", "usage": "Woven window curtains & gathering gale skies" },
-        { "name": "Garden Millet", "hex": "#D8B464", "usage": "Seed bowls, woven baskets & straw nests" },
-        { "name": "Canyon Mist", "hex": "#7D7A9E", "usage": "Distant mountain arches & twilight valleys" }
+        {
+          "name": "Carved Sandstone",
+          "hex": "#B78863",
+          "usage": "Cliff walls, stone arches & feather carvings"
+        },
+        {
+          "name": "Watch-Hall Lantern",
+          "hex": "#FFBE55",
+          "usage": "Hanging oil lamps & hearth glow"
+        },
+        {
+          "name": "Storm Curtain Blue",
+          "hex": "#4E6B94",
+          "usage": "Woven window curtains & gathering gale skies"
+        },
+        {
+          "name": "Garden Millet",
+          "hex": "#D8B464",
+          "usage": "Seed bowls, woven baskets & straw nests"
+        },
+        {
+          "name": "Canyon Mist",
+          "hex": "#7D7A9E",
+          "usage": "Distant mountain arches & twilight valleys"
+        }
       ],
       "guardrails": [
         "Always scale bowls, shelves, curtains, and balconies naturally to pigeon size.",
@@ -459,11 +559,31 @@
     "production": {
       "summary": "Keep Bellflower Gate monumental, ornate, and luminous—silver botanical ring filigree glowing with sapphire-blue transit light and warm brass beacons.",
       "palette": [
-        { "name": "Bellflower Silver", "hex": "#DCE5F4", "usage": "Sculpted floral ring filigree & station spires" },
-        { "name": "Portal Sapphire", "hex": "#4A90F2", "usage": "Inner transit ring energy & nebula glow" },
-        { "name": "Signal Brass", "hex": "#D8A148", "usage": "Docking beacons, catwalks & freight lamps" },
-        { "name": "Deep Galaxy Violet", "hex": "#2A245C", "usage": "Surrounding cosmic clouds" },
-        { "name": "Beacon Emerald", "hex": "#33D69F", "usage": "Safe-passage channel indicator lights" }
+        {
+          "name": "Bellflower Silver",
+          "hex": "#DCE5F4",
+          "usage": "Sculpted floral ring filigree & station spires"
+        },
+        {
+          "name": "Portal Sapphire",
+          "hex": "#4A90F2",
+          "usage": "Inner transit ring energy & nebula glow"
+        },
+        {
+          "name": "Signal Brass",
+          "hex": "#D8A148",
+          "usage": "Docking beacons, catwalks & freight lamps"
+        },
+        {
+          "name": "Deep Galaxy Violet",
+          "hex": "#2A245C",
+          "usage": "Surrounding cosmic clouds"
+        },
+        {
+          "name": "Beacon Emerald",
+          "hex": "#33D69F",
+          "usage": "Safe-passage channel indicator lights"
+        }
       ],
       "guardrails": [
         "Always preserve the circular floral-filigree silhouette so Bellflower Gate reads instantly in silhouette.",
@@ -537,11 +657,31 @@
     "production": {
       "summary": "Keep Starling Academy sunlit, luminous, and prismatic—ivory spires, violet crystal waterfalls, golden courtyard pavers, and lush garden greens.",
       "palette": [
-        { "name": "Academy Ivory", "hex": "#F2ECE0", "usage": "Arched pavilions, towers & walkways" },
-        { "name": "Prism Amethyst", "hex": "#8B6CE8", "usage": "Crystalline cliff formations & garden gems" },
-        { "name": "Sunlit Courtyard Gold", "hex": "#F4C268", "usage": "Warm sunlight reflections & brass trim" },
-        { "name": "Cascade Aqua", "hex": "#6BCBE8", "usage": "Waterfalls, stepping-stone lights & Pip's glaze" },
-        { "name": "Botanical Emerald", "hex": "#4E8E5A", "usage": "Terraced hedges, ferns & academy gardens" }
+        {
+          "name": "Academy Ivory",
+          "hex": "#F2ECE0",
+          "usage": "Arched pavilions, towers & walkways"
+        },
+        {
+          "name": "Prism Amethyst",
+          "hex": "#8B6CE8",
+          "usage": "Crystalline cliff formations & garden gems"
+        },
+        {
+          "name": "Sunlit Courtyard Gold",
+          "hex": "#F4C268",
+          "usage": "Warm sunlight reflections & brass trim"
+        },
+        {
+          "name": "Cascade Aqua",
+          "hex": "#6BCBE8",
+          "usage": "Waterfalls, stepping-stone lights & Pip's glaze"
+        },
+        {
+          "name": "Botanical Emerald",
+          "hex": "#4E8E5A",
+          "usage": "Terraced hedges, ferns & academy gardens"
+        }
       ],
       "guardrails": [
         "Preserve the bright daytime Prism Galaxy mood—waterfalls, violet crystal clusters, and lush greenery.",
@@ -610,11 +750,31 @@
     "production": {
       "summary": "Keep Zogo's Station warm and handmade—weathered boardwalk timber, glowing electric-blue crystal domes and baskets, and starry outer-belt space.",
       "palette": [
-        { "name": "Fuel Crystal Blue", "hex": "#289CFF", "usage": "Glowing fuel baskets & geodesic dome panels" },
-        { "name": "Dock Timber", "hex": "#6E4A2E", "usage": "Boardwalk planks, barrels & workshop walls" },
-        { "name": "Asteroid Slate", "hex": "#3B4054", "usage": "Craggy drifting rocks & foundation" },
-        { "name": "Outpost Amber", "hex": "#F2B649", "usage": "Hanging dock lamps & glowing windows" },
-        { "name": "Deep Belt Indigo", "hex": "#12183B", "usage": "Surrounding starry asteroid belt" }
+        {
+          "name": "Fuel Crystal Blue",
+          "hex": "#289CFF",
+          "usage": "Glowing fuel baskets & geodesic dome panels"
+        },
+        {
+          "name": "Dock Timber",
+          "hex": "#6E4A2E",
+          "usage": "Boardwalk planks, barrels & workshop walls"
+        },
+        {
+          "name": "Asteroid Slate",
+          "hex": "#3B4054",
+          "usage": "Craggy drifting rocks & foundation"
+        },
+        {
+          "name": "Outpost Amber",
+          "hex": "#F2B649",
+          "usage": "Hanging dock lamps & glowing windows"
+        },
+        {
+          "name": "Deep Belt Indigo",
+          "hex": "#12183B",
+          "usage": "Surrounding starry asteroid belt"
+        }
       ],
       "guardrails": [
         "Always feature glowing electric-blue fuel crystals in woven baskets beside the wooden dock.",
@@ -676,11 +836,31 @@
     "production": {
       "summary": "Keep The Cosmic Café glowing with warm café amber, dark observatory wood, twinkling ceiling constellations, and panoramic deep-space windows.",
       "palette": [
-        { "name": "Café Lantern Gold", "hex": "#FFBE5C", "usage": "Warm hanging fixtures & tabletop glow" },
-        { "name": "Nebula Indigo", "hex": "#1B2559", "usage": "Night-sky panorama beyond the arched windows" },
-        { "name": "Booth Mahogany", "hex": "#5C3526", "usage": "Curved wooden tables, counters & trim" },
-        { "name": "Starlight Violet", "hex": "#8D73D8", "usage": "Swirling nebula accents & glassware shine" },
-        { "name": "Cocoa Cream", "hex": "#F8EBD2", "usage": "Steaming mugs, pastry glazes & warm highlights" }
+        {
+          "name": "Café Lantern Gold",
+          "hex": "#FFBE5C",
+          "usage": "Warm hanging fixtures & tabletop glow"
+        },
+        {
+          "name": "Nebula Indigo",
+          "hex": "#1B2559",
+          "usage": "Night-sky panorama beyond the arched windows"
+        },
+        {
+          "name": "Booth Mahogany",
+          "hex": "#5C3526",
+          "usage": "Curved wooden tables, counters & trim"
+        },
+        {
+          "name": "Starlight Violet",
+          "hex": "#8D73D8",
+          "usage": "Swirling nebula accents & glassware shine"
+        },
+        {
+          "name": "Cocoa Cream",
+          "hex": "#F8EBD2",
+          "usage": "Steaming mugs, pastry glazes & warm highlights"
+        }
       ],
       "guardrails": [
         "Keep the atmosphere cozy, family-friendly, and richly detailed with starry windows.",
@@ -742,11 +922,31 @@
     "production": {
       "summary": "Keep The Celestial Isles ethereal, warm-gold and twilight-violet—floating botanical terraces linked by glowing golden star-bridges.",
       "palette": [
-        { "name": "Starbridge Gold", "hex": "#FAD06C", "usage": "Sweeping golden bridges & heart-star beacon" },
-        { "name": "Twilight Cloud Violet", "hex": "#5E4A9B", "usage": "Billowing sky clouds & floating cliffs" },
-        { "name": "Estrella Midnight", "hex": "#1C2457", "usage": "Deep celestial shadows & archway silhouettes" },
-        { "name": "Isles Lavender", "hex": "#B7A0F2", "usage": "Cloud rims & glowing blossoms" },
-        { "name": "Mist Pearl", "hex": "#EFE7FB", "usage": "Bright starlight mist & highlights" }
+        {
+          "name": "Starbridge Gold",
+          "hex": "#FAD06C",
+          "usage": "Sweeping golden bridges & heart-star beacon"
+        },
+        {
+          "name": "Twilight Cloud Violet",
+          "hex": "#5E4A9B",
+          "usage": "Billowing sky clouds & floating cliffs"
+        },
+        {
+          "name": "Estrella Midnight",
+          "hex": "#1C2457",
+          "usage": "Deep celestial shadows & archway silhouettes"
+        },
+        {
+          "name": "Isles Lavender",
+          "hex": "#B7A0F2",
+          "usage": "Cloud rims & glowing blossoms"
+        },
+        {
+          "name": "Mist Pearl",
+          "hex": "#EFE7FB",
+          "usage": "Bright starlight mist & highlights"
+        }
       ],
       "guardrails": [
         "Always include floating islands, soft violet cloud-banks, and luminous golden walkways.",
@@ -808,11 +1008,31 @@
     "production": {
       "summary": "Keep The Luminous Labyrinth warm, radiant gold woven into deep cosmic indigo—an inviting maze of light rather than stone.",
       "palette": [
-        { "name": "Labyrinth Gold", "hex": "#FFCE63", "usage": "Glowing maze corridors & filigree arches" },
-        { "name": "Starway Indigo", "hex": "#192252", "usage": "Cosmic sky & deep corridor shadows" },
-        { "name": "Crystal Teal", "hex": "#4BC5D6", "usage": "Floor reflections & magical accents" },
-        { "name": "Memory Amber", "hex": "#E38B3D", "usage": "Warm lantern highlights & inner walls" },
-        { "name": "Stardust White", "hex": "#FFF9E8", "usage": "Sparkling trail particles & bright edges" }
+        {
+          "name": "Labyrinth Gold",
+          "hex": "#FFCE63",
+          "usage": "Glowing maze corridors & filigree arches"
+        },
+        {
+          "name": "Starway Indigo",
+          "hex": "#192252",
+          "usage": "Cosmic sky & deep corridor shadows"
+        },
+        {
+          "name": "Crystal Teal",
+          "hex": "#4BC5D6",
+          "usage": "Floor reflections & magical accents"
+        },
+        {
+          "name": "Memory Amber",
+          "hex": "#E38B3D",
+          "usage": "Warm lantern highlights & inner walls"
+        },
+        {
+          "name": "Stardust White",
+          "hex": "#FFF9E8",
+          "usage": "Sparkling trail particles & bright edges"
+        }
       ],
       "guardrails": [
         "Walls should glow with golden filigree light and remain welcoming for young readers.",
@@ -884,11 +1104,31 @@
     "production": {
       "summary": "Keep Caramel Cove and the Charging Harbors richly atmospheric—coastal redwood mist, warm lantern-lit galleon timber, bright electric-cyan charge stalls, and snow-dusted mountain passes.",
       "palette": [
-        { "name": "Harbor Charge Cyan", "hex": "#3ED8F5", "usage": "Charging stalls, wet asphalt reflections & holo-calls" },
-        { "name": "Galleon Lantern Gold", "hex": "#F8BE52", "usage": "Harbor lamps, arched roofs & cabin windows" },
-        { "name": "Coastal Pine", "hex": "#1F4442", "usage": "Redwood forests & mountain evergreens" },
-        { "name": "Yose Might Snow", "hex": "#E7EEF8", "usage": "Winter mountain roads & snowy pine boughs" },
-        { "name": "Twilight Harbor Navy", "hex": "#12214A", "usage": "Night skies above Supercharger Galleons" }
+        {
+          "name": "Harbor Charge Cyan",
+          "hex": "#3ED8F5",
+          "usage": "Charging stalls, wet asphalt reflections & holo-calls"
+        },
+        {
+          "name": "Galleon Lantern Gold",
+          "hex": "#F8BE52",
+          "usage": "Harbor lamps, arched roofs & cabin windows"
+        },
+        {
+          "name": "Coastal Pine",
+          "hex": "#1F4442",
+          "usage": "Redwood forests & mountain evergreens"
+        },
+        {
+          "name": "Yose Might Snow",
+          "hex": "#E7EEF8",
+          "usage": "Winter mountain roads & snowy pine boughs"
+        },
+        {
+          "name": "Twilight Harbor Navy",
+          "hex": "#12214A",
+          "usage": "Night skies above Supercharger Galleons"
+        }
       ],
       "guardrails": [
         "Always blend maritime pirate-harbor timber & brass lanterns with clean futuristic electric-cyan energy.",
@@ -908,6 +1148,34 @@
           "src": "assets/blackbeard-golden-whale/page-06.png",
           "alt": "Snow-wrapped Yose Might pines and falcon-wing tea shelter.",
           "caption": "Winter Yose Might mountain palette and cozy tea-stop lighting."
+        },
+        {
+          "stage": "Pencil Sheet",
+          "title": "Caramel Cove Kingdom — Graphite Pencil Pass",
+          "src": "assets/studio/death-fx/pencil-page-01.png",
+          "alt": "Graphite pencil vista of Caramel Cove’s coastal fortress, charging docks, and pirate flags.",
+          "caption": "Stage 1 graphite pencil panorama establishing Caramel Cove’s coastal castles, harbor cranes, and flying airships."
+        },
+        {
+          "stage": "Inked Sheet",
+          "title": "Electric Coastal Harbor — Inked Linework Pass",
+          "src": "assets/studio/caramel-cove/inked-electric-harbor.png",
+          "alt": "Inked black-and-white linework of the glowing coastal electric-pirate harbor.",
+          "caption": "Stage 2 ink pass for the Page 10 harbor bay, solar-sail galleons, and mountain backdrop."
+        },
+        {
+          "stage": "Polished Art",
+          "title": "Electric Harbor at Blue Hour (Page 10)",
+          "src": "assets/blackbeard-golden-whale/page-10.png",
+          "alt": "Full-color blue-hour panorama of the electric coastal harbor.",
+          "caption": "Final full-color cyberpunk coastal harbor vista with snow-capped peaks and illuminated charging docks."
+        },
+        {
+          "stage": "Polished Art",
+          "title": "Voyage to Yose Might — Issue One Variant Cover",
+          "src": "assets/blackbeard-golden-whale/yose-might-cover.png",
+          "alt": "Voyage to Yose Might cover showing erupting geysers, giant beasts, and rain-slicked roads.",
+          "caption": "Full-color frontier cover showcasing Yose Might’s erupting geyser basin and mountain horizon."
         }
       ]
     }
@@ -958,11 +1226,31 @@
     "production": {
       "summary": "Keep The Winged-Heart Sanctuary serene, warm, and grounding—indigo twilight skies, golden pavilion lanterns, lush meadow grasses, gentle horses, and sparkling cobalt water.",
       "palette": [
-        { "name": "Sanctuary Twilight", "hex": "#1B2856", "usage": "Starry sky above the meadow & cove" },
-        { "name": "Lantern Circle Gold", "hex": "#F4C261", "usage": "Pavilion lanterns, fireflies & story-circle warmth" },
-        { "name": "Quill Cobalt", "hex": "#2858C8", "usage": "Cove reflections & starlit music-ribbons" },
-        { "name": "Meadow Sage", "hex": "#3B6254", "usage": "Evening grass, trees & horse pasture" },
-        { "name": "Winged-Heart Silver", "hex": "#DCE6F5", "usage": "Symbolic winged heart-flame motif" }
+        {
+          "name": "Sanctuary Twilight",
+          "hex": "#1B2856",
+          "usage": "Starry sky above the meadow & cove"
+        },
+        {
+          "name": "Lantern Circle Gold",
+          "hex": "#F4C261",
+          "usage": "Pavilion lanterns, fireflies & story-circle warmth"
+        },
+        {
+          "name": "Quill Cobalt",
+          "hex": "#2858C8",
+          "usage": "Cove reflections & starlit music-ribbons"
+        },
+        {
+          "name": "Meadow Sage",
+          "hex": "#3B6254",
+          "usage": "Evening grass, trees & horse pasture"
+        },
+        {
+          "name": "Winged-Heart Silver",
+          "hex": "#DCE6F5",
+          "usage": "Symbolic winged heart-flame motif"
+        }
       ],
       "guardrails": [
         "Keep the sanctuary peaceful, warm, and unhurried—horses, wooden boats, paint ribbons, and lantern circles.",
@@ -1039,11 +1327,31 @@
     "production": {
       "summary": "Keep Home Base unmistakably cozy—honey-colored wood, dawn rose-gold light, quilted blues, and little keepsakes echoing every journey.",
       "palette": [
-        { "name": "Hearth Wood", "hex": "#704832", "usage": "Porch floorboards, shelves & beams" },
-        { "name": "Dawn Window Gold", "hex": "#FFD27A", "usage": "Morning light & warm bedside lamps" },
-        { "name": "Quilt Indigo", "hex": "#22346E", "usage": "Blankets, pillows & night-sky tapestry" },
-        { "name": "Starflower Rose", "hex": "#E88BA8", "usage": "Dawn sky blush & blossom accents" },
-        { "name": "Keepsake Cream", "hex": "#FAF1DF", "usage": "Parchment maps & pillow trim" }
+        {
+          "name": "Hearth Wood",
+          "hex": "#704832",
+          "usage": "Porch floorboards, shelves & beams"
+        },
+        {
+          "name": "Dawn Window Gold",
+          "hex": "#FFD27A",
+          "usage": "Morning light & warm bedside lamps"
+        },
+        {
+          "name": "Quilt Indigo",
+          "hex": "#22346E",
+          "usage": "Blankets, pillows & night-sky tapestry"
+        },
+        {
+          "name": "Starflower Rose",
+          "hex": "#E88BA8",
+          "usage": "Dawn sky blush & blossom accents"
+        },
+        {
+          "name": "Keepsake Cream",
+          "hex": "#FAF1DF",
+          "usage": "Parchment maps & pillow trim"
+        }
       ],
       "guardrails": [
         "Include subtle visual callbacks (starflower, brass compass, folded maps) without cluttering focal characters."
@@ -1111,11 +1419,31 @@
     "production": {
       "summary": "Keep Tumble-Turn buoyant, pastel-iridescent, and playful—mint-and-lavender bubble trees, pearlescent floating orbs, and soft starry twilight.",
       "palette": [
-        { "name": "Pearl-Bubble Opal", "hex": "#E3ECFF", "usage": "Iridescent floating bubbles & highlights" },
-        { "name": "Tumble Twilight", "hex": "#28356E", "usage": "Starry evening sky" },
-        { "name": "Canopy Teal", "hex": "#3B8C88", "usage": "Floating tree leaves & mossy slopes" },
-        { "name": "Nest Warmth", "hex": "#F5BF69", "usage": "Glowing branch-nests & lantern light" },
-        { "name": "Drift Lavender", "hex": "#A98CE8", "usage": "Bubble reflections & horizon mist" }
+        {
+          "name": "Pearl-Bubble Opal",
+          "hex": "#E3ECFF",
+          "usage": "Iridescent floating bubbles & highlights"
+        },
+        {
+          "name": "Tumble Twilight",
+          "hex": "#28356E",
+          "usage": "Starry evening sky"
+        },
+        {
+          "name": "Canopy Teal",
+          "hex": "#3B8C88",
+          "usage": "Floating tree leaves & mossy slopes"
+        },
+        {
+          "name": "Nest Warmth",
+          "hex": "#F5BF69",
+          "usage": "Glowing branch-nests & lantern light"
+        },
+        {
+          "name": "Drift Lavender",
+          "hex": "#A98CE8",
+          "usage": "Bubble reflections & horizon mist"
+        }
       ],
       "guardrails": [
         "Trees and bubbles should feel weightless and gentle—never stormy or perilous.",
@@ -1184,11 +1512,31 @@
     "production": {
       "summary": "Keep Luma Bloom velvety, musical, and bioluminescent—deep twilight hills illuminated by golden-coral and cyan bell-flowers.",
       "palette": [
-        { "name": "Light-Bridge Gold", "hex": "#FFDB78", "usage": "Glowing musical arches & blossom centers" },
-        { "name": "Bell-Flower Rose", "hex": "#F08CAE", "usage": "Luminous bell-shaped petals" },
-        { "name": "Meadow Indigo", "hex": "#202A63", "usage": "Night-sky backdrop & hillside shadows" },
-        { "name": "Bioluminescent Mint", "hex": "#7AE6C8", "usage": "Dewy stems & glowing pollen trails" },
-        { "name": "Velvet Moss", "hex": "#2F5852", "usage": "Rolling meadow slopes" }
+        {
+          "name": "Light-Bridge Gold",
+          "hex": "#FFDB78",
+          "usage": "Glowing musical arches & blossom centers"
+        },
+        {
+          "name": "Bell-Flower Rose",
+          "hex": "#F08CAE",
+          "usage": "Luminous bell-shaped petals"
+        },
+        {
+          "name": "Meadow Indigo",
+          "hex": "#202A63",
+          "usage": "Night-sky backdrop & hillside shadows"
+        },
+        {
+          "name": "Bioluminescent Mint",
+          "hex": "#7AE6C8",
+          "usage": "Dewy stems & glowing pollen trails"
+        },
+        {
+          "name": "Velvet Moss",
+          "hex": "#2F5852",
+          "usage": "Rolling meadow slopes"
+        }
       ],
       "guardrails": [
         "Do not confuse Planet Luma Bloom with Starling Academy's moon Luma.",
@@ -1250,11 +1598,31 @@
     "production": {
       "summary": "Keep Naptune hushed, pillowy, and serene—moonlight silver, powder-blue cloud rings, soft lavender shadows, and gentle warm star-glow.",
       "palette": [
-        { "name": "Crescent Silver", "hex": "#E8EEFA", "usage": "Silver moonlit clouds & crescent rim" },
-        { "name": "Dream Indigo", "hex": "#1B265A", "usage": "Deep bedtime night sky" },
-        { "name": "Cloud Periwinkle", "hex": "#8DA4E0", "usage": "Swirling pillowy planetary rings" },
-        { "name": "Lullaby Gold", "hex": "#F7D47C", "usage": "Sleepy stars & soft dream sparkles" },
-        { "name": "Twilight Lilac", "hex": "#A890D8", "usage": "Cloud undersides & gentle mist" }
+        {
+          "name": "Crescent Silver",
+          "hex": "#E8EEFA",
+          "usage": "Silver moonlit clouds & crescent rim"
+        },
+        {
+          "name": "Dream Indigo",
+          "hex": "#1B265A",
+          "usage": "Deep bedtime night sky"
+        },
+        {
+          "name": "Cloud Periwinkle",
+          "hex": "#8DA4E0",
+          "usage": "Swirling pillowy planetary rings"
+        },
+        {
+          "name": "Lullaby Gold",
+          "hex": "#F7D47C",
+          "usage": "Sleepy stars & soft dream sparkles"
+        },
+        {
+          "name": "Twilight Lilac",
+          "hex": "#A890D8",
+          "usage": "Cloud undersides & gentle mist"
+        }
       ],
       "guardrails": [
         "Always keep Naptune calm, hushed, and lullaby-soft—never high-contrast or jagged.",
@@ -1328,11 +1696,31 @@
     "production": {
       "summary": "Keep Rosegold Ring warm, festive, and luminous—glazed rose-gold terrain, amber caramel hills, twinkling pastel sugar crystals, and deep indigo space.",
       "palette": [
-        { "name": "Rosegold Glaze", "hex": "#E8A284", "usage": "Torus hills & warm sunlit curves" },
-        { "name": "Marmalade Gold", "hex": "#F8C864", "usage": "Golden moon glow & chiming tree highlights" },
-        { "name": "Sprinkle Coral", "hex": "#F2798F", "usage": "Sugar-crystal accents & festive highlights" },
-        { "name": "Cosmos Navy", "hex": "#162052", "usage": "Star-filled space around the ring" },
-        { "name": "Mint Frosting", "hex": "#8EE3CC", "usage": "Sparkling sugar highlights & moonlet shimmer" }
+        {
+          "name": "Rosegold Glaze",
+          "hex": "#E8A284",
+          "usage": "Torus hills & warm sunlit curves"
+        },
+        {
+          "name": "Marmalade Gold",
+          "hex": "#F8C864",
+          "usage": "Golden moon glow & chiming tree highlights"
+        },
+        {
+          "name": "Sprinkle Coral",
+          "hex": "#F2798F",
+          "usage": "Sugar-crystal accents & festive highlights"
+        },
+        {
+          "name": "Cosmos Navy",
+          "hex": "#162052",
+          "usage": "Star-filled space around the ring"
+        },
+        {
+          "name": "Mint Frosting",
+          "hex": "#8EE3CC",
+          "usage": "Sparkling sugar highlights & moonlet shimmer"
+        }
       ],
       "guardrails": [
         "Always preserve the open circular hole at the center of the doughnut-shaped planet.",
@@ -1397,11 +1785,31 @@
     "production": {
       "summary": "Keep The Sprinkle Belt bright, faceted, and joyful—glittering pastel sugar asteroids tumbling across deep Starbeard-navy space.",
       "palette": [
-        { "name": "Belt Midnight", "hex": "#131C48", "usage": "Deep cosmic backdrop" },
-        { "name": "Sugar Coral", "hex": "#FF879C", "usage": "Glowing pink-coral crystal asteroids" },
-        { "name": "Lemon Star", "hex": "#FFE27A", "usage": "Warm golden crystal facets" },
-        { "name": "Mint Crystal", "hex": "#7BEBD0", "usage": "Cool mint-teal tumbling sprinkles" },
-        { "name": "Glaze Lavender", "hex": "#B99EFF", "usage": "Stardust wakes & crystal refraction" }
+        {
+          "name": "Belt Midnight",
+          "hex": "#131C48",
+          "usage": "Deep cosmic backdrop"
+        },
+        {
+          "name": "Sugar Coral",
+          "hex": "#FF879C",
+          "usage": "Glowing pink-coral crystal asteroids"
+        },
+        {
+          "name": "Lemon Star",
+          "hex": "#FFE27A",
+          "usage": "Warm golden crystal facets"
+        },
+        {
+          "name": "Mint Crystal",
+          "hex": "#7BEBD0",
+          "usage": "Cool mint-teal tumbling sprinkles"
+        },
+        {
+          "name": "Glaze Lavender",
+          "hex": "#B99EFF",
+          "usage": "Stardust wakes & crystal refraction"
+        }
       ],
       "guardrails": [
         "Keep asteroids faceted and crystalline—sparkling like translucent sugar gems, not dull gray boulders."
@@ -1474,11 +1882,31 @@
     "production": {
       "summary": "Keep Moonlit Blossom Planet velvety, lush, and enchanted—three pale moons overhead, indigo-violet blossom meadows, and golden ribbons of song.",
       "palette": [
-        { "name": "Three-Moon Gold", "hex": "#FFE299", "usage": "Triple moons & golden ribbons of song" },
-        { "name": "Blossom Violet", "hex": "#7D66C9", "usage": "Glowing meadow flowers & twilight mist" },
-        { "name": "Singing Forest Indigo", "hex": "#172052", "usage": "Deep velvet sky & woodland shadows" },
-        { "name": "Petal Periwinkle", "hex": "#9EB8FA", "usage": "Moonlit flower highlights" },
-        { "name": "Mossy Path", "hex": "#2B4A54", "usage": "Forest floor & mossy stone markers" }
+        {
+          "name": "Three-Moon Gold",
+          "hex": "#FFE299",
+          "usage": "Triple moons & golden ribbons of song"
+        },
+        {
+          "name": "Blossom Violet",
+          "hex": "#7D66C9",
+          "usage": "Glowing meadow flowers & twilight mist"
+        },
+        {
+          "name": "Singing Forest Indigo",
+          "hex": "#172052",
+          "usage": "Deep velvet sky & woodland shadows"
+        },
+        {
+          "name": "Petal Periwinkle",
+          "hex": "#9EB8FA",
+          "usage": "Moonlit flower highlights"
+        },
+        {
+          "name": "Mossy Path",
+          "hex": "#2B4A54",
+          "usage": "Forest floor & mossy stone markers"
+        }
       ],
       "guardrails": [
         "Include the iconic trio of moons in wide sky shots.",
@@ -1549,11 +1977,31 @@
     "production": {
       "summary": "Keep Pebble soaring and atmospheric—carved sandstone valleys, misty mountain bridges, warm cliffside lanterns, and crisp open wind skies.",
       "palette": [
-        { "name": "Pebble Sandstone", "hex": "#B58A68", "usage": "Mountain ridges & carved viaducts" },
-        { "name": "Canyon Sky Blue", "hex": "#6A8EC2", "usage": "High-altitude winds & mountain daylight" },
-        { "name": "Storm Cloud Slate", "hex": "#4B5272", "usage": "Dramatic gale fronts & cliff shadows" },
-        { "name": "Sanctuary Amber", "hex": "#F7BC5A", "usage": "Cliff-face watch lanterns" },
-        { "name": "Ridge Pine", "hex": "#3B5B4A", "usage": "Valley slopes & cliffside greenery" }
+        {
+          "name": "Pebble Sandstone",
+          "hex": "#B58A68",
+          "usage": "Mountain ridges & carved viaducts"
+        },
+        {
+          "name": "Canyon Sky Blue",
+          "hex": "#6A8EC2",
+          "usage": "High-altitude winds & mountain daylight"
+        },
+        {
+          "name": "Storm Cloud Slate",
+          "hex": "#4B5272",
+          "usage": "Dramatic gale fronts & cliff shadows"
+        },
+        {
+          "name": "Sanctuary Amber",
+          "hex": "#F7BC5A",
+          "usage": "Cliff-face watch lanterns"
+        },
+        {
+          "name": "Ridge Pine",
+          "hex": "#3B5B4A",
+          "usage": "Valley slopes & cliffside greenery"
+        }
       ],
       "guardrails": [
         "Emphasize grand canyon verticality and wind currents scaled for soaring pigeon formations."
@@ -1615,11 +2063,31 @@
     "production": {
       "summary": "Keep Moon Luma radiant, prismatic, and crystalline—daytime sapphire skies, faceted violet crystals, cascading waterfalls, and warm sunlit stonework.",
       "palette": [
-        { "name": "Luma Crystal Violet", "hex": "#8A68E2", "usage": "Crystalline cliffs & Crystal Cave formations" },
-        { "name": "Prism Sky Blue", "hex": "#5DA8EC", "usage": "Daytime skies & waterfall pools" },
-        { "name": "Porcelain Aqua", "hex": "#44C9D6", "usage": "Magical reflections & crystal light" },
-        { "name": "Sunbeam Gold", "hex": "#F8CD6A", "usage": "Warm sunlight & academy dome trim" },
-        { "name": "Terrace Emerald", "hex": "#4E9260", "usage": "Mossy ledges & lush botanical gardens" }
+        {
+          "name": "Luma Crystal Violet",
+          "hex": "#8A68E2",
+          "usage": "Crystalline cliffs & Crystal Cave formations"
+        },
+        {
+          "name": "Prism Sky Blue",
+          "hex": "#5DA8EC",
+          "usage": "Daytime skies & waterfall pools"
+        },
+        {
+          "name": "Porcelain Aqua",
+          "hex": "#44C9D6",
+          "usage": "Magical reflections & crystal light"
+        },
+        {
+          "name": "Sunbeam Gold",
+          "hex": "#F8CD6A",
+          "usage": "Warm sunlight & academy dome trim"
+        },
+        {
+          "name": "Terrace Emerald",
+          "hex": "#4E9260",
+          "usage": "Mossy ledges & lush botanical gardens"
+        }
       ],
       "guardrails": [
         "Always distinguish Moon Luma's bright daytime crystals from Planet Luma Bloom's twilight bell-flowers."
@@ -1692,11 +2160,31 @@
     "production": {
       "summary": "Keep Pluto crisp, icy, and jewel-lit—glacial sapphire caverns, frosted drifting asteroids, jewel-toned crystal walls, and warm golden treasure light.",
       "palette": [
-        { "name": "Glacier Sapphire", "hex": "#2B68B8", "usage": "Frozen ice cavern arches & Pluto's surface" },
-        { "name": "Frost Cyan", "hex": "#8EE0FF", "usage": "Icy highlights & crystalline reflections" },
-        { "name": "Cavern Ruby", "hex": "#E04468", "usage": "Sparkling treasure gems & crystal facets" },
-        { "name": "Treasure Gold", "hex": "#FFD264", "usage": "Glowing cavern chest & lantern warmth" },
-        { "name": "Outer-Rim Navy", "hex": "#10183D", "usage": "Deep outer solar-system space" }
+        {
+          "name": "Glacier Sapphire",
+          "hex": "#2B68B8",
+          "usage": "Frozen ice cavern arches & Pluto's surface"
+        },
+        {
+          "name": "Frost Cyan",
+          "hex": "#8EE0FF",
+          "usage": "Icy highlights & crystalline reflections"
+        },
+        {
+          "name": "Cavern Ruby",
+          "hex": "#E04468",
+          "usage": "Sparkling treasure gems & crystal facets"
+        },
+        {
+          "name": "Treasure Gold",
+          "hex": "#FFD264",
+          "usage": "Glowing cavern chest & lantern warmth"
+        },
+        {
+          "name": "Outer-Rim Navy",
+          "hex": "#10183D",
+          "usage": "Deep outer solar-system space"
+        }
       ],
       "guardrails": [
         "Balance crisp icy blues with jewel sparkles and warm golden glow so the caverns feel wondrous rather than bleak."
@@ -1765,11 +2253,31 @@
     "production": {
       "summary": "Keep the Warm Underwear Wormhole playful, luminous, and swirling—electric lavender vortices, golden stardust spirals, and crackling blue static arcs.",
       "palette": [
-        { "name": "Static Lavender", "hex": "#B491FF", "usage": "Swirling vortex ribbons & nebula glow" },
-        { "name": "Dryer-Warm Gold", "hex": "#FFD678", "usage": "Bright wormhole core & cozy glow" },
-        { "name": "Spark Cyan", "hex": "#5FD9FF", "usage": "Playful static-electricity crackles" },
-        { "name": "Sector Nine Navy", "hex": "#121A46", "usage": "Surrounding starry deep space" },
-        { "name": "Sock Coral", "hex": "#F07E74", "usage": "Warm playful accent glints" }
+        {
+          "name": "Static Lavender",
+          "hex": "#B491FF",
+          "usage": "Swirling vortex ribbons & nebula glow"
+        },
+        {
+          "name": "Dryer-Warm Gold",
+          "hex": "#FFD678",
+          "usage": "Bright wormhole core & cozy glow"
+        },
+        {
+          "name": "Spark Cyan",
+          "hex": "#5FD9FF",
+          "usage": "Playful static-electricity crackles"
+        },
+        {
+          "name": "Sector Nine Navy",
+          "hex": "#121A46",
+          "usage": "Surrounding starry deep space"
+        },
+        {
+          "name": "Sock Coral",
+          "hex": "#F07E74",
+          "usage": "Warm playful accent glints"
+        }
       ],
       "guardrails": [
         "Keep the vortex whimsical and inviting rather than menacing.",
@@ -1843,11 +2351,31 @@
     "production": {
       "summary": "Keep the Moon-Sand Plains tranquil, silvery, and luminous—pale moonlit dunes, deep indigo skies, warm golden lantern light, and sparkling aqua starwater.",
       "palette": [
-        { "name": "Moon-Sand Silver", "hex": "#C8D4EA", "usage": "Undulating twilight desert dunes" },
-        { "name": "Starwater Aqua", "hex": "#5CE6F5", "usage": "Glowing underground spring & bottle sparkle" },
-        { "name": "Dune Twilight Navy", "hex": "#141F4F", "usage": "Star-studded desert night sky" },
-        { "name": "Spade Amber", "hex": "#E2A653", "usage": "Wooden spade, lantern warmth & star-shell shimmer" },
-        { "name": "Cactus Sage", "hex": "#4E9A74", "usage": "Musical desert neighbor accents" }
+        {
+          "name": "Moon-Sand Silver",
+          "hex": "#C8D4EA",
+          "usage": "Undulating twilight desert dunes"
+        },
+        {
+          "name": "Starwater Aqua",
+          "hex": "#5CE6F5",
+          "usage": "Glowing underground spring & bottle sparkle"
+        },
+        {
+          "name": "Dune Twilight Navy",
+          "hex": "#141F4F",
+          "usage": "Star-studded desert night sky"
+        },
+        {
+          "name": "Spade Amber",
+          "hex": "#E2A653",
+          "usage": "Wooden spade, lantern warmth & star-shell shimmer"
+        },
+        {
+          "name": "Cactus Sage",
+          "hex": "#4E9A74",
+          "usage": "Musical desert neighbor accents"
+        }
       ],
       "guardrails": [
         "Keep the desert cool and moonlit rather than hot scorching orange.",
@@ -1867,6 +2395,306 @@
           "src": "assets/starwater-patient-dig.png",
           "alt": "Juliet, Starbeard, and Uni digging gently in the silvery dunes.",
           "caption": "Ground-level sand highlights and starry twilight sky."
+        }
+      ]
+    }
+  },
+  {
+    "id": "port-galleon",
+    "name": "Port Galleon — Buccaneer’s Rest Electric Harbor",
+    "aliases": [
+      "Port Galleon",
+      "Buccaneer’s Rest"
+    ],
+    "kind": "place",
+    "section": "place",
+    "role": "Non-comic origin harbor where electric galleons sail cleaner and captains share pizza",
+    "summary": "A rain-slicked midnight electric harbor beneath floating pirate airships—where Captain Black Beard and Starbeard first shared hot pizza between The Blue Pearl and BUZZ BUCC under glowing charging arches.",
+    "appearance": "A weathered timber-and-steel midnight charging pier marked \"PORT GALLEON · BUCCANEER’S REST ELECTRIC HARBOR\", glowing red-and-amber charging stalls, wet cobblestone reflections, hand-lettered chalkboards (\"TODAY’S CHARGE 100%\", \"ELECTRIC GALLEONS SAIL CLEANER\"), and sailing galleon airships drifting through the starry mist.",
+    "image": "assets/studio/port-galleon/non-comic-harbor.png",
+    "imageAlt": "Non-comic cinematic painting of Captain Black Beard and Starbeard sharing pizza at Port Galleon Electric Harbor between The Blue Pearl and BUZZ BUCC.",
+    "imagePosition": "50% 45%",
+    "storyIds": [
+      "blackbeardGoldenWhale",
+      "newHorizons"
+    ],
+    "newHorizons": true,
+    "established": [
+      "The original non-comic cinematic artwork that sparked the entire electric-pirate visual world—bringing together Captain Black Beard, Starbeard, The Blue Pearl, and the red-and-silver electric VW bus BUZZ BUCC.",
+      "Established the iconic blend of classic pirate timber, flying galleon airships, warm camp lanterns, and clean electric charging stalls."
+    ],
+    "backstory": [
+      "Long before any race to Yose Might or Golden Whale wager, Port Galleon was where tired captains parked at 100% charge, cracked open a box of Pirate Fuel pizza, and swapped tall tales until the harbor fog rolled in."
+    ],
+    "relationships": [
+      {
+        "name": "Captain Black Beard",
+        "detail": "Co-founder of midnight pizza feasts at Buccaneer’s Rest."
+      },
+      {
+        "name": "Starbeard",
+        "detail": "Sails in beside Black Beard in his burgundy coat and electric bus."
+      },
+      {
+        "name": "The Blue Pearl",
+        "detail": "Charged to 100% on the left pier."
+      },
+      {
+        "name": "Herbie",
+        "detail": "Shares spiritual lineage with the red-and-silver BUZZ BUCC electric van."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "blackbeardGoldenWhale",
+        "location": "Pre-Issue One Origin Art (Port Galleon)"
+      }
+    ],
+    "notes": [
+      "Anchor reference for non-comic realistic/cinematic lighting of Captain Black Beard and Starbeard."
+    ],
+    "production": {
+      "summary": "Cinematic, rain-slicked nocturnal lighting—deep harbor navy, warm camp-lantern gold, neon crimson stall signs, weathered timber, and mist-veiled flying galleon silhouettes.",
+      "palette": [
+        {
+          "name": "Harbor Night Navy",
+          "hex": "#14213D",
+          "usage": "Starry sky, wet docks & floating airships"
+        },
+        {
+          "name": "Stall Neon Crimson",
+          "hex": "#D93B3B",
+          "usage": "Overhead charging canopy glow & burgundy coat trim"
+        },
+        {
+          "name": "Camp Lantern Gold",
+          "hex": "#F5B54A",
+          "usage": "Ground lantern, pizza warmth & wet reflections"
+        },
+        {
+          "name": "Blue Pearl Steel",
+          "hex": "#1F4B88",
+          "usage": "Parked cruiser paint & cool harbor sheen"
+        },
+        {
+          "name": "Weathered Pier Wood",
+          "hex": "#5A4131",
+          "usage": "Crates, chalkboards & vintage van patina"
+        }
+      ],
+      "guardrails": [
+        "Use this plate as the non-comic cinematic benchmark for Captain Black Beard and Starbeard.",
+        "Preserve the wet-dock lantern reflections and flying galleon airships in the distant mist."
+      ],
+      "sheets": [
+        {
+          "stage": "Non-Comic Concept Art",
+          "title": "Port Galleon — Buccaneer’s Rest (Original Digital Painting)",
+          "src": "assets/studio/port-galleon/non-comic-harbor.png",
+          "alt": "Cinematic non-comic painting of Port Galleon Electric Harbor.",
+          "caption": "The original realistic/cinematic painting uniting Black Beard, Starbeard, The Blue Pearl, and BUZZ BUCC."
+        },
+        {
+          "stage": "Polished Art",
+          "title": "Electric Harbor at Blue Hour (Comic Continuation)",
+          "src": "assets/blackbeard-golden-whale/page-10.png",
+          "alt": "Comic-style continuation of the electric coastal harbor at blue hour.",
+          "caption": "Shows how Port Galleon’s visual language evolved into Issue One’s closing harbor vista."
+        }
+      ]
+    }
+  },
+  {
+    "id": "death-fx",
+    "name": "Death FX",
+    "aliases": [
+      "Death FX Motorcycle",
+      "Zero Raids Electric Bike"
+    ],
+    "kind": "vessel",
+    "section": "vessel",
+    "role": "Captain Black Beard’s custom electric trail motorcycle from the Zero Raids",
+    "summary": "A rugged, high-voltage electric dual-sport motorcycle emblazoned with Black Beard’s original hand-drawn flaming-skull and twin-lightning plate—the legendary mount of the Zero Raids.",
+    "appearance": "A stripped-down matte-black and brushed-aluminum electric motorcycle with twin round yellow headlights, knobby off-road tires, bright orange high-voltage power cables, a cooling fan shroud, `DEATH FX` swingarm lettering, and the iconic hand-drawn flaming-skull-and-lightning metal controller plate.",
+    "image": "assets/characters/death-fx.png",
+    "imageAlt": "Death FX, Captain Black Beard’s custom electric motorcycle with twin headlights, orange cables, and hand-drawn flaming-skull lightning plate.",
+    "imagePosition": "50% 48%",
+    "storyIds": [
+      "blackbeardGoldenWhale"
+    ],
+    "established": [
+      "Featured in the workshop on Page 1 of Capt. Blackbeard & the Golden Whale, where Black Beard tunes Death FX for a Caramel Cove supporter in Oregon right before spotting the Yose Might challenge.",
+      "Source of the flaming-skull and crossed-lightning emblem that flies on The Blue Pearl’s pirate flags."
+    ],
+    "backstory": [
+      "Built during the legendary Zero Raids, Death FX proved that silent electric torque could out-climb anything on coastal trails—and gave Captain Black Beard his unmistakable flaming-skull lightning crest."
+    ],
+    "relationships": [
+      {
+        "name": "Captain Black Beard",
+        "detail": "Builder, tuner, and Zero Raids rider of Death FX."
+      },
+      {
+        "name": "The Blue Pearl",
+        "detail": "Flies the exact flaming-skull & crossed-lightning pirate flag born on Death FX."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "blackbeardGoldenWhale",
+        "location": "Issue One: Page 1 (Oregon workshop)"
+      }
+    ],
+    "notes": [
+      "Preserve the twin yellow round headlights, orange high-voltage leads, knobby tires, and hand-drawn flaming-skull & lightning emblem plate."
+    ],
+    "production": {
+      "summary": "Keep Death FX raw, mechanical, and high-voltage—matte-black frame, brushed metal controller plate bearing the flaming-skull & lightning emblem, orange power cables, and twin golden headlights.",
+      "palette": [
+        {
+          "name": "Chassis Matte Black",
+          "hex": "#1E222B",
+          "usage": "Frame, forks, handlebars & knobby tires"
+        },
+        {
+          "name": "High-Voltage Orange",
+          "hex": "#F26422",
+          "usage": "Braided power cables & skull crown flames"
+        },
+        {
+          "name": "Controller Aluminum",
+          "hex": "#D8DCE3",
+          "usage": "Hand-drawn flaming-skull emblem plate"
+        },
+        {
+          "name": "Headlight Amber",
+          "hex": "#FFC84A",
+          "usage": "Twin round dual-sport headlamps"
+        },
+        {
+          "name": "Workshop Teal",
+          "hex": "#2E5B6B",
+          "usage": "Window light & metallic highlights"
+        }
+      ],
+      "guardrails": [
+        "Always preserve the hand-drawn flaming-skull & twin-lightning emblem plate—the exact origin of The Blue Pearl’s pirate flag.",
+        "Keep Death FX distinct from Starbeard’s cosmic motorcycle and Juliet’s red #11 moto."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Death FX — Full-Color Workshop Portrait",
+          "src": "assets/characters/death-fx.png",
+          "alt": "Full-color closeup of the Death FX electric motorcycle in the workshop.",
+          "caption": "Canonical full-color view showing twin headlights, orange cables, and hand-drawn skull emblem plate."
+        },
+        {
+          "stage": "Pencil Sheet",
+          "title": "Death FX & Caramel Cove — Graphite Pencil Pass",
+          "src": "assets/studio/death-fx/pencil-page-01.png",
+          "alt": "Graphite pencil comic page showing Black Beard wrenching on Death FX.",
+          "caption": "Stage 1 graphite pencil production pass detailing mechanical frame geometry, controller plate, and cooling fan."
+        }
+      ]
+    }
+  },
+  {
+    "id": "yose-might-beasts",
+    "name": "Buffabeasts & Meests of Yose Might",
+    "aliases": [
+      "Buffabeasts",
+      "Meests"
+    ],
+    "kind": "group",
+    "section": "place",
+    "role": "Legendary towering wildlife roaming the snowy geyser basins of Yose Might",
+    "summary": "Colossal, wool-cloaked Buffabeasts and crown-antlered Meests who stride calmly beside the steaming blue geysers and alpine cliffs of the Yose Might frontier.",
+    "appearance": "Massive, shaggy bronze-brown bison-like Buffabeasts and gigantic broad-antlered moose-like Meests silhouetted against erupting turquoise-and-gold geysers and snow-capped ridges.",
+    "image": "assets/characters/yose-might-beasts.png",
+    "imageAlt": "A massive shaggy Buffabeast and towering antlered Meest stand on snowy pine ridges flanking an erupting Yose Might geyser.",
+    "imagePosition": "50% 45%",
+    "storyIds": [
+      "blackbeardGoldenWhale"
+    ],
+    "established": [
+      "Grace the snowy mountain horizon of the Voyage to Yose Might Issue One cover and inspire the rare Yose Might bison completion badge earned by Captain Black Beard at 2:13 p.m."
+    ],
+    "backstory": [
+      "Energy pirates venturing north toward Yose Might know to yield the snowy road to Buffabeasts and Meests alike—and brew a respectful kettle of tea while admiring the geyser steam from a safe distance."
+    ],
+    "relationships": [
+      {
+        "name": "Caramel Cove, Yose Might & the Charging Harbors",
+        "detail": "Their wild geyser-steamed alpine kingdom."
+      },
+      {
+        "name": "The Hidden Bigfoot of Yose Might",
+        "detail": "Quiet pine-forest neighbor along the same frontier."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "blackbeardGoldenWhale",
+        "location": "Issue One: Voyage to Yose Might Cover & Page 6 Badge"
+      }
+    ],
+    "notes": [
+      "Keep both species majestic, untamed, and framed beside Yose Might’s steaming turquoise geyser pools."
+    ],
+    "production": {
+      "summary": "Keep Buffabeasts and Meests monumental and wild—shaggy umber coats, sweeping golden-lit antlers, misty turquoise geysers, and crisp alpine snow.",
+      "palette": [
+        {
+          "name": "Buffabeast Umber",
+          "hex": "#6B4832",
+          "usage": "Thick shaggy winter fur"
+        },
+        {
+          "name": "Geyser Turquoise",
+          "hex": "#52D1E8",
+          "usage": "Steaming geothermal pools & plumes"
+        },
+        {
+          "name": "Alpine Snow",
+          "hex": "#E6EFFA",
+          "usage": "Mountain ridges & billowing geyser steam"
+        },
+        {
+          "name": "Antler Gold",
+          "hex": "#D4A55B",
+          "usage": "Sunlight catching sweeping Meest antlers"
+        },
+        {
+          "name": "Frontier Pine",
+          "hex": "#1D3E3A",
+          "usage": "Evergreen ridges flanking the basin"
+        }
+      ],
+      "guardrails": [
+        "Present Buffabeasts and Meests as grand, dignified frontier wildlife—never comical caricatures."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Buffabeast & Meest Flanking Yose Might Geyser",
+          "src": "assets/characters/yose-might-beasts.png",
+          "alt": "Panoramic view of a Buffabeast and Meest beside an erupting geyser.",
+          "caption": "Isolated wildlife reference showing silhouettes, fur texture, and geyser lighting."
+        },
+        {
+          "stage": "Inked Sheet",
+          "title": "Voyage to Yose Might Cover — Inked Pass",
+          "src": "assets/studio/caramel-cove/inked-yose-might-cover.png",
+          "alt": "Inked linework pass of the Voyage to Yose Might cover featuring Buffabeasts and Meests.",
+          "caption": "Stage 2 ink linework showing fur hatching, antlers, and alpine ridge composition."
+        },
+        {
+          "stage": "Polished Art",
+          "title": "Voyage to Yose Might — Final Full-Color Cover",
+          "src": "assets/blackbeard-golden-whale/yose-might-cover.png",
+          "alt": "Final full-color Voyage to Yose Might Issue One cover.",
+          "caption": "Completed cyberpunk-frontier cover featuring the Buffabeast, Meest, geyser, and hidden Bigfoot."
         }
       ]
     }

@@ -332,6 +332,27 @@
           "caption": "Starbeard in ornate midnight-blue and astral-brass ceremonial battle armor—keeping his approachable smile, glasses, and star-woven beard intact for high-stakes cosmic quests.",
           "src": "assets/studio/starbeard/polished-battle-armor.png",
           "alt": "Polished storybook illustration of Starbeard wearing ornate midnight-blue and gold star-engraved cosmic battle armor beneath swirling nebulae."
+        },
+        {
+          "stage": "Non-Comic Concept Art",
+          "title": "Port Galleon — Burgundy Coat & BUZZ BUCC (Non-Comic Painting)",
+          "src": "assets/studio/port-galleon/non-comic-harbor.png",
+          "alt": "Non-comic digital painting of Starbeard in a burgundy pirate coat sharing pizza with Captain Black Beard beside an electric VW bus.",
+          "caption": "Early cinematic concept painting pairing Starbeard’s burgundy captain coat with the retro-electric BUZZ BUCC van."
+        },
+        {
+          "stage": "Pencil Sheet",
+          "title": "Multi-Angle Hologram Study — Graphite Pencil Pass",
+          "src": "assets/studio/starbeard/pencil-turnaround-page7.png",
+          "alt": "Graphite pencil page exploring varied head angles and expressions for Starbeard.",
+          "caption": "Graphite pencil multi-angle expression study keeping Starbeard’s hat brim, glasses, and long hair dynamic across panels."
+        },
+        {
+          "stage": "Inked Sheet",
+          "title": "Starbeard & Black Beard — Inked Linework Pass",
+          "src": "assets/studio/starbeard/inked-page7.png",
+          "alt": "Inked linework pass of Starbeard and Captain Black Beard across snowy and mural stops.",
+          "caption": "Stage 2 ink pass establishing clean line hierarchy before cyan hologram lighting."
         }
       ],
       "guardrails": [
@@ -1164,6 +1185,13 @@
           "caption": "Finished storybook portrait defining Herbie's exact crimson-and-silver two-tone bodywork, golden compass-star nose emblem, and soft stardust trail.",
           "src": "assets/studio/herbie/polished-shuttle.png",
           "alt": "Polished storybook portrait of Herbie hovering on glowing teal rings above a starry mountain overlook."
+        },
+        {
+          "stage": "Non-Comic Concept Art",
+          "title": "Port Galleon Origin — BUZZ BUCC Electric VW Bus",
+          "src": "assets/studio/port-galleon/non-comic-harbor.png",
+          "alt": "Non-comic painting featuring the red-and-silver BUZZ BUCC electric VW bus plugged in at Port Galleon.",
+          "caption": "Early cinematic harbor painting where the red-and-silver electric VW bus (\"Electric Galleons Sail Cleaner\") first appeared before evolving into Herbie the sentient AI shuttle."
         }
       ],
       "guardrails": [
@@ -1986,6 +2014,41 @@
           "caption": "Original comic cover showing Captain Black Beard and Starbeard aboard The Blue Pearl beneath the leaping Golden Whale.",
           "src": "assets/blackbeard-golden-whale/cover.png",
           "alt": "Original Issue One comic cover of Capt. Blackbeard & the Golden Whale with Starbeard and The Blue Pearl."
+        },
+        {
+          "stage": "Non-Comic Concept Art",
+          "title": "Port Galleon — Buccaneer’s Rest Electric Harbor (Cinematic Painting)",
+          "src": "assets/studio/port-galleon/non-comic-harbor.png",
+          "alt": "Non-comic cinematic digital painting of Captain Black Beard and Starbeard sharing pizza at Port Galleon Electric Harbor beside The Blue Pearl and BUZZ BUCC.",
+          "caption": "Original non-comic realistic digital painting establishing Captain Black Beard and Starbeard’s coastal electric-pirate brotherhood before the Issue One comic pivot."
+        },
+        {
+          "stage": "Pencil Sheet",
+          "title": "Blue Pearl Tea — Graphite Pencil Pass",
+          "src": "assets/studio/captain-blackbeard/pencil-tea-ad.png",
+          "alt": "Graphite pencil drawing of Captain Black Beard raising a lidded tea stein and tea pearl.",
+          "caption": "Stage 1 graphite pencil production pass showing crisp cross-hatching, coat braiding, curly hair volume, and lidded tea stein proportions."
+        },
+        {
+          "stage": "Inked Sheet",
+          "title": "Blue Pearl Tea — Inked Linework Pass",
+          "src": "assets/studio/captain-blackbeard/inked-tea-ad.png",
+          "alt": "Inked black-and-white linework pass of Captain Black Beard’s Blue Pearl Tea ad.",
+          "caption": "Stage 2 inked production pass demonstrating variable line weights before full-color cyberpunk lighting."
+        },
+        {
+          "stage": "Polished Art",
+          "title": "Electric Harbor at Blue Hour (Page 10 Finale)",
+          "src": "assets/blackbeard-golden-whale/page-10.png",
+          "alt": "Captain Black Beard standing beside The Blue Pearl overlooking an electric harbor at blue hour.",
+          "caption": "Full-color back-and-profile coat geometry showing shoulder braid, golden anchor clasps, and electric harbor scale."
+        },
+        {
+          "stage": "Polished Art",
+          "title": "Capt. Blackbeard’s Blue Pearl Tea (Back Cover)",
+          "src": "assets/blackbeard-golden-whale/back-cover.png",
+          "alt": "Full-color vintage-pirate poster of Capt. Blackbeard’s Blue Pearl Tea.",
+          "caption": "Final full-color poster showcasing the signature lidded tea stein, tea pearls, and flaming-skull lightning flag."
         }
       ],
       "guardrails": [

@@ -1286,6 +1286,34 @@
           "src": "assets/blackbeard-golden-whale/page-02.png",
           "alt": "Coastal Redwood Highway Run",
           "caption": "The Blue Pearl splashing down the rain-slicked redwood coast with rooftop trunk and warm brass lanterns."
+        },
+        {
+          "stage": "Non-Comic Concept Art",
+          "title": "The Blue Pearl at Port Galleon (Non-Comic Painting)",
+          "src": "assets/studio/port-galleon/non-comic-harbor.png",
+          "alt": "Realistic cinematic digital painting of The Blue Pearl plugged in at Port Galleon Electric Harbor.",
+          "caption": "Non-comic painted concept showing metallic blue reflections, rooftop sea-chest, and tattered skull pennant."
+        },
+        {
+          "stage": "Pencil Sheet",
+          "title": "Yose Might Snow & Raised Falcon-Wing — Graphite Pencil",
+          "src": "assets/studio/the-blue-pearl/pencil-yose-might.png",
+          "alt": "Graphite pencil pass of The Blue Pearl in snowy Yose Might with its rear passenger-side falcon-wing door raised over a steaming kettle.",
+          "caption": "Stage 1 graphite pencil pass detailing rear passenger-side falcon-wing door geometry, roof tea kettle placement, and flaming-skull lightning flag."
+        },
+        {
+          "stage": "Inked Sheet",
+          "title": "Yose Might Snowy Trek — Inked Linework Pass",
+          "src": "assets/studio/the-blue-pearl/inked-yose-might.png",
+          "alt": "Inked black-and-white linework pass of The Blue Pearl charging in snowy Yose Might.",
+          "caption": "Stage 2 inked study highlighting clean exterior contours, icicles, and charging cable routing."
+        },
+        {
+          "stage": "Polished Art",
+          "title": "Electric Harbor at Blue Hour (Rear Three-Quarter View)",
+          "src": "assets/blackbeard-golden-whale/page-10.png",
+          "alt": "Full-color rear three-quarter view of The Blue Pearl overlooking an electric coastal harbor.",
+          "caption": "Polished rear-quarter reference showing taillight glow, rooftop trunk, rolled bedroll, and crisp flaming-skull & lightning pirate flag."
         }
       ]
     },
@@ -1385,6 +1413,13 @@
           "src": "assets/blackbeard-golden-whale/page-03.png",
           "alt": "Starship Barracks Blueprint Flashback",
           "caption": "Larry, the Great Wizard of Plumbing, commanding pipe blueprints between Captain Black Beard and Starbeard."
+        },
+        {
+          "stage": "Pencil Sheet",
+          "title": "Starship Barracks Blueprints — Graphite Pencil Pass",
+          "src": "assets/studio/wizard-larry/pencil-barracks.png",
+          "alt": "Graphite pencil study of Larry the Great Wizard of Plumbing commanding pipe blueprints beside Good Kitty and Evil Kitty.",
+          "caption": "Stage 1 graphite pencil pass capturing Larry’s bald crown, flowing white wizard beard, heavy leather wrench belt, and emphatic blueprint gestures."
         }
       ]
     },
@@ -1481,6 +1516,291 @@
           "src": "assets/blackbeard-golden-whale/cover.png",
           "alt": "The Golden Whale Issue One Cover",
           "caption": "The breaching Golden Whale motorcycle-leviathan soaring over Captain Black Beard and Starbeard."
+        }
+      ]
+    }
+  },
+  {
+    "id": "good-kitty",
+    "name": "Good Kitty",
+    "aliases": [
+      "White Starship Barracks Cat"
+    ],
+    "kind": "creature",
+    "section": "character",
+    "role": "Serene snowy-white companion cat of the Starship Barracks",
+    "summary": "A peaceful, snowy-white cat curled soundly atop the Starship Barracks bunk while plumbing blueprints and fittings clatter below.",
+    "appearance": "A plush snowy-white shipboard cat with soft rounded ears and a calm curled sleeping posture perched high on a red-blanketed metal bunk.",
+    "image": "assets/characters/good-kitty.png",
+    "imageAlt": "Good Kitty, a peaceful snowy-white cat, naps contentedly on the upper bunk of the Starship Barracks.",
+    "imagePosition": "50% 45%",
+    "storyIds": [
+      "blackbeardGoldenWhale"
+    ],
+    "established": [
+      "Appears in the Starship Barracks flashback on Page 3 of Capt. Blackbeard & the Golden Whale, sleeping blissfully on the upper bunk right above Black Beard’s flaming-skull banner while Larry lectures on pipe elbows."
+    ],
+    "backstory": [
+      "Good Kitty is the calm counterpart to Evil Kitty—convinced that any plumbing emergency looks much more reasonable from a warm folded blanket two shelves above the workbench."
+    ],
+    "relationships": [
+      {
+        "name": "Evil Kitty",
+        "detail": "Mischievous orange tabby bunkmate who prefers batting pipe fittings off the table."
+      },
+      {
+        "name": "Captain Black Beard",
+        "detail": "Barracks bunk-mate and keeper of warm blankets."
+      },
+      {
+        "name": "Starbeard",
+        "detail": "Fond friend from the Starship Barracks years."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "blackbeardGoldenWhale",
+        "location": "Issue One: Page 3 (Starship Barracks flashback)"
+      }
+    ],
+    "notes": [
+      "Keep Good Kitty pure snowy-white and calmly curled up, contrasting directly with orange-tabby Evil Kitty."
+    ],
+    "production": {
+      "summary": "Keep Good Kitty snowy-white, serene, and peacefully curled atop warm crimson blankets in the Starship Barracks.",
+      "palette": [
+        {
+          "name": "Snowy Fur White",
+          "hex": "#F2EFEA",
+          "usage": "Plush white coat & soft sleeping highlights"
+        },
+        {
+          "name": "Bunk Blanket Crimson",
+          "hex": "#8F2D30",
+          "usage": "Folded crimson bunk bedding"
+        },
+        {
+          "name": "Barracks Brass",
+          "hex": "#C99546",
+          "usage": "Warm overhead cabin lighting"
+        },
+        {
+          "name": "Steel Bunk Slate",
+          "hex": "#454C5C",
+          "usage": "Starship bunk framing"
+        },
+        {
+          "name": "Shadow Lavender",
+          "hex": "#B9B5C4",
+          "usage": "Soft fur shadow modeling"
+        }
+      ],
+      "guardrails": [
+        "Always pair snowy-white Good Kitty’s serene nap with orange-striped Evil Kitty’s playful chaos in barracks scenes."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Good Kitty — Full-Color Barracks Portrait",
+          "src": "assets/characters/good-kitty.png",
+          "alt": "Good Kitty sleeping on the Starship Barracks bunk.",
+          "caption": "Isolated full-color reference showing fur tone and peaceful sleeping posture."
+        },
+        {
+          "stage": "Pencil Sheet",
+          "title": "Starship Barracks — Graphite Pencil Pass",
+          "src": "assets/studio/wizard-larry/pencil-barracks.png",
+          "alt": "Graphite pencil page featuring Good Kitty sleeping above Larry and Evil Kitty.",
+          "caption": "Stage 1 graphite pencil rendering of both barracks cats in context."
+        }
+      ]
+    }
+  },
+  {
+    "id": "evil-kitty",
+    "name": "Evil Kitty",
+    "aliases": [
+      "Orange Starship Barracks Cat"
+    ],
+    "kind": "creature",
+    "section": "character",
+    "role": "Mischievous orange tabby cat of the Starship Barracks",
+    "summary": "A wide-eyed, bright-orange striped tabby who never meets a polished pipe elbow or blueprint roll without batting it straight off the workbench.",
+    "appearance": "A bold ginger-orange tabby cat with crisp dark-amber forehead stripes, alert golden-green eyes, white paws, and a perpetually plotting pounce across workshop tables.",
+    "image": "assets/characters/evil-kitty.png",
+    "imageAlt": "Evil Kitty, a mischievous orange tabby cat, bats a shiny metal pipe fitting across the Starship Barracks blueprint table.",
+    "imagePosition": "50% 45%",
+    "storyIds": [
+      "blackbeardGoldenWhale"
+    ],
+    "established": [
+      "Appears on Page 3 of Capt. Blackbeard & the Golden Whale, leaping across the Starship Barracks table to swat a metal pipe fitting right beside Starbeard’s elbow while Larry unveils the kingdom plumbing blueprints."
+    ],
+    "backstory": [
+      "Though affectionately nicknamed Evil Kitty by the barracks crew, the orange tabby’s greatest villainy consists entirely of stealing warm wrench spots and rolling brass fittings into hard-to-reach corners."
+    ],
+    "relationships": [
+      {
+        "name": "Good Kitty",
+        "detail": "Peaceful white bunkmate watching from above."
+      },
+      {
+        "name": "Larry, the Great Wizard of Plumbing",
+        "detail": "Endless source of shiny rolling pipe fittings."
+      },
+      {
+        "name": "Captain Black Beard",
+        "detail": "Workshop buddy who always brings extra treats."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "blackbeardGoldenWhale",
+        "location": "Issue One: Page 3 (Starship Barracks flashback)"
+      }
+    ],
+    "notes": [
+      "Keep Evil Kitty’s vivid ginger-orange tabby stripes, white paws, and mischievous gleaming eyes distinct from snowy-white Good Kitty."
+    ],
+    "production": {
+      "summary": "Keep Evil Kitty bright ginger-orange with bold dark tabby stripes, crisp white paws, and playful table-swatting energy.",
+      "palette": [
+        {
+          "name": "Ginger Tabby Orange",
+          "hex": "#E47B2B",
+          "usage": "Bright warm orange coat"
+        },
+        {
+          "name": "Tiger Stripe Chestnut",
+          "hex": "#7A3514",
+          "usage": "Bold forehead M-mark & back stripes"
+        },
+        {
+          "name": "Mischief Paw Cream",
+          "hex": "#F5ECDD",
+          "usage": "White muzzle, whiskers & batting paws"
+        },
+        {
+          "name": "Workshop Emerald",
+          "hex": "#97B848",
+          "usage": "Alert plotting cat eyes"
+        },
+        {
+          "name": "Pipe Steel",
+          "hex": "#9AA4B2",
+          "usage": "Rolled metal fittings on the table"
+        }
+      ],
+      "guardrails": [
+        "Give Evil Kitty energetic, playful body language—swatting small tools or peering over blueprints."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Evil Kitty — Full-Color Workshop Portrait",
+          "src": "assets/characters/evil-kitty.png",
+          "alt": "Evil Kitty swatting a metal fitting off the barracks table.",
+          "caption": "Isolated full-color character reference showing tabby pattern and playful expression."
+        },
+        {
+          "stage": "Pencil Sheet",
+          "title": "Starship Barracks — Graphite Pencil Pass",
+          "src": "assets/studio/wizard-larry/pencil-barracks.png",
+          "alt": "Graphite pencil pass featuring Evil Kitty swatting a pipe coupling.",
+          "caption": "Stage 1 graphite pencil rendering showing striped fur linework and dynamic paw gesture."
+        }
+      ]
+    }
+  },
+  {
+    "id": "hidden-bigfoot",
+    "name": "The Hidden Bigfoot of Yose Might",
+    "aliases": [
+      "Hidden Bigfoot",
+      "Yose Might Sasquatch"
+    ],
+    "kind": "creature",
+    "section": "character",
+    "role": "Elusive pine-forest watcher glimpsed along the road to Yose Might",
+    "summary": "A quiet, towering forest shadow spotted peeking between misty redwood pines just ahead of The Blue Pearl’s headlights on the Issue One cover.",
+    "appearance": "A shaggy, broad-shouldered woodland giant in deep chestnut-brown fur, half-veiled by mountain pine mist and glowing roadside beacons.",
+    "image": "assets/characters/hidden-bigfoot.png",
+    "imageAlt": "The Hidden Bigfoot peeks quietly from between misty evergreens right beside The Blue Pearl’s headlights.",
+    "imagePosition": "50% 45%",
+    "storyIds": [
+      "blackbeardGoldenWhale"
+    ],
+    "established": [
+      "Hidden intentionally among the twilight pines just ahead of The Blue Pearl’s bumper on the Voyage to Yose Might Issue One cover—a playful Easter egg for sharp-eyed readers."
+    ],
+    "backstory": [
+      "Local energy-pirate lore swears the Yose Might Sasquatch only steps out of the trees for whisper-quiet electric cruisers, never noisy engines."
+    ],
+    "relationships": [
+      {
+        "name": "The Blue Pearl",
+        "detail": "Its quiet electric glide lets it pass right beside Bigfoot’s pine grove."
+      },
+      {
+        "name": "Buffabeasts & Meests of Yose Might",
+        "detail": "Fellow legendary wildlife of the Yose Might frontier."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "blackbeardGoldenWhale",
+        "location": "Issue One: Voyage to Yose Might Cover Easter Egg"
+      }
+    ],
+    "notes": [
+      "Always keep Bigfoot partially tucked into misty trees—friendly, mysterious, and rewarding to spot."
+    ],
+    "production": {
+      "summary": "Keep The Hidden Bigfoot silhouetted in warm shaggy chestnut fur amidst teal pine mist and glowing cyan headlight rim-light.",
+      "palette": [
+        {
+          "name": "Sasquatch Umber",
+          "hex": "#5A3D2B",
+          "usage": "Shaggy forest fur"
+        },
+        {
+          "name": "Redwood Pine",
+          "hex": "#1E3F3B",
+          "usage": "Surrounding evergreen branches"
+        },
+        {
+          "name": "Headlight Cyan",
+          "hex": "#45C8F5",
+          "usage": "Cool electric rim-light from The Blue Pearl"
+        },
+        {
+          "name": "Roadside Lantern",
+          "hex": "#F5B54A",
+          "usage": "Warm forest trail marker glow"
+        },
+        {
+          "name": "Mountain Mist",
+          "hex": "#6E8BA8",
+          "usage": "Atmospheric fog behind the trees"
+        }
+      ],
+      "guardrails": [
+        "Keep Bigfoot subtle and playful—partially framed by pine boughs rather than center-stage."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Hidden Bigfoot — Cover Detail",
+          "src": "assets/characters/hidden-bigfoot.png",
+          "alt": "Closeup of the Hidden Bigfoot between twilight pine trees.",
+          "caption": "Isolated cover detail showing placement right ahead of The Blue Pearl’s nose."
+        },
+        {
+          "stage": "Polished Art",
+          "title": "Voyage to Yose Might — Full Issue One Cover",
+          "src": "assets/blackbeard-golden-whale/yose-might-cover.png",
+          "alt": "Full Issue One cover featuring Hidden Bigfoot, Buffabeasts, Meests, Black Beard, and Starbeard.",
+          "caption": "Full-page cover composition showing how Bigfoot hides organically in the right-hand pines."
         }
       ]
     }
