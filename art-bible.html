@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="rgb(6, 14, 43)">
+    <meta name="description" content="Studio character model sheets, penciled turnarounds, rough concept studies, and canonical color palettes for Starbeard’s Library.">
+    <title>Studio Art Bible | Starbeard’s Library</title>
+    <link rel="icon" href="./assets/cover.png" type="image/png">
+    <link rel="stylesheet" href="./node_modules/arcane-os/runtime/arcane/css/theme.css">
+    <link rel="stylesheet" href="./node_modules/arcane-os/runtime/arcane/css/primitives.css">
+    <link rel="stylesheet" href="./styles.css">
+    <script type="module" src="./modules/page-art-bible.js"></script>
+</head>
+<body class="is-lore">
+    <main class="lore-view" id="lore-view">
+        <header class="character-bar">
+            <a class="character-library-link" href="./index.html">← <span>Library</span></a>
+            <nav class="character-bar-nav" aria-label="Starbeard’s Library navigation">
+                <a class="character-nav-pill" href="./characters.html">Characters</a>
+                <a class="character-nav-pill" href="./vessels.html">Ships &amp; Vessels</a>
+                <a class="character-nav-pill" href="./wonders.html">Worlds &amp; Communities</a>
+                <a class="character-nav-pill" href="./lore.html">Lore</a>
+                <a class="character-nav-pill is-current" href="./art-bible.html" aria-current="page">Art Bible</a>
+                <button class="character-theme-toggle" type="button" data-theme-toggle aria-label="Switch color theme">☀ Daylight sky</button>
+            </nav>
+        </header>
+        <div class="lore-scroll" id="lore-scroll">
+            <div class="lore-content">
+                <header class="lore-hero">
+                    <p class="character-eyebrow">Consistent character &amp; vessel art across future stories</p>
+                    <h1 id="art-bible-title" tabindex="-1">Studio Art Bible &amp; Model Sheets</h1>
+                    <p class="lore-dek">Open any character or vessel below to inspect their penciled turnaround and expression sheets, loose ink/watercolor/pastel rough studies, polished character pieces, and exact canonical color palettes.</p>
+                </header>
+                <p class="character-count" id="art-bible-count" role="status" aria-live="polite">Loading studio model sheets…</p>
+                <div class="lore-sheets-grid" id="art-bible-grid"></div>
+            </div>
+        </div>
+    </main>
+    <p class="site-copyright"><small>© 2021</small></p>
+</body>
+</html>

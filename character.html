@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="rgb(6, 14, 43)">
+    <meta name="description" content="Character, vessel, and world profiles with Studio Art Bible model sheets from Starbeard’s Library.">
+    <title>Profile | Starbeard’s Field Guide</title>
+    <link rel="icon" href="./assets/cover.png" type="image/png">
+    <link rel="stylesheet" href="./node_modules/arcane-os/runtime/arcane/css/theme.css">
+    <link rel="stylesheet" href="./node_modules/arcane-os/runtime/arcane/css/primitives.css">
+    <link rel="stylesheet" href="./styles.css">
+    <script type="module" src="./modules/page-profile.js"></script>
+</head>
+<body class="is-characters">
+    <main class="character-view" id="character-view">
+        <header class="character-bar">
+            <a class="character-library-link" href="./index.html">← <span>Library</span></a>
+            <nav class="character-bar-nav" aria-label="Starbeard’s Field Guide navigation">
+                <a class="character-nav-pill" href="./characters.html">Characters</a>
+                <a class="character-nav-pill" href="./vessels.html">Ships &amp; Vessels</a>
+                <a class="character-nav-pill" href="./wonders.html">Worlds &amp; Communities</a>
+                <a class="character-nav-pill" href="./lore.html">Lore</a>
+                <a class="character-nav-pill" href="./art-bible.html">Art Bible</a>
+                <button class="character-theme-toggle" type="button" data-theme-toggle aria-label="Switch color theme">☀ Daylight sky</button>
+            </nav>
+        </header>
+        <div class="character-scroll" id="character-scroll">
+            <article class="character-profile" id="character-profile" aria-labelledby="character-profile-title">
+                <p class="character-count">Opening profile…</p>
+            </article>
+        </div>
+    </main>
+
+    <dialog class="art-lightbox" id="art-lightbox" aria-labelledby="art-lightbox-title">
+        <div class="art-lightbox-shell">
+            <div class="art-lightbox-bar">
+                <div>
+                    <p class="character-eyebrow" id="art-lightbox-stage"></p>
+                    <h2 id="art-lightbox-title"></h2>
+                </div>
+                <button class="art-lightbox-close" id="art-lightbox-close" type="button" aria-label="Close full-size art">✕ Close</button>
+            </div>
+            <img class="art-lightbox-image" id="art-lightbox-image" src="" alt="">
+            <p class="art-lightbox-caption" id="art-lightbox-caption"></p>
+        </div>
+    </dialog>
+
+    <p class="site-copyright"><small>© 2021</small></p>
+</body>
+</html>

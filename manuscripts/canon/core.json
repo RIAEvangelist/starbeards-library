@@ -7,9 +7,9 @@
     "role": "The youngest explorer",
     "summary": "A red cape, an attentive ear, and a habit of noticing who needs help on the other side of the stars.",
     "appearance": "A young human explorer with wavy brown hair, brown eyes, a navy coat embroidered with gold stars, boots and a red cape in the existing illustrations. The cape becomes a sail, a rescue sling and a warm shelter for precious cargo.",
-    "image": "assets/moonlit-juliet-stargazing.png",
+    "image": "assets/characters/juliet.png",
     "imageAlt": "Juliet and Uni look through their starship's round window toward the stars.",
-    "imagePosition": "30% 50%",
+    "imagePosition": "50% 28%",
     "storyIds": [
       "planets",
       "doughnut",
@@ -142,7 +142,8 @@
         "Her signature red cape ties cleanly at the collar and never drags awkwardly; in riding mode she wears her midnight-blue constellation riding jacket, gloves, and star-painted helmet with the visor raised for expressions.",
         "Her cosmic sportbike carries the sleek number 11 on the crimson fairing with clean electric propulsion and a soft stardust trail."
       ]
-    }
+    },
+    "section": "character"
   },
   {
     "id": "starbeard",
@@ -338,7 +339,8 @@
         "Even in battle armor or motorcycle leathers, Starbeard's silhouette stays warm, protective, and storybook-friendly—never grim or menacing.",
         "Keep his electric cruiser distinctly two-tone black-and-white with bold crimson wheel rims and silent glowing starlight energy."
       ]
-    }
+    },
+    "section": "character"
   },
   {
     "id": "uni",
@@ -467,7 +469,8 @@
         "Golden spiraled horn glows softly near magic—bright for navigation, gentle for bedtime.",
         "Respect per-book mane presentations (rainbow ribbons in Moonlit Blossom Planet; lavender-purple tones in Pluto and Sock Caper)."
       ]
-    }
+    },
+    "section": "character"
   },
   {
     "id": "star",
@@ -568,7 +571,8 @@
         "Keep Star small enough to perch comfortably on a starship chair headrest or curl up on a single throw cushion.",
         "Pointed tufted ears, big glossy dark eyes, pale muzzle, and compact round paws—distinct from Pip and Admiral Pigeon."
       ]
-    }
+    },
+    "section": "character"
   },
   {
     "id": "admiral-pigeon",
@@ -582,9 +586,9 @@
     "role": "A small pigeon with a very large appointment",
     "summary": "Three steps. Stop. Look back. A lifetime of courage begins with making sure someone can follow.",
     "appearance": "An ordinary small gray pigeon with a turquoise-and-violet iridescent neck, dark wing bars, charcoal beak, pale cere and natural pink/red feet. Two wings, two feet, no clothes or hat. His service insignia belong on perch plates and cabin doors. He coos; narration and companions interpret his meaning.",
-    "image": "assets/admiral-pigeon-origins/book-3/chapter-11.png",
+    "image": "assets/characters/admiral-pigeon.png",
     "imageAlt": "Pigeon stands beside his new admiral's perch plate while Vela and the gathered flock celebrate.",
-    "imagePosition": "40% 50%",
+    "imagePosition": "50% 30%",
     "storyIds": [
       "admiralPigeonOne",
       "admiralPigeonTwo",
@@ -709,7 +713,8 @@
         "Rank insignia appear exclusively on engraved perch plates, cabin doors, and ship registries.",
         "Space flight bubbles are round transparent vehicles that enclose the whole bird cleanly; wings stay inside the bubble."
       ]
-    }
+    },
+    "section": "character"
   },
   {
     "id": "pip",
@@ -814,7 +819,8 @@
         "STRICT ANATOMY: Exactly ONE golden handle, TWO articulated brass legs/feet, and ZERO arms.",
         "Blue magic emits as soft bounce rings under the feet, protective bubbles, or a narrow guiding beam from the rim."
       ]
-    }
+    },
+    "section": "character"
   },
   {
     "id": "teacher-mira",
@@ -918,7 +924,8 @@
         "Keep Mira's body language unhurried, attentive, and grounded—especially when kneeling to meet small or shy learners at eye level.",
         "Preserve her short curly silver hair, ochre star-embroidered coat, teal cuffs, and star brooch."
       ]
-    }
+    },
+    "section": "character"
   },
   {
     "id": "starblaze",
@@ -1056,7 +1063,8 @@
         "Honor both her close-cropped look and her cozy black knit wrap/scarf depending on the setting."
       ]
     },
-    "newHorizons": true
+    "newHorizons": true,
+    "section": "character"
   },
   {
     "id": "herbie",
@@ -1065,7 +1073,7 @@
       "Herbie the AI Shuttle",
       "Shuttle Herbie"
     ],
-    "kind": "being",
+    "kind": "vessel",
     "role": "Sentient AI cosmic transport shuttle",
     "summary": "Part retro-futuristic cosmic love-bus, part cheerful self-piloting friend—always ready to hover above mountain passes with room for the whole crew and Noodle's giant pillow.",
     "appearance": "A gleaming two-tone crimson-red and moon-silver electric bus shuttle inspired by a classic rounded van silhouette: bold V-shaped hood line, circular golden compass-star medallion on the nose, expressive glowing golden-blue LED headlamps, a brass star-antenna on the silver roof, retractable teal-and-gold hover-rings beneath all four wheels, and a warm starlit family cabin.",
@@ -1164,7 +1172,8 @@
         "Preserve the crisp crimson-red lower body / moon-silver upper roof split and cozy warm cabin glow."
       ]
     },
-    "newHorizons": true
+    "newHorizons": true,
+    "section": "vessel"
   },
   {
     "id": "otto",
@@ -1274,7 +1283,8 @@
         "Striped ochre-and-cream sleeves peek out beneath his star-quilted teal overalls and optional star-patched vest."
       ]
     },
-    "newHorizons": true
+    "newHorizons": true,
+    "section": "character"
   },
   {
     "id": "hana",
@@ -1388,7 +1398,8 @@
         "Keep her mood gently confident, observant, and warm—she radiates calm creativity rather than frantic energy."
       ]
     },
-    "newHorizons": true
+    "newHorizons": true,
+    "section": "character"
   },
   {
     "id": "noodle",
@@ -1510,7 +1521,8 @@
         "Keep her picky-eater comedy affectionate and expressive—an unimpressed sideways sniff at plain snacks, never grumpy."
       ]
     },
-    "newHorizons": true
+    "newHorizons": true,
+    "section": "character"
   },
   {
     "id": "uncle-tio",
@@ -1625,7 +1637,8 @@
         "Always preserve the glowing brass sun-compass medallion on his crossed leather strap and his tidy silver salt-and-pepper beard."
       ]
     },
-    "newHorizons": true
+    "newHorizons": true,
+    "section": "character"
   },
   {
     "id": "e",
@@ -1737,7 +1750,8 @@
         "Any workbench flames must look small, cozy, comical, and immediately under control with his signature miniature brass fire extinguisher nearby."
       ]
     },
-    "newHorizons": true
+    "newHorizons": true,
+    "section": "character"
   },
   {
     "id": "deacon",
@@ -1848,7 +1862,8 @@
         "Preserve his diamond-quilted slate-blue star coat, woven cream compass-star scarf, silver hair and full beard, and warm brass candle-lantern."
       ]
     },
-    "newHorizons": true
+    "newHorizons": true,
+    "section": "character"
   },
   {
     "id": "captain-blackbeard",
@@ -1978,7 +1993,8 @@
         "Include his gold anchor pendant on a leather cord inside his open burgundy shirt collar, his midnight-navy gold-braided coat, and his brass tea mug for cozy moments.",
         "Keep his ship The Blue Pearl gleaming metallic electric-blue with falcon-wing doors and its iconic roof trunk and pennant."
       ]
-    }
+    },
+    "section": "character"
   },
   {
     "id": "warden-valen",
@@ -2095,7 +2111,8 @@
         "His winged silver heart-flame chest medallion is always purely symbolic (no text on the emblem).",
         "He may wear dark rectangular glasses in casual outdoor scenes while keeping his warm, open-eyed grin."
       ]
-    }
+    },
+    "section": "character"
   },
   {
     "id": "clara-quill",
@@ -2211,6 +2228,7 @@
         "Preserve Clara's long center-parted espresso-brown waves with warm caramel highlights, thin hoop earrings, and radiant smile (no glasses).",
         "Her signature color is bright royal cobalt-blue accented with golden constellations, musical notes, and her symbolic winged silver heart-flame brooch (no text)."
       ]
-    }
+    },
+    "section": "character"
   }
 ]

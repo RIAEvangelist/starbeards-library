@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="rgb(6, 14, 43)">
+    <meta name="description" content="Meet the individual characters of Starbeard’s Library—explorers, companions, captains, wizards, and feathered flyers.">
+    <title>Characters | Starbeard’s Field Guide</title>
+    <link rel="icon" href="./assets/cover.png" type="image/png">
+    <link rel="stylesheet" href="./node_modules/arcane-os/runtime/arcane/css/theme.css">
+    <link rel="stylesheet" href="./node_modules/arcane-os/runtime/arcane/css/primitives.css">
+    <link rel="stylesheet" href="./styles.css">
+    <script type="module" src="./modules/page-directory.js"></script>
+</head>
+<body class="is-characters" data-catalog-page="character">
+    <main class="character-view" id="character-view">
+        <header class="character-bar">
+            <a class="character-library-link" href="./index.html">← <span>Library</span></a>
+            <nav class="character-bar-nav" aria-label="Starbeard’s Field Guide navigation">
+                <a class="character-nav-pill is-current" href="./characters.html" aria-current="page">Characters</a>
+                <a class="character-nav-pill" href="./vessels.html">Ships &amp; Vessels</a>
+                <a class="character-nav-pill" href="./wonders.html">Worlds &amp; Communities</a>
+                <a class="character-nav-pill" href="./lore.html">Lore</a>
+                <a class="character-nav-pill" href="./art-bible.html">Art Bible</a>
+                <button class="character-theme-toggle" type="button" data-theme-toggle aria-label="Switch color theme">☀ Daylight sky</button>
+            </nav>
+        </header>
+        <div class="character-scroll" id="character-scroll">
+            <section class="character-directory" aria-labelledby="character-directory-title">
+                <div class="character-hero">
+                    <div class="character-hero-copy">
+                        <p class="character-eyebrow">The explorers, companions, wizards &amp; flyers</p>
+                        <h1 id="character-directory-title" tabindex="-1">Every adventure<br>begins with <em>someone.</em></h1>
+                        <p>Individual character profiles across Starbeard’s Library—separated cleanly from ships, living flora, and whole communities so every face is easy to recognize.</p>
+                        <div class="hero-quick-links">
+                            <a class="character-text-link" href="./character.html?id=admiral-pigeon">Start with a very small admiral →</a>
+                            <a class="character-text-link" href="./vessels.html">Explore ships &amp; vessels →</a>
+                            <a class="character-text-link" href="./wonders.html">Explore living worlds &amp; communities →</a>
+                        </div>
+                    </div>
+                    <figure class="character-hero-art">
+                        <img src="./assets/moonlit-meet-the-crew.png" alt="Starbeard, Juliet and Uni together on their warm, quilted starship bridge." loading="lazy">
+                        <figcaption>One galaxy of stories. Room for every kind of friend.</figcaption>
+                    </figure>
+                </div>
+                <form class="character-filters" id="catalog-filters" role="search">
+                    <label>Find a character<input id="catalog-search" type="search" placeholder="A name, a role, a curious creature…" autocomplete="off"></label>
+                    <label><span id="catalog-filter-label">Filter characters</span><select id="catalog-filter" aria-labelledby="catalog-filter-label"><option value="">All characters</option></select></label>
+                    <button type="reset">Show everyone</button>
+                </form>
+                <p class="character-count" id="catalog-count" role="status" aria-live="polite">Opening the character guide…</p>
+                <button class="character-retry" id="catalog-retry" type="button" hidden>Try opening the guide again</button>
+                <div class="character-grid" id="catalog-grid"></div>
+                <aside class="character-reading-note">
+                    <h2>A little note from the library</h2>
+                    <p>Profiles include story discoveries and endings. “In the stories” follows the existing books; “Beyond the pages” adds new fictional backstory to this shared world. Looking for <a href="./vessels.html">Herbie, The Blue Pearl, or The Golden Whale</a>? Visit <strong>Ships &amp; Vessels</strong>. Looking for <a href="./wonders.html">living trees, moons, flowers, or entire crews</a>? Visit <strong>Worlds &amp; Communities</strong>.</p>
+                </aside>
+            </section>
+        </div>
+    </main>
+    <p class="site-copyright"><small>© 2021</small></p>
+</body>
+</html>

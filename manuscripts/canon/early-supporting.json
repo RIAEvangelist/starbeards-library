@@ -51,7 +51,8 @@
     "notes": [
       "The source gives no personal name, gender, parents, or exact age beyond baby.",
       "The baby's disappearance is not established as the cause of Tumble-Turn's unusual gravity."
-    ]
+    ],
+    "section": "character"
   },
   {
     "id": "pearl-bubble-nestmates",
@@ -92,7 +93,8 @@
     "notes": [
       "These supporting beings are established by the illustration, not individually described in the prose.",
       "Do not call them the baby's parents or siblings without marking that as a further authored addition."
-    ]
+    ],
+    "section": "community"
   },
   {
     "id": "tumble-turn-bubble-trees",
@@ -137,7 +139,8 @@
     ],
     "notes": [
       "A living ensemble and setting; individual humanlike consciousness or speech is not established."
-    ]
+    ],
+    "section": "community"
   },
   {
     "id": "luma-bloom-humming-seed",
@@ -187,7 +190,8 @@
     "notes": [
       "Distinct from Naptune's golden dream seed, which is a different magical object.",
       "Luma Bloom is distinct from the Moonlit Blossom Planet."
-    ]
+    ],
+    "section": "wonder"
   },
   {
     "id": "luma-bloom-bell-flowers",
@@ -236,7 +240,8 @@
     ],
     "notes": [
       "Keep this bridge-making chorus distinct from the Moonlit Blossom Planet's sleeping song."
-    ]
+    ],
+    "section": "community"
   },
   {
     "id": "naptune-crescent-moon",
@@ -287,7 +292,8 @@
       "The world is named Naptune; the moon has no unequivocally established personal name.",
       "Distinct from Rosegold Ring's small round golden moon.",
       "The prose's statement that Naptune yawns is poetic wording, not proof of a second moon identity."
-    ]
+    ],
+    "section": "wonder"
   },
   {
     "id": "naptune-sleepy-stars",
@@ -335,7 +341,8 @@
     ],
     "notes": [
       "No individual names, ages, or family relationships are established."
-    ]
+    ],
+    "section": "community"
   },
   {
     "id": "three-petaled-starflower",
@@ -385,7 +392,8 @@
     "notes": [
       "A living supporting presence rather than an established talking character.",
       "The source does not say the gift is the returned dream seed or Luma Bloom's humming seed; keep all three distinct."
-    ]
+    ],
+    "section": "wonder"
   },
   {
     "id": "rosegold-golden-moon",
@@ -444,7 +452,8 @@
       "The moon has no established personal name or gender.",
       "The source never establishes who sent the initial marmalade map.",
       "Distinct from Naptune's crescent moon and from Rosegold Ring's other moonlets."
-    ]
+    ],
+    "section": "wonder"
   },
   {
     "id": "rosegold-moonlets",
@@ -493,7 +502,8 @@
     "notes": [
       "Individual names, ages, genders, and family relationships are unestablished.",
       "Do not identify these moonlets as the Moonlit Blossom Planet's three moons."
-    ]
+    ],
+    "section": "community"
   },
   {
     "id": "rosegold-chiming-trees",
@@ -535,7 +545,8 @@
     "notes": [
       "The story uses both sugar trees and sprinkle trees; this directory treats those as descriptions of the local chiming groves without inventing a botanical separation.",
       "Individual speech or motives are unestablished."
-    ]
+    ],
+    "section": "community"
   },
   {
     "id": "sleepy-space-crab",
@@ -588,7 +599,8 @@
     ],
     "notes": [
       "No personal name, gender, speaking ability, or guardianship of the treasure is established."
-    ]
+    ],
+    "section": "character"
   },
   {
     "id": "singing-cactus",
@@ -640,7 +652,8 @@
     ],
     "notes": [
       "The source establishes singing, not conversational speech or a personal name."
-    ]
+    ],
+    "section": "wonder"
   },
   {
     "id": "humming-star-shells",
@@ -684,7 +697,8 @@
     ],
     "notes": [
       "A magical natural ensemble; conscious speech, individual names, and deliberate concealment of the spade are unestablished."
-    ]
+    ],
+    "section": "community"
   },
   {
     "id": "eldest-melodian",
@@ -693,9 +707,9 @@
     "role": "Caretaker of the unfinished Moonlight Song",
     "summary": "An experienced listener recognizes the missing note and explains why an entire flower world cannot rest.",
     "appearance": "One of three tiny Melodians with round bodies, long ears, and small antennae that bounce when they speak. Existing art shows a golden, a blue, and a lavender individual. New directory continuity assigns the golden figure to the eldest role.",
-    "image": "assets/moonlit-missing-note.png",
+    "image": "assets/characters/eldest-melodian.png",
     "imageAlt": "Three worried Melodians show the explorers a glowing ribbon of song with a missing section; the golden Melodian raises a paw.",
-    "imagePosition": "27% 72%",
+    "imagePosition": "50% 35%",
     "storyIds": [
       "moonlit"
     ],
@@ -747,7 +761,8 @@
       "The prose identifies an eldest Melodian without assigning a color. Golden equals eldest is a new editorial continuity decision, not a claim about the original wording.",
       "No personal name, exact age, gender, or family relationship is established.",
       "Do not assign each greeting on page 8 to a particular individual as a source fact."
-    ]
+    ],
+    "section": "character"
   },
   {
     "id": "blue-melodian",
@@ -810,7 +825,8 @@
       "Blue is an existing visual identifier, not a personal name supplied by the prose.",
       "This directory's new golden-eldest assignment keeps the blue and lavender figures as the two other caretakers.",
       "Specific duties and personal history in the backstory are authored additions."
-    ]
+    ],
+    "section": "character"
   },
   {
     "id": "lavender-melodian",
@@ -873,7 +889,8 @@
       "Lavender is an existing visual identifier, not a personal name supplied by the prose.",
       "No gender or family relationship is established.",
       "Specific duties and personal history in the backstory are authored additions."
-    ]
+    ],
+    "section": "character"
   },
   {
     "id": "first-flower",
@@ -940,7 +957,8 @@
       "The source supplies no creator, exact age, speaking voice, or punishment for visitors.",
       "The glowing inner petal remains with the flower; the crew does not take it.",
       "Do not merge this flower with Luma Bloom's humming seed or the starflower planted beside the porch."
-    ]
+    ],
+    "section": "wonder"
   },
   {
     "id": "moonlit-blossoms",
@@ -1007,7 +1025,8 @@
       "A collective entry preserves the many unnamed blossoms without inventing individual people.",
       "Keep blue/bells, gold/cellos, pink/flutes, and large purple/deep tones consistent.",
       "These are distinct from Luma Bloom's bridge-building bell flowers."
-    ]
+    ],
+    "section": "community"
   },
   {
     "id": "vine-door-flowers",
@@ -1058,6 +1077,7 @@
       "The source establishes five flowers but does not give every flower an individual identity or note.",
       "The largest boom-producing flower is retained within this functional ensemble.",
       "Conscious motives, speech, punitive intent, and an appointed guardian role are unestablished."
-    ]
+    ],
+    "section": "community"
   }
 ]

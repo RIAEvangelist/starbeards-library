@@ -7,13 +7,19 @@
   "strategy": "static",
   "include": [
     "app.js",
+    "art-bible.html",
     "assets",
+    "character.html",
+    "characters.html",
     "index.html",
+    "lore.html",
     "manifest.json",
     "manuscripts/canon",
     "modules",
     "speech-consumer.mjs",
-    "styles.css"
+    "styles.css",
+    "vessels.html",
+    "wonders.html"
   ],
   "exclude": [],
   "shared": [

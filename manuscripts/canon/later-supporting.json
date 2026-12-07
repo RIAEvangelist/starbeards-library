@@ -39,7 +39,8 @@
       "The new backstory is explicitly an in-world legend, not a confirmed off-page crime.",
       "Static Cling is humorous personification in dialogue. It is not established as an independent living cousin.",
       "Starbeard's accidental carrying of Uni's sock does not establish that he is the legendary thief."
-    ]
+    ],
+    "section": "character"
   },
   {
     "id": "sensei",
@@ -48,9 +49,9 @@
     "role": "Teacher of the Space Samurai ways",
     "summary": "On frozen Pluto, a teacher with a sword of light offers a lesson that succeeds when the sword is lowered.",
     "appearance": "The manuscript describes a robed man carrying a sword made of light. The existing Pluto illustration depicts an older man with long silver hair tied high, a long silver beard, and a dark blue robe patterned in gold.",
-    "image": "assets/pluto-treasure.png",
+    "image": "assets/characters/sensei.png",
     "imageAlt": "The silver-haired Sensei stands beside Starbeard and Uni in Pluto's blue ice cavern near a chest of gems.",
-    "imagePosition": "50% 50%",
+    "imagePosition": "50% 20%",
     "storyIds": [
       "pluto"
     ],
@@ -88,7 +89,8 @@
     "notes": [
       "Sensei is a title; no personal name or home world is established.",
       "He is distinct from the Lumi elder and the cosmic elder in the shared dream."
-    ]
+    ],
+    "section": "character"
   },
   {
     "id": "space-samurai",
@@ -129,7 +131,8 @@
     "notes": [
       "This is a named tradition in the story, not a newly invented on-page crowd.",
       "Keep any future ranks or ceremonies separate from Starbeard's established lesson."
-    ]
+    ],
+    "section": "community"
   },
   {
     "id": "pluto-crystal-creatures",
@@ -174,7 +177,8 @@
     "notes": [
       "Treat them as residents encountered along the route, not proven villains.",
       "These living creatures are distinct from the nonliving dragon-shaped crystal landmark in The Runaway Cup."
-    ]
+    ],
+    "section": "community"
   },
   {
     "id": "lumi",
@@ -219,7 +223,8 @@
     "notes": [
       "Lumi names a people. Their planet is unnamed in this story.",
       "Do not identify their planet with Luma or Luma Bloom solely because the names sound alike."
-    ]
+    ],
+    "section": "community"
   },
   {
     "id": "lumi-elder",
@@ -268,7 +273,8 @@
     "notes": [
       "The Lumi elder is distinct from the Sensei and the cosmic elder in the shared dream.",
       "The source leaves the elder's personal name and the crystals' manufacture unspecified."
-    ]
+    ],
+    "section": "character"
   },
   {
     "id": "zogo",
@@ -277,9 +283,9 @@
     "role": "Owner of the asteroid fuel station",
     "summary": "A cheerful station keeper has the knowledge to get a starship moving and a humming souvenir for the road.",
     "appearance": "A cheerful green alien. The existing illustration gives him a rounded face, two antennae, pointed ears, textured green skin, and practical brown overalls.",
-    "image": "assets/zogo-station.png",
+    "image": "assets/characters/zogo.png",
     "imageAlt": "Green Zogo welcomes Starbeard and Uni beside a basket of blue crystals at his asteroid station.",
-    "imagePosition": "50% 50%",
+    "imagePosition": "50% 25%",
     "storyIds": [
       "pluto"
     ],
@@ -309,7 +315,8 @@
     "notes": [
       "Zogo's species and home planet are unnamed.",
       "His blue fuel crystals, the Lumi gift, and the labyrinth's star crystal are separate treasures with different established functions."
-    ]
+    ],
+    "section": "character"
   },
   {
     "id": "estrella",
@@ -318,9 +325,9 @@
     "role": "Guardian of the Celestial Isles",
     "summary": "A star-skinned guide welcomes visitors across a bridge of light into a place that remembers their journey.",
     "appearance": "A tall guardian whose midnight skin shimmers with tiny stars. Existing art gives her flowing dark blue hair, a long blue-and-gold celestial gown, and gold adornments.",
-    "image": "assets/celestial-isles.png",
+    "image": "assets/characters/estrella.png",
     "imageAlt": "Tall, star-skinned Estrella leads Starbeard, Uni, and their small companion across a golden bridge among floating islands.",
-    "imagePosition": "50% 50%",
+    "imagePosition": "50% 28%",
     "storyIds": [
       "pluto"
     ],
@@ -355,7 +362,8 @@
       "No species, royal title, age, or family relationship is established.",
       "The illustration's heart-shaped glow does not replace the manuscript's description of the Heart as a sphere.",
       "Background memory portraits in the illustration do not independently establish new encounters or character identities."
-    ]
+    ],
+    "section": "character"
   },
   {
     "id": "cosmic-elder",
@@ -364,9 +372,9 @@
     "role": "The guide in the shared dream",
     "summary": "In a castle of stardust, an ancient elder reminds two explorers which treasures can never fit inside a chest.",
     "appearance": "An ancient elder with galaxies in his eyes. Existing dream art depicts a vast blue-violet figure with flowing silver-white hair, a long beard, and robes scattered with golden stars.",
-    "image": "assets/shared-dream.png",
+    "image": "assets/characters/cosmic-elder.png",
     "imageAlt": "The cosmic elder offers tiny stars to Starbeard and Uni within their shared stardust dream.",
-    "imagePosition": "50% 50%",
+    "imagePosition": "50% 26%",
     "storyIds": [
       "pluto"
     ],
@@ -396,7 +404,8 @@
     "notes": [
       "Keep the established appearance within the shared dream; a physical waking-world visit is unconfirmed.",
       "He is distinct from the Sensei and the Lumi elder. No creator-god identity or family relationship is established."
-    ]
+    ],
+    "section": "character"
   },
   {
     "id": "academy-gardening-robots",
@@ -441,7 +450,8 @@
     "notes": [
       "The prose gives no exact team size; an older art prompt's count is not a roster.",
       "No source establishes that the watering robot or painting learner is one of these individuals."
-    ]
+    ],
+    "section": "community"
   },
   {
     "id": "mechanical-fern",
@@ -486,7 +496,8 @@
     "notes": [
       "Keep the fern distinct from the ordinary seedling carried by the gardening robots.",
       "A precise origin, consciousness model, and personal name remain unspecified."
-    ]
+    ],
+    "section": "wonder"
   },
   {
     "id": "academy-painting-robot",
@@ -531,7 +542,8 @@
     "notes": [
       "The painting robot and Pip are separate learners.",
       "The shared potato motif does not establish that the robot caused Pip's glowing-potato light shape in the cave."
-    ]
+    ],
+    "section": "character"
   },
   {
     "id": "academy-watering-robot",
@@ -540,9 +552,9 @@
     "role": "A garden helper beside an unexpected chase",
     "summary": "A quiet round of watering briefly becomes part of the fastest cup's route across Luma.",
     "appearance": "A watering robot in the academy garden. The prose describes the cup passing between its legs; existing art shows a round pale body with brass fittings, blue lights, and a watering nozzle.",
-    "image": "assets/prism-galaxy/page-05.png",
+    "image": "assets/characters/academy-watering-robot.png",
     "imageAlt": "A round watering robot sprays the garden path while the frightened cup, Pigeon, and young captain race past.",
-    "imagePosition": "50% 50%",
+    "imagePosition": "50% 32%",
     "storyIds": [
       "prismGalaxy"
     ],
@@ -580,7 +592,8 @@
     "notes": [
       "Preserve the story's passage between the robot's legs when staging an adaptation, even where the illustration's lower mechanism is ambiguous.",
       "Do not silently merge this helper with the painting robot or the seedling-carrying team."
-    ]
+    ],
+    "section": "character"
   },
   {
     "id": "the-blue-pearl",
@@ -588,13 +601,14 @@
     "aliases": [
       "Blue Pearl"
     ],
-    "kind": "being",
+    "kind": "vessel",
+    "section": "vessel",
     "role": "Captain Black Beard's electric falcon-wing pirate cruiser",
-    "summary": "A gleaming metallic-blue electric star-cruiser flying a flaming lightning pennant, fitted with a wooden roof trunk, brass lanterns, and gull-wing doors ideal for snowy mountain tea.",
-    "appearance": "A sleek metallic-blue electric cruiser with rising falcon-wing rear doors, a brass-bound wooden pirate trunk and rolled sleeping gear strapped to the roof rack, twin warm roof lanterns, glowing cyan charging ports, and Captain Black Beard's black flaming-lightning jolly-roger pennant.",
+    "summary": "A gleaming metallic-blue electric star-cruiser flying Black Beard's black flaming-skull and twin-lightning pirate flag, fitted with a brass-bound roof trunk, warm lanterns, and gull-wing doors ideal for snowy mountain tea.",
+    "appearance": "A sleek metallic royal-blue electric cruiser with rising falcon-wing rear doors, a brass-bound wooden pirate steamer trunk and rolled bedroll strapped to the roof rack, twin warm brass roof lanterns, glowing cyan charging ports and under-glow, and a black tattered pirate pennant emblazoned with a crisp white skull crowned in orange-red flames over twin crossed golden lightning bolts.",
     "image": "assets/characters/the-blue-pearl.png",
-    "imageAlt": "The Blue Pearl splashes along a rain-slicked redwood coastal road flying Captain Black Beard's flaming lightning pennant with a wooden trunk strapped to its roof.",
-    "imagePosition": "50% 50%",
+    "imageAlt": "The Blue Pearl splashes along a rain-slicked redwood coastal road flying Captain Black Beard's flaming-skull and twin-lightning pirate flag with a wooden trunk strapped to its roof.",
+    "imagePosition": "50% 55%",
     "storyIds": [
       "blackbeardGoldenWhale"
     ],
@@ -622,23 +636,69 @@
       }
     ],
     "notes": [
-      "Keep The Blue Pearl distinct from Herbie (red-and-silver VW shuttle), Cosmic Wanderer, and Starlight Wanderer."
-    ]
+      "Keep The Blue Pearl distinct from Herbie (red-and-silver VW shuttle), Cosmic Wanderer, and Starlight Wanderer.",
+      "Always preserve Captain Black Beard's exact pirate pennant: tattered black flag with white skull, blazing orange-red crown flames, and two crossed golden-yellow lightning bolts."
+    ],
+    "production": {
+      "summary": "Keep The Blue Pearl sleek, gleaming metallic royal-blue with falcon-wing doors, a brass-bound leather-and-wood rooftop steamer trunk, twin warm brass roof lanterns, glowing electric-cyan charge trim, and Black Beard's exact black flaming-skull & crossed-lightning pirate pennant.",
+      "palette": [
+        {
+          "name": "Blue Pearl Metallic",
+          "hex": "#163F8A",
+          "usage": "Deep metallic royal-blue falcon-wing body panels"
+        },
+        {
+          "name": "Supercharger Cyan",
+          "hex": "#4EDCF5",
+          "usage": "Charging port glow, headlamp trim & harbor reflections"
+        },
+        {
+          "name": "Pirate Pennant Obsidian",
+          "hex": "#15171F",
+          "usage": "Tattered black mast flag & aero wheel trim"
+        },
+        {
+          "name": "Death-FX Flame Orange",
+          "hex": "#F05A1F",
+          "usage": "Blazing crown flames behind the white skull emblem"
+        },
+        {
+          "name": "Lightning Bolt Gold",
+          "hex": "#F6C945",
+          "usage": "Twin crossed lightning bolts on the pirate flag & roof-trunk brass"
+        },
+        {
+          "name": "Steamer Trunk Leather",
+          "hex": "#8B542E",
+          "usage": "Weathered rooftop sea-chest, straps & rolled camp gear"
+        }
+      ],
+      "guardrails": [
+        "Always preserve the exact pirate flag motif: tattered black pennant, white skull centered, orange-red flames rising behind the skull, and twin crossed golden lightning bolts below.",
+        "Keep the rooftop wooden steamer trunk, twin brass lanterns, and gull-wing / falcon-wing rear doors iconic to The Blue Pearl.",
+        "Keep The Blue Pearl completely distinct from Herbie (red-and-silver retro VW AI shuttle)."
+      ],
+      "sheets": []
+    },
+    "portraitNeedsSolo": true,
+    "portraitFocusNote": "New standalone Vessel Art Bible queued"
   },
   {
     "id": "wizard-larry",
     "name": "Larry, the Great Wizard of Plumbing",
     "aliases": [
       "Larry",
-      "The Great Wizard of Plumbing"
+      "The Great Wizard of Plumbing",
+      "Keeper of the Philosopher's Wrench"
     ],
     "kind": "person",
-    "role": "Legendary master plumber of the Starship Barracks",
-    "summary": "A grand white-bearded sage of pipes, wrenches, and blueprints who refuses to tolerate unnecessary elbows.",
-    "appearance": "An older wizardly craftsman with long flowing silver-white hair and a waist-length beard, a heavy leather tool belt loaded with brass pipe-wrenches and fittings, and sweeping blueprint-commanding gestures.",
+    "section": "character",
+    "role": "Legendary master plumber & keeper of the Philosopher's Wrench",
+    "summary": "A gentle, twinkling-eyed white-bearded coastal sage of pipes, blueprints, and the legendary Philosopher's Wrench—using creativity, heart, and tools to fix the world while refusing unnecessary pipe elbows.",
+    "appearance": "A kind, weather-wise older master craftsman with a bare crown framed by wispy windswept snowy-white hair at the sides, a full thick snowy-white beard and mustache, warm observant eyes (sometimes with thin wire-rimmed glasses), wearing a slate-blue collared chambray work shirt beneath a dark hooded craftsman jacket/wizard cloak, heavy leather tool belt, and carrying his iconic oversized silver-and-iron Philosopher's Wrench.",
     "image": "assets/characters/wizard-larry.png",
     "imageAlt": "Larry, the Great Wizard of Plumbing, spreads pipe blueprints across a table in the Starship Barracks between Captain Black Beard and Starbeard.",
-    "imagePosition": "48% 35%",
+    "imagePosition": "50% 25%",
     "storyIds": [
       "blackbeardGoldenWhale"
     ],
@@ -647,7 +707,8 @@
       "In the Starship Barracks flashback, Larry examines a sprawling pipe blueprint between Black Beard and Starbeard while two barracks cats watch, declaring 'Elbows everywhere! Barbaric!' before vowing to replumb the whole kingdom."
     ],
     "backstory": [
-      "Larry taught both captains that a proper flow—whether of water, electricity, or friendship—works best when you clear away needless twists and do the repair right the first time."
+      "Known across coastal workshops and starship engine bays as the keeper of the Philosopher's Wrench, Larry teaches that creativity, heart, and good tools can mend almost anything—provided you clear away needless twists, listen to the flow, and do the repair with patience and care.",
+      "He taught both Captain Black Beard and Starbeard that a true craftsman fixes the root of a problem rather than stacking patch upon patch, and that calm stillness is the sharpest tool in any workshop."
     ],
     "relationships": [
       {
@@ -656,7 +717,7 @@
       },
       {
         "name": "Starbeard",
-        "detail": "Fond barracks companion who remembers Larry's legendary disdain for extra pipe elbows."
+        "detail": "Fond barracks companion who remembers Larry's legendary disdain for extra pipe elbows and love of the Philosopher's Wrench."
       }
     ],
     "sources": [
@@ -666,8 +727,52 @@
       }
     ],
     "notes": [
-      "Comic flashback lore from Capt. Blackbeard & the Golden Whale, Issue One."
-    ]
+      "Comic flashback lore from Capt. Blackbeard & the Golden Whale, Issue One, enriched with his signature Philosopher's Wrench philosophy.",
+      "Dedicated solo Studio Art Bible portrait queued to replace the multi-character barracks panel."
+    ],
+    "production": {
+      "summary": "Keep Larry gentle, wise, and unmistakably grounded—bare crown with windswept wispy snowy-white side hair, full snowy-white wizard beard, warm kind eyes, slate-blue chambray work shirt under a dark hooded workshop cloak/jacket, leather tool belt, and his iconic oversized Philosopher's Wrench.",
+      "palette": [
+        {
+          "name": "Snowy Wizard Beard",
+          "hex": "#EAE6DF",
+          "usage": "Full thick white beard, mustache & windswept wispy side hair"
+        },
+        {
+          "name": "Chambray Workshop Blue",
+          "hex": "#667D96",
+          "usage": "Button-down collared craftsman work shirt"
+        },
+        {
+          "name": "Coastal Cloak Charcoal",
+          "hex": "#2A2B30",
+          "usage": "Dark hooded craftsman jacket / practical wizard cloak"
+        },
+        {
+          "name": "Philosopher's Wrench Steel",
+          "hex": "#A9B4BE",
+          "usage": "Oversized polished-iron pipe wrench with subtle runic etchings"
+        },
+        {
+          "name": "Brass Fitting Gold",
+          "hex": "#C8963E",
+          "usage": "Pipe unions, pressure gauges & tool-belt buckles"
+        },
+        {
+          "name": "Blueprint Azure",
+          "hex": "#2B5E9E",
+          "usage": "Rolled kingdom plumbing schematics & chalk notes"
+        }
+      ],
+      "guardrails": [
+        "Always keep Larry's likeness warm, thoughtful, and authentic: bare crown with wispy windswept white side hair (not a generic fantasy cone hat), full white beard, and blue collared work shirt beneath a dark hooded jacket/cloak.",
+        "Always include his signature oversized Philosopher's Wrench—the emblem of using creativity, heart, and tools to fix the world.",
+        "Never clutter his solo portrait with speech bubbles or other characters."
+      ],
+      "sheets": []
+    },
+    "portraitNeedsSolo": true,
+    "portraitFocusNote": "Center: Wizard Larry (new Philosopher’s Wrench art queued)"
   },
   {
     "id": "golden-whale",
@@ -675,7 +780,8 @@
     "aliases": [
       "Golden Whale"
     ],
-    "kind": "creature",
+    "kind": "vessel",
+    "section": "vessel",
     "role": "Mythical winged gold-cruiser leviathan of the mural chase",
     "summary": "A gleaming golden motorcycle-whale leaping above foaming starlight waves—and the legendary inspiration behind 'Call me Starbeard.'",
     "appearance": "A colossal, shimmering golden hybrid of a touring motorcycle and a breaching whale with sculpted golden tail flukes, bright chrome pipes, and sunlit ocean spray flying off its gleaming flanks.",

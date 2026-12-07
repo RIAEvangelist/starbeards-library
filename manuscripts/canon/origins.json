@@ -6,9 +6,9 @@
     "role": "Maker, repairer, and Pigeon's mother",
     "summary": "Tansy can mend a carrying loop, improve a crooked shelf, and spot the strand of grass her grown son missed behind his eye.",
     "appearance": "An ordinary gray pigeon with natural wings and feet, a dark charcoal beak, and a small pale cere. Existing illustrations show her without clothing or worn accessories.",
-    "image": "assets/admiral-pigeon-origins/book-1/chapter-01.png",
+    "image": "assets/characters/mother-tansy.png",
     "imageAlt": "Young Pigeon sits in a millet bowl while his ordinary gray pigeon parents look on inside their blue-curtained home.",
-    "imagePosition": "50% 50%",
+    "imagePosition": "50% 30%",
     "storyIds": [
       "admiralPigeonOne",
       "admiralPigeonTwo",
@@ -53,7 +53,8 @@
     "notes": [
       "Tansy remains alive throughout the trilogy.",
       "These fictional family details establish nothing about the author's real family."
-    ]
+    ],
+    "section": "character"
   },
   {
     "id": "father-bram",
@@ -62,9 +63,9 @@
     "role": "Rooftop gardener and Pigeon's father",
     "summary": "Bram reads the wind through his rooftop gardens and considers a returning rescue flight an excellent reason to serve breakfast.",
     "appearance": "An ordinary gray pigeon, shown slightly larger or taller than Tansy in existing art, with a charcoal beak and pale cere. He wears no clothes.",
-    "image": "assets/admiral-pigeon-origins/book-1/chapter-11.png",
+    "image": "assets/characters/father-bram.png",
     "imageAlt": "An exhausted Pigeon dozes by a breakfast bowl as Father Bram brings a seed cake and Gran Cora sits nearby.",
-    "imagePosition": "50% 50%",
+    "imagePosition": "50% 25%",
     "storyIds": [
       "admiralPigeonOne",
       "admiralPigeonTwo",
@@ -109,7 +110,8 @@
     "notes": [
       "Bram remains alive throughout the trilogy.",
       "Father Bram and Bramble are distinct identities."
-    ]
+    ],
+    "section": "character"
   },
   {
     "id": "gran-cora",
@@ -165,7 +167,8 @@
     "notes": [
       "Cora remains alive throughout the trilogy.",
       "The manuscripts do not specify whether she is Tansy's mother or Bram's mother."
-    ]
+    ],
+    "section": "character"
   },
   {
     "id": "messenger-fern",
@@ -216,7 +219,8 @@
     "notes": [
       "No exact generation, dates, lifespan, or complete military career is established.",
       "The route cloth is a practical inherited map, not a prophecy or magical weapon."
-    ]
+    ],
+    "section": "character"
   },
   {
     "id": "bramble",
@@ -225,9 +229,9 @@
     "role": "Load handler, rescuer, and steadfast friend",
     "summary": "Bramble understands crates, inconvenient corners, and the value of having someone ready to tow you home.",
     "appearance": "A sturdy gray-brown pigeon. Existing art adds warm brown wing feathers, a muted violet throat, a broad build, pink-to-red feet, and the shared charcoal beak with pale cere. No clothing.",
-    "image": "assets/admiral-pigeon-origins/book-2/chapter-11.png",
+    "image": "assets/characters/bramble.png",
     "imageAlt": "Bramble's capsule tows Pigeon's powerless bubble through a rocky arch while Tiller leads the way.",
-    "imagePosition": "50% 50%",
+    "imagePosition": "50% 45%",
     "storyIds": [
       "admiralPigeonOne",
       "admiralPigeonTwo",
@@ -272,7 +276,8 @@
     "notes": [
       "Bramble is distinct from Father Bram.",
       "The pajama squid he retrieves is a passenger's stuffed toy, not his own living companion."
-    ]
+    ],
+    "section": "character"
   },
   {
     "id": "tiller",
@@ -327,7 +332,8 @@
     ],
     "notes": [
       "His early rivalry resolves through earned cooperation, preserving his ability and dignity."
-    ]
+    ],
+    "section": "character"
   },
   {
     "id": "sergeant-flint",
@@ -382,7 +388,8 @@
     ],
     "notes": [
       "Flint does not transfer to the Galactic Pigean Space Corps with the trio."
-    ]
+    ],
+    "section": "character"
   },
   {
     "id": "keeper-moss",
@@ -432,7 +439,8 @@
     "notes": [
       "Moss is included among the fourteen rescued residents.",
       "She is distinct from Old Wing's unnamed cavern keeper and from Gran Cora."
-    ]
+    ],
+    "section": "character"
   },
   {
     "id": "button",
@@ -482,7 +490,8 @@
     "notes": [
       "Button is separate from the two very young initial basket passengers.",
       "No exact age or later military career is established."
-    ]
+    ],
+    "section": "character"
   },
   {
     "id": "captain-vela",
@@ -491,9 +500,9 @@
     "role": "Captain of Homeward",
     "summary": "Vela gives inexperienced space flyers a meal, a manageable first maneuver, and room to develop their own judgment.",
     "appearance": "A dark-gray female pigeon with a small notch in her beak and an unhurried walk. Charcoal beak, pale cere, natural anatomy, no uniform or hat.",
-    "image": "assets/admiral-pigeon-origins/book-2/chapter-12.png",
+    "image": "assets/characters/captain-vela.png",
     "imageAlt": "Captain Vela stands beside Pigeon's new command perch as Bramble, Tiller, and Nib gather for his promotion.",
-    "imagePosition": "50% 50%",
+    "imagePosition": "50% 30%",
     "storyIds": [
       "admiralPigeonTwo",
       "admiralPigeonThree"
@@ -537,7 +546,8 @@
     "notes": [
       "Authoritative manuscript title: Captain Vela.",
       "Book Two's chapter 5 and 12 art prompts incorrectly call her Commander Vela; those prompt labels do not change her rank."
-    ]
+    ],
+    "section": "character"
   },
   {
     "id": "doctor-nib",
@@ -546,9 +556,9 @@
     "role": "Space-corps engineer and splat-pod inventor",
     "summary": "Nib's drawers are labeled carefully. Their contents have developed independent opinions about where to stay.",
     "appearance": "A small ordinary gray pigeon, shown with tousled crown feathers. Charcoal beak and pale cere; no glasses, goggles, lab coat, gloves, or worn tools.",
-    "image": "assets/admiral-pigeon-origins/book-3/chapter-06.png",
+    "image": "assets/characters/doctor-nib.png",
     "imageAlt": "Nib examines glowing freight lamps from a closed maintenance capsule while Tiller scouts nearby.",
-    "imagePosition": "50% 50%",
+    "imagePosition": "50% 40%",
     "storyIds": [
       "admiralPigeonTwo",
       "admiralPigeonThree"
@@ -596,7 +606,8 @@
     "notes": [
       "Stardew gel and splat pods are fantastical; provide no real fabrication recipe.",
       "Splat pods obscure lenses temporarily and do not disable every instrument or engine."
-    ]
+    ],
+    "section": "character"
   },
   {
     "id": "commander-grint",
@@ -642,7 +653,10 @@
     "notes": [
       "Grint is explicitly distinct from Lieutenant Rusk.",
       "His species, later fate, and personal relationship with Clang are not established."
-    ]
+    ],
+    "section": "character",
+    "portraitNeedsSolo": true,
+    "portraitFocusNote": "Command ship view · solo portrait queued"
   },
   {
     "id": "marshal-clang",
@@ -698,7 +712,8 @@
       "Do not assign an inherently evil species to the Iron Talon Fleet.",
       "His ships retain instruments, radio, engines, and cleaning systems during the splat attacks.",
       "No death, escape after surrender, or later political career is established."
-    ]
+    ],
+    "section": "character"
   },
   {
     "id": "captain-hobb",
@@ -747,7 +762,8 @@
     ],
     "notes": [
       "Do not merge Hobb with the unnamed exhausted captain who falls asleep at Mallow; that captain's identity is unspecified."
-    ]
+    ],
+    "section": "character"
   },
   {
     "id": "captain-marr",
@@ -796,7 +812,10 @@
     ],
     "notes": [
       "Marr is distinct from Lantern's unnamed captain and its young fieldmouse passenger."
-    ]
+    ],
+    "section": "character",
+    "portraitNeedsSolo": true,
+    "portraitFocusNote": "Freighter Teacup view · solo portrait queued"
   },
   {
     "id": "lieutenant-rusk",
@@ -842,7 +861,8 @@
     "notes": [
       "Rusk is a moth and is distinct from Commander Grint.",
       "His later aid is established; a formal change of allegiance or future commission is not."
-    ]
+    ],
+    "section": "character"
   },
   {
     "id": "lantern-captain",
@@ -892,7 +912,8 @@
     "notes": [
       "She has no established personal name.",
       "Do not merge her with Captain Marr or the unnamed tired captain at Mallow."
-    ]
+    ],
+    "section": "character"
   },
   {
     "id": "apricot-captain",
@@ -942,7 +963,8 @@
     "notes": [
       "No personal name or species is established.",
       "The captain who falls asleep at Mallow is not explicitly identified as Apricot's captain."
-    ]
+    ],
+    "section": "character"
   },
   {
     "id": "paper-bird-passenger",
@@ -951,9 +973,9 @@
     "role": "Young fieldmouse aboard Lantern",
     "summary": "Her paper bird has no thrusters. It has her—and a destination beyond the blockade.",
     "appearance": "A young female fieldmouse. Existing art shows a small brown mouse with rounded ears holding a folded white paper bird.",
-    "image": "assets/admiral-pigeon-origins/book-2/chapter-07.png",
+    "image": "assets/characters/paper-bird-passenger.png",
     "imageAlt": "A worried fieldmouse child holds a folded white paper bird beside Pigeon in Lantern's warm cabin.",
-    "imagePosition": "50% 50%",
+    "imagePosition": "50% 35%",
     "storyIds": [
       "admiralPigeonTwo"
     ],
@@ -989,7 +1011,8 @@
       "She remains unnamed and is distinct from Captain Marr.",
       "The paper bird is an inanimate keepsake.",
       "The illustration's comforting wing gesture is staging beyond the prose's recorded conversation."
-    ]
+    ],
+    "section": "character"
   },
   {
     "id": "young-beetle-pilot",
@@ -1034,7 +1057,8 @@
     ],
     "notes": [
       "No formal defection, later rank, or exact age is established."
-    ]
+    ],
+    "section": "character"
   },
   {
     "id": "independent-cruiser-captain",
@@ -1080,7 +1104,8 @@
     "notes": [
       "The captain in chapters 8 and 9 is explicitly the same independently turning captain.",
       "No personal name, species, or postwar career is established."
-    ]
+    ],
+    "section": "character"
   },
   {
     "id": "bellhouse-worker-leader",
@@ -1126,7 +1151,8 @@
     "notes": [
       "Species and anatomical tool-use details are unspecified; the toolbox is established.",
       "She is not assigned a military rank or personal name in the manuscript."
-    ]
+    ],
+    "section": "character"
   },
   {
     "id": "tortoise-governor",
@@ -1168,7 +1194,8 @@
     "notes": [
       "Governor is a descriptive directory label, not an established formal title.",
       "The moon, precise offense, and personal name remain open."
-    ]
+    ],
+    "section": "character"
   },
   {
     "id": "old-wing-cavern-keeper",
@@ -1214,7 +1241,8 @@
     "notes": [
       "Distinct from Keeper Moss at Lantern Ledge.",
       "The later station keeper who amends official maps may be this individual; the text does not confirm or reject that identity."
-    ]
+    ],
+    "section": "character"
   },
   {
     "id": "storm-warning-messenger",
@@ -1259,7 +1287,10 @@
     ],
     "notes": [
       "She has no established name or later identified appearance."
-    ]
+    ],
+    "section": "character",
+    "portraitNeedsSolo": true,
+    "portraitFocusNote": "Old Wing storm scene · solo portrait queued"
   },
   {
     "id": "old-wing-neighbors-and-rescuers",
@@ -1337,7 +1368,8 @@
       "Pigeon's grandfather's name, living status, and precise family branch remain unspecified.",
       "No identity is inferred between Cora's captain acquaintance, the spoon's owner, and Pigeon's grandfather.",
       "The cavern keeper and station keeper may be one person; the manuscripts leave this open."
-    ]
+    ],
+    "section": "community"
   },
   {
     "id": "hearth-convoy-crews-and-neighbors",
@@ -1419,7 +1451,8 @@
     "notes": [
       "Role instances remain unmerged when their identities are uncertain; the record does not assert that every voice is a distinct confirmed recurring character.",
       "The folded paper bird is an inanimate gift, not an additional passenger or sentient being."
-    ]
+    ],
+    "section": "community"
   },
   {
     "id": "bellflower-gate-crews-and-rescuers",
@@ -1501,6 +1534,7 @@
       "Brief similar roles may belong to previously mentioned individuals; no unconfirmed identity merger or invented separation is asserted.",
       "The pajama squid and its Bed Admiral title belong to a stuffed toy with no established sentience.",
       "The pigeons are pivotal participants in a combined victory, not the sole people ending the war."
-    ]
+    ],
+    "section": "community"
   }
 ]

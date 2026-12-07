@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="rgb(6, 14, 43)">
+    <meta name="description" content="Explore the starships, electric cruisers, AI shuttles, and mythic vessels of Starbeard’s Library.">
+    <title>Ships &amp; Vessels | Starbeard’s Field Guide</title>
+    <link rel="icon" href="./assets/cover.png" type="image/png">
+    <link rel="stylesheet" href="./node_modules/arcane-os/runtime/arcane/css/theme.css">
+    <link rel="stylesheet" href="./node_modules/arcane-os/runtime/arcane/css/primitives.css">
+    <link rel="stylesheet" href="./styles.css">
+    <script type="module" src="./modules/page-directory.js"></script>
+</head>
+<body class="is-characters" data-catalog-page="vessel">
+    <main class="character-view" id="character-view">
+        <header class="character-bar">
+            <a class="character-library-link" href="./index.html">← <span>Library</span></a>
+            <nav class="character-bar-nav" aria-label="Starbeard’s Field Guide navigation">
+                <a class="character-nav-pill" href="./characters.html">Characters</a>
+                <a class="character-nav-pill is-current" href="./vessels.html" aria-current="page">Ships &amp; Vessels</a>
+                <a class="character-nav-pill" href="./wonders.html">Worlds &amp; Communities</a>
+                <a class="character-nav-pill" href="./lore.html">Lore</a>
+                <a class="character-nav-pill" href="./art-bible.html">Art Bible</a>
+                <button class="character-theme-toggle" type="button" data-theme-toggle aria-label="Switch color theme">☀ Daylight sky</button>
+            </nav>
+        </header>
+        <div class="character-scroll" id="character-scroll">
+            <section class="character-directory" aria-labelledby="vessels-title">
+                <header class="lore-hero">
+                    <p class="character-eyebrow">Starships, electric cruisers &amp; sentient shuttles</p>
+                    <h1 id="vessels-title" tabindex="-1">Ships &amp; Vessels</h1>
+                    <p class="lore-dek">From Herbie the self-piloting AI shuttle to Captain Black Beard’s falcon-wing Blue Pearl and the breaching Golden Whale—every named vessel that carries our crews between harbors and stars.</p>
+                </header>
+                <p class="character-count" id="catalog-count" role="status" aria-live="polite">Loading vessels…</p>
+                <button class="character-retry" id="catalog-retry" type="button" hidden>Try opening again</button>
+                <div class="character-grid" id="catalog-grid"></div>
+                <section class="lore-section" aria-labelledby="fleet-registry-title">
+                    <p class="character-eyebrow">Storybook starships &amp; convoy hulls</p>
+                    <h2 id="fleet-registry-title">Fleet &amp; Harbor Registry</h2>
+                    <div id="vessels-canon-list"></div>
+                </section>
+            </section>
+        </div>
+    </main>
+    <p class="site-copyright"><small>© 2021</small></p>
+</body>
+</html>
