@@ -1212,8 +1212,8 @@
     "summary": "A bright-eyed little adventurer with a fearless giggle, pockets full of moon-pebbles, and an uncanny talent for spotting dinosaurs in every star cluster.",
     "appearance": "A joyful young boy with his signature warm chestnut-brown mohawk haircut—closely buzzed sides around his temples and ears with a neat center mohawk strip running from a soft front peak over the top and tapering cleanly at the crown (people across every starport always compliment him on it!)—bright sparkling eyes, rosy freckled cheeks, a cozy ochre-and-cream striped sweater beneath teal star-quilted overalls, a navy-and-gold star-patched explorer vest, a starry little backpack, and sturdy brown lace-up adventure boots.",
     "image": "assets/characters/otto.png",
-    "imageAlt": "Otto smiles brightly in his striped sweater, star-quilted teal overalls, and starry explorer vest surrounded by glowing stars.",
-    "imagePosition": "50% 35%",
+    "imageAlt": "Otto grins brightly with his crisp buzzed-sides chestnut-brown mohawk on a lantern-lit starship observation deck beneath glowing dinosaur constellations.",
+    "imagePosition": "50% 25%",
     "storyIds": [],
     "established": [
       "Introduced in New Horizons studio canon keeping his own name, Otto, as one of the youngest explorers joining the expanded crew."
@@ -1323,8 +1323,8 @@
     "summary": "A quiet, creative gaze, a glowing silver crescent hairpin, and a sketchbook whose folded paper cranes drift off the page to light aurora paths.",
     "appearance": "A graceful, thoughtful young explorer with long flowing straight deep espresso-brown hair (a rich dark brown—a shade darker than chestnut, not pure jet black) tucked behind one ear with a glowing silver crescent-moon hairpin, expressive warm dark eyes, a sage-teal and twilight-plum constellation-piped cardigan over a soft cream shirt, a worn leather sketchbook satchel, and buckled twilight-indigo boots.",
     "image": "assets/characters/hana.png",
-    "imageAlt": "Hana sits by a panoramic aurora window sketching with a glowing silver quill as luminous origami paper cranes float from her notebook into the night sky.",
-    "imagePosition": "62% 38%",
+    "imageAlt": "Hana smiles softly with her smooth deep espresso-brown hair while folding a glowing golden-cream origami paper crane beside a starry drafting window.",
+    "imagePosition": "50% 28%",
     "storyIds": [],
     "established": [
       "Introduced in New Horizons studio canon keeping her own name, Hana, as a creative, observant young explorer joining the expanded crew."
@@ -2307,11 +2307,9 @@
     "role": "Chief Cartographer of the Northern Pine Harbors & strategic wayfinder",
     "summary": "A calm, silver-haired master mapmaker and steady diplomat from the northern canal-and-maple valleys—famous for drawing clear rescue charts through any storm, cheering friends on with \"Progress!\", and hoisting young Otto up to inspect maple-sugar shelves and star-maps.",
     "appearance": "A warm, grounded older wayfinder with light skin, expressive crinkly hazel-green eyes, neatly tousled silver-gray hair, and a tidy trimmed silver-gray mustache with a clean-shaven chin. Wears a practical dark-navy (or off-duty burgundy) expedition shirt beneath a star-charted leather cartographer vest, sturdy blue denim, black belt, brass map dividers, and dark sunglasses pushed casually atop his head.",
-    "image": "",
-    "imageAlt": "Master Mapper Geo — Studio Model Sheets & Storybook Portrait queued.",
-    "imagePosition": "50% 35%",
-    "portraitNeedsSolo": true,
-    "portraitFocusNote": "New Studio Model Sheets queued",
+    "image": "assets/characters/master-mapper-geo.png",
+    "imageAlt": "Master Mapper Geo measures a glowing parchment star-map with brass dividers inside a cozy twilight maple-sugar lodge lined with amber maple jugs and starry northern pines.",
+    "imagePosition": "58% 28%",
     "storyIds": [
       "newHorizons"
     ],
@@ -2395,7 +2393,29 @@
         "Keep his hair medium-short, slightly tousled silver-gray reaching around the tops of his ears, with optional dark sunglasses pushed atop his head.",
         "Include subtle cartography motifs (brass dividers, rolled relief maps, warm northern pine & maple-lodge woodwork) without overly ornate fantasy armor."
       ],
-      "sheets": []
+      "sheets": [
+        {
+          "stage": "Pencil Sheet",
+          "title": "Master Mapper Geo — Turnaround & Expressions",
+          "src": "assets/studio/master-mapper-geo/pencil-sheet.png",
+          "alt": "Graphite pencil turnaround and expression sheet for Master Mapper Geo.",
+          "caption": "Full 3-view turnaround and expression study establishing his tousled silver-gray hair, tidy mustache, clean-shaven chin, cartographer vest, map tube, and sunglasses resting atop his head."
+        },
+        {
+          "stage": "Rough Study",
+          "title": "Maple-Sugar Lodge & Otto Vignette — Ink & Watercolor",
+          "src": "assets/studio/master-mapper-geo/watercolor-study.png",
+          "alt": "Loose ink and watercolor concept study of Master Mapper Geo charting a relief map beside a warm vignette holding young Otto by the maple-syrup shelves.",
+          "caption": "Warm ink-and-watercolor study pairing Geo’s calm cartographer focus with his affectionate maple-sugar lodge moment hoisting Otto."
+        },
+        {
+          "stage": "Polished Art",
+          "title": "Master Mapper Geo — Northern Cartography Studio",
+          "src": "assets/studio/master-mapper-geo/polished-portrait.png",
+          "alt": "Polished storybook portrait of Master Mapper Geo measuring a glowing star-chart with brass dividers inside a twilight maple-sugar lodge.",
+          "caption": "Final storybook portrait capturing Northern Harbor Navy, Maple Sugarhouse Amber, glowing relief charts, and starry pines."
+        }
+      ]
     }
   }
 ]
