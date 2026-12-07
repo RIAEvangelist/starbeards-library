@@ -207,7 +207,7 @@
       },
       {
         "name": "Noodle",
-        "detail": "His deeply affectionate, goofy Great Dane service dog who insists on curling up like a tiny lap dog."
+        "detail": "Starbeard and Starblaze's deeply affectionate, picky-eating Great Dane service dog—part goofy lap dog, part regal crossed-paws princess."
       },
       {
         "name": "Uncle Tio",
@@ -970,7 +970,7 @@
       },
       {
         "name": "Noodle",
-        "detail": "Happy recipient of Noodle's giant, velvety Great Dane lean-ins."
+        "detail": "Starblaze and Starbeard's beloved Great Dane—whom Blaze and Hana rescued together, and who sits with crossed paws like a regal princess between giant lap-dog cuddles."
       },
       {
         "name": "Clara Quill",
@@ -1297,6 +1297,10 @@
     ],
     "relationships": [
       {
+        "name": "Noodle",
+        "detail": "The towering, velvety Great Dane whom Hana and Starblaze rescued together—equal parts goofy lap dog, picky food critic, and regal crossed-paws princess."
+      },
+      {
         "name": "Otto",
         "detail": "Younger fellow explorer who delights in chasing her floating glowing paper cranes."
       },
@@ -1393,24 +1397,33 @@
       "Noodle the Great Dane"
     ],
     "kind": "creature",
-    "role": "Starbeard's Great Dane service dog & self-proclaimed lap dog",
-    "summary": "A towering, velvety, goofy Great Dane with a heart the size of a planet—completely convinced she is a tiny lap dog even though her head alone is the size of most people's laps.",
+    "role": "Starbeard & Starblaze's Great Dane service dog, self-proclaimed lap dog & regal princess",
+    "summary": "Rescued by Hana and Starblaze—a towering, velvety, wonderfully picky-eating Great Dane who switches effortlessly between goofy giant lap dog and a regal princess sitting tall with her paws daintily crossed.",
     "appearance": "A tall, lanky, sleek dark charcoal-black Great Dane with long velvety floppy ears, soulful warm amber-brown eyes, a soft dusting of silver along her muzzle, white-tipped paws, a bright crimson starry bandana, and a quilted midnight-blue constellation service vest with a brass star badge.",
     "image": "assets/characters/noodle.png",
     "imageAlt": "Noodle, a sleek charcoal-black Great Dane wearing a crimson starry bandana and midnight-blue constellation vest, blissfully squeezes herself into a too-small starlit armchair.",
     "imagePosition": "45% 45%",
     "storyIds": [],
     "established": [
-      "Introduced in New Horizons studio canon as Starbeard's loyal, endlessly goofy Great Dane service dog who adores attention and believes every chair, cushion, and lap was built just for her."
+      "Introduced in New Horizons studio canon as Starbeard and Starblaze's loyal, endlessly expressive Great Dane service dog—originally rescued by Hana and Starblaze before becoming the heart of the entire crew.",
+      "She is famously a very picky eater who inspects every bowl with dignified suspicion, and while she believes every chair and lap belongs to her, she also loves to sit upright with her long front paws neatly crossed and her neck craned high like a regal princess."
     ],
     "backstory": [
-      "Noodle takes her job looking after Starbeard very seriously—and takes receiving belly rubs, ear scratches, and lap-cuddles even more seriously. Whenever anyone sits down to read a star chart, Noodle carefully backs her impossibly long legs into place and drapes her enormous velvet head squarely across their knees with a blissful sigh.",
-      "Aboard Herbie, she claims the giant star-patterned floor pillow whenever she isn't sticking her nose gently over the front seats to check on navigation. One happy tail-wag from Noodle can clear an entire coffee table of loose maps, yet she steps around tiny friends like Star, Pip, and Admiral Pigeon with astonishing, tiptoeing gentleness."
+      "Noodle's adventure began the day Hana and Starblaze rescued her and brought her into a warm, loving home—a kindness she repays tenfold with giant velvet lean-ins and fierce devotion to both Starbeard and Starblaze. She takes her duties very seriously, and takes receiving ear scratches, lap-cuddles, and properly approved snacks even more seriously.",
+      "At suppertime, Noodle is the galaxy's most discerning food critic—politely sniffing ordinary kibble with a raised eyebrow until the recipe meets princess standards. Yet the moment she settles onto a starry cushion or Herbie's back-seat pillow, she can flip in a heartbeat from hilarious upside-down lap-dog silliness to majestic royalty: sitting tall with her front paws delicately crossed and her long graceful neck craned like a crowned queen surveying the stars."
     ],
     "relationships": [
       {
+        "name": "Starblaze",
+        "detail": "Co-captain and rescuer who, together with Hana, saved Noodle and gave her a forever starship family."
+      },
+      {
         "name": "Starbeard",
-        "detail": "Her beloved captain and favorite person to lean her entire hundred-pound weight against."
+        "detail": "Her beloved co-captain and favorite person to lean her entire hundred-pound velvet weight against."
+      },
+      {
+        "name": "Hana",
+        "detail": "Her cherished rescuer who helped Starblaze bring Noodle safely home—and always knows how to sketch Noodle's regal crossed-paws pose."
       },
       {
         "name": "Herbie",
@@ -1421,24 +1434,20 @@
         "detail": "Generous giver of behind-the-ear scratches and co-conspirator in armchair cuddles."
       },
       {
-        "name": "Starblaze",
-        "detail": "Loves giving Noodle gentle forehead pets while charting routes."
-      },
-      {
         "name": "Otto",
         "detail": "Favorite zoomie partner who giggles whenever Noodle bows down to play."
       },
       {
         "name": "Star",
-        "detail": "Tiny blue companion who sometimes naps right between Noodle's giant front paws."
+        "detail": "Tiny blue companion who sometimes naps right between Noodle's neatly crossed front paws."
       }
     ],
     "sources": [],
     "notes": [
-      "New Horizons studio lore: Noodle keeps her own name and unmistakable Great Dane lap-dog comedy."
+      "New Horizons studio lore: Noodle belongs to both Starbeard and Starblaze, was rescued by Hana and Starblaze, is a hilariously picky eater, and alternates between goofy giant lap dog and regal crossed-paws princess."
     ],
     "production": {
-      "summary": "Emphasize Noodle's hilarious scale contrast—enormous affectionate head, impossibly long gangly Great Dane legs, soulful eyes begging for attention, and velvety dark coat.",
+      "summary": "Emphasize Noodle's charming dual personality—enormous affectionate goofy lap dog one moment, and a refined regal princess sitting tall with neatly crossed front paws and craned neck the next (plus a hilariously skeptical picky-eater sniff!).",
       "palette": [
         {
           "name": "Velvet Dane Charcoal",
@@ -1496,8 +1505,9 @@
       ],
       "guardrails": [
         "Preserve authentic Great Dane proportions: long noble snout, big velvety floppy ears, deep chest, and hilariously long legs and paws.",
+        "Capture BOTH signature silhouettes: goofy gangly lap-dog cuddles AND her regal princess pose—sitting upright with her long front paws daintily crossed and her slender neck craned high.",
         "Always include her crimson starry bandana and (when on duty/voyage) her quilted midnight-blue constellation vest with brass star badge.",
-        "Keep her comedy warm and loving—she is clumsy only out of sheer enthusiasm for cuddles."
+        "Keep her picky-eater comedy affectionate and expressive—an unimpressed sideways sniff at plain snacks, never grumpy."
       ]
     },
     "newHorizons": true
