@@ -1540,6 +1540,13 @@
           "caption": "Finished storybook portrait capturing Noodle happily curled into an observatory armchair far too small for her long paws.",
           "src": "assets/studio/noodle/polished-portrait.png",
           "alt": "Polished storybook portrait of Noodle the charcoal-black Great Dane happily curled into a cozy too-small observatory armchair."
+        },
+        {
+          "stage": "Polished Art",
+          "title": "Noodle — Regal Crossed-Paws Princess (Picky-Eater Pose)",
+          "src": "assets/studio/noodle/polished-regal-princess.png",
+          "alt": "Noodle sits tall on a star-embroidered velvet cushion with front paws primly crossed and neck craned high like royalty, loftily ignoring a gleaming bowl of gourmet kibble beside her.",
+          "caption": "Signature regal-princess pose capturing Noodle’s crossed front paws, craned aristocratic neck, and hilarious picky-eater side-eye toward her dinner bowl."
         }
       ],
       "guardrails": [

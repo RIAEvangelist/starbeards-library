@@ -1201,8 +1201,8 @@
     "summary": "A gleaming metallic-blue electric star-cruiser flying Black Beard's black flaming-skull and twin-lightning pirate flag, fitted with a brass-bound roof trunk, warm lanterns, and gull-wing doors ideal for snowy mountain tea.",
     "appearance": "A sleek metallic royal-blue electric cruiser with rising falcon-wing rear doors, a brass-bound wooden pirate steamer trunk and rolled bedroll strapped to the roof rack, twin warm brass roof lanterns, glowing cyan charging ports and under-glow, and a black tattered pirate pennant emblazoned with a crisp white skull crowned in orange-red flames over twin crossed golden lightning bolts.",
     "image": "assets/characters/the-blue-pearl.png",
-    "imageAlt": "The Blue Pearl splashes along a rain-slicked redwood coastal road flying Captain Black Beard's flaming-skull and twin-lightning pirate flag with a wooden trunk strapped to its roof.",
-    "imagePosition": "50% 55%",
+    "imageAlt": "The Blue Pearl, a gleaming metallic royal-blue falcon-wing electric pirate cruiser on a lantern-lit starry coastal charging pier with its rear falcon-wing door raised over a steaming glass kettle of tea and Captain Black Beard’s flaming-skull & twin-lightning pirate flag flying high.",
+    "imagePosition": "50% 48%",
     "storyIds": [
       "blackbeardGoldenWhale"
     ],
@@ -1274,6 +1274,20 @@
       ],
       "sheets": [
         {
+          "stage": "Pencil Sheet",
+          "title": "The Blue Pearl — 3-View Vehicle Turnaround & Flag Callout",
+          "src": "assets/studio/the-blue-pearl/pencil-turnaround.png",
+          "alt": "Graphite pencil 3-view turnaround of The Blue Pearl with closeup callouts of the Death FX flaming-skull & twin-lightning flag and raised falcon-wing tea kettle shelter.",
+          "caption": "Dedicated vehicle turnaround showing front, side falcon-wing, and rear views plus crisp callouts of the exact flaming-skull & crossed-lightning pirate pennant and tea kettle shelter."
+        },
+        {
+          "stage": "Polished Art",
+          "title": "The Blue Pearl — Starry Coastal Pier Portrait",
+          "src": "assets/studio/the-blue-pearl/polished-vessel.png",
+          "alt": "Polished storybook portrait of The Blue Pearl on a rain-slicked starry coastal charging pier flying Black Beard’s flaming-skull & crossed-lightning pirate flag.",
+          "caption": "Standalone storybook vessel portrait matching Herbie’s art style—preserving the raised rear falcon-wing door, glowing amber tea kettle, rooftop steamer trunk, and Death FX pirate flag."
+        },
+        {
           "stage": "Book Reference Plate",
           "title": "The Blue Pearl at the Supercharger Galleon",
           "src": "assets/blackbeard-golden-whale/page-05.png",
@@ -1316,9 +1330,7 @@
           "caption": "Polished rear-quarter reference showing taillight glow, rooftop trunk, rolled bedroll, and crisp flaming-skull & lightning pirate flag."
         }
       ]
-    },
-    "portraitNeedsSolo": true,
-    "portraitFocusNote": "New standalone Vessel Art Bible queued"
+    }
   },
   {
     "id": "wizard-larry",
@@ -1334,8 +1346,8 @@
     "summary": "A gentle, twinkling-eyed white-bearded coastal sage of pipes, blueprints, and the legendary Philosopher's Wrench—using creativity, heart, and tools to fix the world while refusing unnecessary pipe elbows.",
     "appearance": "A kind, weather-wise older master craftsman with a bare crown framed by wispy windswept snowy-white hair at the sides, a full thick snowy-white beard and mustache, warm observant eyes (sometimes with thin wire-rimmed glasses), wearing a slate-blue collared chambray work shirt beneath a dark hooded craftsman jacket/wizard cloak, heavy leather tool belt, and carrying his iconic oversized silver-and-iron Philosopher's Wrench.",
     "image": "assets/characters/wizard-larry.png",
-    "imageAlt": "Larry, the Great Wizard of Plumbing, spreads pipe blueprints across a table in the Starship Barracks between Captain Black Beard and Starbeard.",
-    "imagePosition": "50% 25%",
+    "imageAlt": "Larry, the Great Wizard of Plumbing, smiles warmly in a lantern-lit coastal starship workshop holding his glowing constellation-etched Philosopher’s Wrench beside smooth-curved azure pipe blueprints.",
+    "imagePosition": "62% 28%",
     "storyIds": [
       "blackbeardGoldenWhale"
     ],
@@ -1408,6 +1420,27 @@
       ],
       "sheets": [
         {
+          "stage": "Pencil Sheet",
+          "title": "Wizard Larry — Turnaround & Philosopher’s Wrench Sheet",
+          "src": "assets/studio/wizard-larry/pencil-turnaround.png",
+          "alt": "Graphite pencil turnaround and 3-expression model sheet for Larry, the Great Wizard of Plumbing.",
+          "caption": "Full 3-view turnaround and expression sheet capturing his bare crown with wispy white side hair, full snowy beard, chambray shirt, hooded craftsman jacket, tool belt, and oversized Philosopher’s Wrench."
+        },
+        {
+          "stage": "Rough Study",
+          "title": "Philosopher’s Wrench & Coastal Stillness — Ink & Watercolor",
+          "src": "assets/studio/wizard-larry/watercolor-study.png",
+          "alt": "Ink and watercolor concept study of Larry leaning over blue constellation plumbing blueprints with brass pipes and his glowing Philosopher’s Wrench beside a coastal ocean vignette.",
+          "caption": "Warm ink-and-watercolor concept study celebrating creativity, heart, smooth pipe flow, and calm coastal wisdom."
+        },
+        {
+          "stage": "Polished Art",
+          "title": "Larry, the Great Wizard of Plumbing — Coastal Engine Workshop",
+          "src": "assets/studio/wizard-larry/polished-portrait.png",
+          "alt": "Polished storybook portrait of Larry holding his glowing Philosopher’s Wrench inside a lantern-lit starship engine room overlooking starry ocean waves.",
+          "caption": "Standalone storybook portrait honoring Larry’s exact likeness, chambray-and-hoodie workshop style, smooth-flowing azure blueprints, and constellation-etched Philosopher’s Wrench."
+        },
+        {
           "stage": "Book Reference Plate",
           "title": "Starship Barracks Blueprint Flashback",
           "src": "assets/blackbeard-golden-whale/page-03.png",
@@ -1422,9 +1455,7 @@
           "caption": "Stage 1 graphite pencil pass capturing Larry’s bald crown, flowing white wizard beard, heavy leather wrench belt, and emphatic blueprint gestures."
         }
       ]
-    },
-    "portraitNeedsSolo": true,
-    "portraitFocusNote": "Center: Wizard Larry (new Philosopher’s Wrench art queued)"
+    }
   },
   {
     "id": "golden-whale",
