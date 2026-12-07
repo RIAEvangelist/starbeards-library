@@ -52,7 +52,51 @@
       "The source gives no personal name, gender, parents, or exact age beyond baby.",
       "The baby's disappearance is not established as the cause of Tumble-Turn's unusual gravity."
     ],
-    "section": "character"
+    "section": "character",
+    "production": {
+      "summary": "Canonical storybook visual spec for The Baby Pearl-Bubble (Tumble-Turn's drifting youngster), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Starbeard Navy",
+          "hex": "#08214B",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Deep Starbeard Navy",
+          "hex": "#5B5D6D",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Blossom Rose",
+          "hex": "#AF88AC",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Starbeard Navy Accent",
+          "hex": "#2C4062",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Cloud Mist",
+          "hex": "#D8B8CA",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "A small pearl-bubble. The existing rescue illustration gives the baby a smiling face inside a translucent, softly colored round bubble.",
+        "The source gives no personal name, gender, parents, or exact age beyond baby.",
+        "The baby's disappearance is not established as the cause of Tumble-Turn's unusual gravity."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Baby Pearl-Bubble — Canonical Storybook Art",
+          "src": "assets/characters/baby-pearl-bubble.png",
+          "alt": "The giggling Baby Pearl-Bubble smiles brightly inside its glowing iridescent bubble among drifting starlight.",
+          "caption": "A small pearl-bubble. The existing rescue illustration gives the baby a smiling face inside a translucent, softly colored round bubble."
+        }
+      ]
+    }
   },
   {
     "id": "pearl-bubble-nestmates",
@@ -94,12 +138,56 @@
       "These supporting beings are established by the illustration, not individually described in the prose.",
       "Do not call them the baby's parents or siblings without marking that as a further authored addition."
     ],
-    "section": "community"
+    "section": "place",
+    "production": {
+      "summary": "Canonical storybook visual spec for The Pearl-Bubble Nestmates (The waiting faces in the branch-nest), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Midnight Shadow",
+          "hex": "#24252D",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Warm Timber",
+          "hex": "#554632",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Stone Silver",
+          "hex": "#998685",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Starbeard Navy",
+          "hex": "#0F2E5F",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Deep Starbeard Navy",
+          "hex": "#576073",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "The rescue illustration shows two additional small, translucent pearl-bubbles with faces together in the branch-nest behind the rescued baby.",
+        "These supporting beings are established by the illustration, not individually described in the prose.",
+        "Do not call them the baby's parents or siblings without marking that as a further authored addition."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Pearl-Bubble Nestmates — Canonical Storybook Art",
+          "src": "assets/characters/pearl-bubble-nestmates.png",
+          "alt": "Two small smiling Pearl-Bubble Nestmates rest side by side in their cozy starry branch-nest.",
+          "caption": "The rescue illustration shows two additional small, translucent pearl-bubbles with faces together in the branch-nest behind the rescued baby."
+        }
+      ]
+    }
   },
   {
     "id": "tumble-turn-bubble-trees",
     "name": "Tumble-Turn's Bubble Trees",
-    "kind": "group",
+    "kind": "plant",
     "role": "A floating forest full of shelter",
     "summary": "Trees that drift above their roots and still provide a place for small creatures to belong.",
     "appearance": "Floating bubble trees with twisting branches and branch-nests. The rescue illustration places leafy trees within large translucent bubbles among the stars.",
@@ -140,12 +228,40 @@
     "notes": [
       "A living ensemble and setting; individual humanlike consciousness or speech is not established."
     ],
-    "section": "community"
+    "section": "plant",
+    "production": {
+      "summary": "Canonical storybook visual spec for Tumble-Turn's Bubble Trees (A floating forest full of shelter), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Starbeard Navy",
+          "hex": "#051E43",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Deep Starbeard Navy",
+          "hex": "#323957",
+          "usage": "Secondary form & atmospheric midtone"
+        }
+      ],
+      "guardrails": [
+        "Floating bubble trees with twisting branches and branch-nests. The rescue illustration places leafy trees within large translucent bubbles among the stars.",
+        "A living ensemble and setting; individual humanlike consciousness or speech is not established."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Tumble-Turn's Bubble Trees — Canonical Storybook Art",
+          "src": "assets/characters/tumble-turn-bubble-trees.png",
+          "alt": "A floating bubble tree glows with starry purple and golden blossoms against the night sky.",
+          "caption": "Floating bubble trees with twisting branches and branch-nests. The rescue illustration places leafy trees within large translucent bubbles among the stars."
+        }
+      ]
+    }
   },
   {
     "id": "luma-bloom-humming-seed",
     "name": "The Humming Seed",
-    "kind": "being",
+    "kind": "plant",
     "role": "Luma Bloom's smallest singer",
     "summary": "A nearly overlooked voice beneath a leaf holds the beginning of a bridge-building song.",
     "appearance": "A tiny seed sheltering under a leaf. The story supplies its small scale and humming voice; no face, color, or personal name is established.",
@@ -191,12 +307,51 @@
       "Distinct from Naptune's golden dream seed, which is a different magical object.",
       "Luma Bloom is distinct from the Moonlit Blossom Planet."
     ],
-    "section": "wonder"
+    "section": "plant",
+    "production": {
+      "summary": "Canonical storybook visual spec for The Humming Seed (Luma Bloom's smallest singer), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Starbeard Navy",
+          "hex": "#182039",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Crimson Velvet",
+          "hex": "#816360",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Twilight Indigo",
+          "hex": "#4C4A59",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#AF8C67",
+          "usage": "Depth shadow & grounding contrast"
+        }
+      ],
+      "guardrails": [
+        "A tiny seed sheltering under a leaf. The story supplies its small scale and humming voice; no face, color, or personal name is established.",
+        "Distinct from Naptune's golden dream seed, which is a different magical object.",
+        "Luma Bloom is distinct from the Moonlit Blossom Planet."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Humming Seed — Canonical Storybook Art",
+          "src": "assets/characters/luma-bloom-humming-seed.png",
+          "alt": "A tiny warmly glowing golden seed shelters beneath a dewy indigo leaf on Luma Bloom, sending out gentle ripples of light.",
+          "caption": "A tiny seed sheltering under a leaf. The story supplies its small scale and humming voice; no face, color, or personal name is established."
+        }
+      ]
+    }
   },
   {
     "id": "luma-bloom-bell-flowers",
     "name": "Luma Bloom's Bell Flowers",
-    "kind": "group",
+    "kind": "plant",
     "role": "Singers of the light bridge",
     "summary": "Their evening music makes a way across a dark valley, once the quietest singer is heard.",
     "appearance": "Glowing bell-shaped flowers that hang silent and then lift their heads. Existing art shows a meadow of luminous blue, violet, and pink bells.",
@@ -241,12 +396,50 @@
     "notes": [
       "Keep this bridge-making chorus distinct from the Moonlit Blossom Planet's sleeping song."
     ],
-    "section": "community"
+    "section": "plant",
+    "production": {
+      "summary": "Canonical storybook visual spec for Luma Bloom's Bell Flowers (Singers of the light bridge), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Midnight Shadow",
+          "hex": "#0D0C1A",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Twilight Indigo",
+          "hex": "#362E50",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Crimson Velvet",
+          "hex": "#864C40",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#CF9350",
+          "usage": "Depth shadow & grounding contrast"
+        }
+      ],
+      "guardrails": [
+        "Glowing bell-shaped flowers that hang silent and then lift their heads. Existing art shows a meadow of luminous blue, violet, and pink bells.",
+        "Keep this bridge-making chorus distinct from the Moonlit Blossom Planet's sleeping song."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Luma Bloom's Bell Flowers — Canonical Storybook Art",
+          "src": "assets/characters/luma-bloom-bell-flowers.png",
+          "alt": "Glowing blue, violet, and pink bell flowers lift their heads across Luma Bloom’s meadow.",
+          "caption": "Glowing bell-shaped flowers that hang silent and then lift their heads. Existing art shows a meadow of luminous blue, violet, and pink bells."
+        }
+      ]
+    }
   },
   {
     "id": "naptune-crescent-moon",
     "name": "Naptune's Crescent Moon",
-    "kind": "being",
+    "kind": "cosmos",
     "role": "The dreamer at the final silver path",
     "summary": "A wide-awake crescent needs its lost dream seed before the explorers can find their own way home.",
     "appearance": "A crescent moon among cloud rings. Existing art depicts a large golden crescent with a face and a broad sleepy yawn.",
@@ -293,12 +486,57 @@
       "Distinct from Rosegold Ring's small round golden moon.",
       "The prose's statement that Naptune yawns is poetic wording, not proof of a second moon identity."
     ],
-    "section": "wonder"
+    "section": "cosmos",
+    "production": {
+      "summary": "Canonical storybook visual spec for Naptune's Crescent Moon (The dreamer at the final silver path), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Starbeard Navy",
+          "hex": "#61647B",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Deep Starbeard Navy",
+          "hex": "#04163E",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Starbeard Navy Accent",
+          "hex": "#3A4166",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#E0A45B",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Deep Lantern Amber",
+          "hex": "#A3856F",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "A crescent moon among cloud rings. Existing art depicts a large golden crescent with a face and a broad sleepy yawn.",
+        "The world is named Naptune; the moon has no unequivocally established personal name.",
+        "Distinct from Rosegold Ring's small round golden moon.",
+        "The prose's statement that Naptune yawns is poetic wording, not proof of a second moon identity."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Naptune's Crescent Moon — Canonical Storybook Art",
+          "src": "assets/characters/naptune-crescent-moon.png",
+          "alt": "Naptune’s large golden crescent moon releases a peaceful sleepy yawn among cloud rings.",
+          "caption": "A crescent moon among cloud rings. Existing art depicts a large golden crescent with a face and a broad sleepy yawn."
+        }
+      ]
+    }
   },
   {
     "id": "naptune-sleepy-stars",
     "name": "Naptune's Sleepy Stars",
-    "kind": "group",
+    "kind": "cosmos",
     "role": "Small sleepers among the cloud rings",
     "summary": "Even the stars need a comfortable place to tuck in when a long night is finally put right.",
     "appearance": "Sleepy stars among drifting clouds. Existing art depicts small golden star shapes with faces and closed, resting eyes.",
@@ -342,12 +580,55 @@
     "notes": [
       "No individual names, ages, or family relationships are established."
     ],
-    "section": "community"
+    "section": "cosmos",
+    "production": {
+      "summary": "Canonical storybook visual spec for Naptune's Sleepy Stars (Small sleepers among the cloud rings), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Starbeard Navy",
+          "hex": "#0C2661",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Cloud Mist",
+          "hex": "#DCC3C1",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Celestial Blue",
+          "hex": "#7F89D0",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Cosmic Lavender",
+          "hex": "#AAA7D3",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Starlight Gold",
+          "hex": "#FCE5AE",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "Sleepy stars among drifting clouds. Existing art depicts small golden star shapes with faces and closed, resting eyes.",
+        "No individual names, ages, or family relationships are established."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Naptune's Sleepy Stars — Canonical Storybook Art",
+          "src": "assets/characters/naptune-sleepy-stars.png",
+          "alt": "Small golden sleepy stars yawn and doze along Naptune’s swirling indigo cloud rings.",
+          "caption": "Sleepy stars among drifting clouds. Existing art depicts small golden star shapes with faces and closed, resting eyes."
+        }
+      ]
+    }
   },
   {
     "id": "three-petaled-starflower",
     "name": "The Three-Petaled Starflower",
-    "kind": "being",
+    "kind": "plant",
     "role": "A living reminder beside the porch",
     "summary": "A tiny gift from Naptune brings the light of three helped worlds home.",
     "appearance": "A small starflower with three glowing petals, one for each world the explorers helped.",
@@ -393,12 +674,56 @@
       "A living supporting presence rather than an established talking character.",
       "The source does not say the gift is the returned dream seed or Luma Bloom's humming seed; keep all three distinct."
     ],
-    "section": "wonder"
+    "section": "plant",
+    "production": {
+      "summary": "Canonical storybook visual spec for The Three-Petaled Starflower (A living reminder beside the porch), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Starbeard Navy",
+          "hex": "#1A2541",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Twilight Indigo",
+          "hex": "#59567D",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Crimson Velvet",
+          "hex": "#45221C",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Deep Starbeard Navy",
+          "hex": "#383D60",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Warm Timber",
+          "hex": "#6E3E29",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "A small starflower with three glowing petals, one for each world the explorers helped.",
+        "A living supporting presence rather than an established talking character.",
+        "The source does not say the gift is the returned dream seed or Luma Bloom's humming seed; keep all three distinct."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Three-Petaled Starflower — Canonical Storybook Art",
+          "src": "assets/home.png",
+          "alt": "Juliet, Starbeard, and Uni rest at dawn beside a tiny glowing starflower.",
+          "caption": "A small starflower with three glowing petals, one for each world the explorers helped."
+        }
+      ]
+    }
   },
   {
     "id": "rosegold-golden-moon",
     "name": "Rosegold Ring's Golden Moon",
-    "kind": "being",
+    "kind": "cosmos",
     "role": "The little neighbor at the heart of a round rescue",
     "summary": "Its proper orbit wakes an entire doughnut world, and its thank-you opens a trail of new horizons.",
     "appearance": "A tiny golden moon that calls with a bell-small peep. Existing art depicts a round, cratered gold body with a friendly face.",
@@ -453,12 +778,57 @@
       "The source never establishes who sent the initial marmalade map.",
       "Distinct from Naptune's crescent moon and from Rosegold Ring's other moonlets."
     ],
-    "section": "wonder"
+    "section": "cosmos",
+    "production": {
+      "summary": "Canonical storybook visual spec for Rosegold Ring's Golden Moon (The little neighbor at the heart of a round rescue), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Starbeard Navy",
+          "hex": "#031236",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#DF9C4B",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Twilight Indigo",
+          "hex": "#32273D",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Crimson Velvet",
+          "hex": "#6A473F",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Deep Lantern Amber",
+          "hex": "#A16941",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "A tiny golden moon that calls with a bell-small peep. Existing art depicts a round, cratered gold body with a friendly face.",
+        "The moon has no established personal name or gender.",
+        "The source never establishes who sent the initial marmalade map.",
+        "Distinct from Naptune's crescent moon and from Rosegold Ring's other moonlets."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Rosegold Ring's Golden Moon — Canonical Storybook Art",
+          "src": "assets/characters/rosegold-golden-moon.png",
+          "alt": "Rosegold Ring’s tiny smiling golden moon floats inside glowing rings of starlight.",
+          "caption": "A tiny golden moon that calls with a bell-small peep. Existing art depicts a round, cratered gold body with a friendly face."
+        }
+      ]
+    }
   },
   {
     "id": "rosegold-moonlets",
     "name": "Rosegold Ring's Moonlets",
-    "kind": "group",
+    "kind": "cosmos",
     "role": "The worried neighbors around the ring",
     "summary": "A whole neighborhood of little moons watches the hollow sky for its missing companion.",
     "appearance": "Small moonlets surrounding Rosegold Ring. Existing arrival art depicts several round, cratered bodies with worried faces, distinct from the rescued golden moon.",
@@ -503,12 +873,56 @@
       "Individual names, ages, genders, and family relationships are unestablished.",
       "Do not identify these moonlets as the Moonlit Blossom Planet's three moons."
     ],
-    "section": "community"
+    "section": "cosmos",
+    "production": {
+      "summary": "Canonical storybook visual spec for Rosegold Ring's Moonlets (The worried neighbors around the ring), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Starbeard Navy",
+          "hex": "#021133",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Nebula Plum",
+          "hex": "#301920",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Deep Nebula Plum",
+          "hex": "#624B59",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Crimson Velvet",
+          "hex": "#904F42",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#CF8D6B",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "Small moonlets surrounding Rosegold Ring. Existing arrival art depicts several round, cratered bodies with worried faces, distinct from the rescued golden moon.",
+        "Individual names, ages, genders, and family relationships are unestablished.",
+        "Do not identify these moonlets as the Moonlit Blossom Planet's three moons."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Rosegold Ring's Moonlets — Canonical Storybook Art",
+          "src": "assets/doughnut-arrival.png",
+          "alt": "Worried moonlets gather around the silent doughnut planet as the explorers approach its storm-filled center.",
+          "caption": "Small moonlets surrounding Rosegold Ring. Existing arrival art depicts several round, cratered bodies with worried faces, distinct from the rescued golden moon."
+        }
+      ]
+    }
   },
   {
     "id": "rosegold-chiming-trees",
     "name": "Rosegold Ring's Chiming Trees",
-    "kind": "group",
+    "kind": "plant",
     "role": "The voice of a world set moving again",
     "summary": "When the golden moon finds its orbit, these quiet groves recover their ringing song.",
     "appearance": "Forests of chiming sugar trees on Rosegold Ring, also described as sprinkle trees when the world wakes. A sturdy sugar-crystal root anchors the rescue rope.",
@@ -546,7 +960,51 @@
       "The story uses both sugar trees and sprinkle trees; this directory treats those as descriptions of the local chiming groves without inventing a botanical separation.",
       "Individual speech or motives are unestablished."
     ],
-    "section": "community"
+    "section": "plant",
+    "production": {
+      "summary": "Canonical storybook visual spec for Rosegold Ring's Chiming Trees (The voice of a world set moving again), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Nebula Plum",
+          "hex": "#674856",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Starbeard Navy",
+          "hex": "#02102F",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#C6825D",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Crimson Velvet",
+          "hex": "#986864",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Twilight Indigo",
+          "hex": "#3A2D49",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "Forests of chiming sugar trees on Rosegold Ring, also described as sprinkle trees when the world wakes. A sturdy sugar-crystal root anchors the rescue rope.",
+        "The story uses both sugar trees and sprinkle trees; this directory treats those as descriptions of the local chiming groves without inventing a botanical separation.",
+        "Individual speech or motives are unestablished."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Rosegold Ring's Chiming Trees — Canonical Storybook Art",
+          "src": "assets/characters/rosegold-chiming-trees.png",
+          "alt": "Forests of sparkling sugar and sprinkle trees line the glowing golden river of Rosegold Ring.",
+          "caption": "Forests of chiming sugar trees on Rosegold Ring, also described as sprinkle trees when the world wakes. A sturdy sugar-crystal root anchors the rescue rope."
+        }
+      ]
+    }
   },
   {
     "id": "sleepy-space-crab",
@@ -600,12 +1058,45 @@
     "notes": [
       "No personal name, gender, speaking ability, or guardianship of the treasure is established."
     ],
-    "section": "character"
+    "section": "character",
+    "production": {
+      "summary": "Canonical storybook visual spec for The Sleepy Space Crab (A quiet resident of the moon-sand), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Nebula Plum",
+          "hex": "#322732",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Crimson Velvet",
+          "hex": "#715044",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#9C6F54",
+          "usage": "Signature warm highlight or luminous accent"
+        }
+      ],
+      "guardrails": [
+        "A sleepy space crab. Existing art depicts a small purple crab with claws, closed eyes, and a brown ridged shell.",
+        "No personal name, gender, speaking ability, or guardianship of the treasure is established."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Sleepy Space Crab — Canonical Storybook Art",
+          "src": "assets/characters/sleepy-space-crab.png",
+          "alt": "A small purple space crab with a ridged brown shell naps peacefully in the moon-sand.",
+          "caption": "A sleepy space crab. Existing art depicts a small purple crab with claws, closed eyes, and a brown ridged shell."
+        }
+      ]
+    }
   },
   {
     "id": "singing-cactus",
     "name": "The Singing Cactus",
-    "kind": "being",
+    "kind": "plant",
     "role": "A musical neighbor of the moon-sand",
     "summary": "A cheerful singer makes the search for a space-spade sound like part of an evening concert.",
     "appearance": "A singing cactus. Existing art depicts a small green cactus with a smiling face, raised branching arms, and a pink flower on top.",
@@ -653,12 +1144,50 @@
     "notes": [
       "The source establishes singing, not conversational speech or a personal name."
     ],
-    "section": "wonder"
+    "section": "plant",
+    "production": {
+      "summary": "Canonical storybook visual spec for The Singing Cactus (A musical neighbor of the moon-sand), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Nebula Plum",
+          "hex": "#3C2D33",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Crimson Velvet",
+          "hex": "#694638",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#936945",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Bright Lantern Amber",
+          "hex": "#BE8D5B",
+          "usage": "Depth shadow & grounding contrast"
+        }
+      ],
+      "guardrails": [
+        "A singing cactus. Existing art depicts a small green cactus with a smiling face, raised branching arms, and a pink flower on top.",
+        "The source establishes singing, not conversational speech or a personal name."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Singing Cactus — Canonical Storybook Art",
+          "src": "assets/characters/singing-cactus.png",
+          "alt": "A cheerful green cactus topped with a pink blossom sings musical notes beneath the stars.",
+          "caption": "A singing cactus. Existing art depicts a small green cactus with a smiling face, raised branching arms, and a pink flower on top."
+        }
+      ]
+    }
   },
   {
     "id": "humming-star-shells",
     "name": "The Humming Star-Shells",
-    "kind": "group",
+    "kind": "cosmos",
     "role": "A lullaby beside the buried spade",
     "summary": "Their soft music marks the place where Uni discovers the tool the treasure hunt needs.",
     "appearance": "A pile of star-shells in the moon-sand. The story describes their humming; the tool-search art shows spiral shells and small luminous shell forms among the stones.",
@@ -698,7 +1227,45 @@
     "notes": [
       "A magical natural ensemble; conscious speech, individual names, and deliberate concealment of the spade are unestablished."
     ],
-    "section": "community"
+    "section": "cosmos",
+    "production": {
+      "summary": "Canonical storybook visual spec for The Humming Star-Shells (A lullaby beside the buried spade), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Nebula Plum",
+          "hex": "#302529",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Crimson Velvet",
+          "hex": "#5C3E35",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#A86D3F",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Bright Lantern Amber",
+          "hex": "#D7A264",
+          "usage": "Depth shadow & grounding contrast"
+        }
+      ],
+      "guardrails": [
+        "A pile of star-shells in the moon-sand. The story describes their humming; the tool-search art shows spiral shells and small luminous shell forms among the stones.",
+        "A magical natural ensemble; conscious speech, individual names, and deliberate concealment of the spade are unestablished."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Humming Star-Shells — Canonical Storybook Art",
+          "src": "assets/characters/humming-star-shells.png",
+          "alt": "Spiral shells and luminous star-shells hum softly along the glowing moon-sand.",
+          "caption": "A pile of star-shells in the moon-sand. The story describes their humming; the tool-search art shows spiral shells and small luminous shell forms among the stones."
+        }
+      ]
+    }
   },
   {
     "id": "eldest-melodian",
@@ -762,7 +1329,59 @@
       "No personal name, exact age, gender, or family relationship is established.",
       "Do not assign each greeting on page 8 to a particular individual as a source fact."
     ],
-    "section": "character"
+    "section": "character",
+    "production": {
+      "summary": "Canonical storybook visual spec for The Eldest Melodian (Caretaker of the unfinished Moonlight Song), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Warm Timber",
+          "hex": "#4E2A17",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Twilight Indigo",
+          "hex": "#24275C",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#C28140",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Deep Warm Timber",
+          "hex": "#8B4E1D",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Bright Lantern Amber",
+          "hex": "#E8B168",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "One of three tiny Melodians with round bodies, long ears, and small antennae that bounce when they speak. Existing art shows a golden, a blue, and a lavender individual. New directory continuity assigns the golden figure to the eldest role.",
+        "The prose identifies an eldest Melodian without assigning a color. Golden equals eldest is a new editorial continuity decision, not a claim about the original wording.",
+        "No personal name, exact age, gender, or family relationship is established.",
+        "Do not assign each greeting on page 8 to a particular individual as a source fact."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Eldest Melodian — Canonical Storybook Art",
+          "src": "assets/characters/eldest-melodian.png",
+          "alt": "Three worried Melodians show the explorers a glowing ribbon of song with a missing section; the golden Melodian raises a paw.",
+          "caption": "One of three tiny Melodians with round bodies, long ears, and small antennae that bounce when they speak. Existing art shows a golden, a blue, and a lavender individual. New directory continuity assigns the golden figure to the eldest role."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Missing Note Meadow Scene",
+          "src": "assets/moonlit-missing-note.png",
+          "alt": "The Missing Note Meadow Scene",
+          "caption": "The three Melodians showing the unfinished golden ribbon of song to Starbeard, Juliet, and Uni."
+        }
+      ]
+    }
   },
   {
     "id": "blue-melodian",
@@ -826,7 +1445,52 @@
       "This directory's new golden-eldest assignment keeps the blue and lavender figures as the two other caretakers.",
       "Specific duties and personal history in the backstory are authored additions."
     ],
-    "section": "character"
+    "section": "character",
+    "production": {
+      "summary": "Canonical storybook visual spec for The Blue Melodian (One of the three meadow caretakers), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Celestial Blue",
+          "hex": "#445C9F",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Starbeard Navy",
+          "hex": "#0A152F",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Deep Starbeard Navy",
+          "hex": "#1B3065",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Stone Silver",
+          "hex": "#A4A49C",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Deep Stone Silver",
+          "hex": "#7C798E",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "The blue member of the illustrated trio has a small round body, long ears, large eyes, and glowing-tipped antennae. The shared species description establishes antennae that bounce during speech.",
+        "Blue is an existing visual identifier, not a personal name supplied by the prose.",
+        "This directory's new golden-eldest assignment keeps the blue and lavender figures as the two other caretakers.",
+        "Specific duties and personal history in the backstory are authored additions."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Blue Melodian — Canonical Storybook Art",
+          "src": "assets/characters/blue-melodian.png",
+          "alt": "The round fuzzy Blue Melodian with long ears and glowing golden-tipped antennae stands beside a giant blue moonlit blossom.",
+          "caption": "The blue member of the illustrated trio has a small round body, long ears, large eyes, and glowing-tipped antennae. The shared species description establishes antennae that bounce during speech."
+        }
+      ]
+    }
   },
   {
     "id": "lavender-melodian",
@@ -890,12 +1554,57 @@
       "No gender or family relationship is established.",
       "Specific duties and personal history in the backstory are authored additions."
     ],
-    "section": "character"
+    "section": "character",
+    "production": {
+      "summary": "Canonical storybook visual spec for The Lavender Melodian (One of the three meadow caretakers), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Starbeard Navy",
+          "hex": "#0C172F",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Deep Starbeard Navy",
+          "hex": "#2E3750",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Twilight Indigo",
+          "hex": "#6E5F80",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Coral Ember",
+          "hex": "#AA7F7B",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#D0A07C",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "The lavender member of the illustrated trio has a small round body, long ears, large eyes, and glowing-tipped antennae. All three belong to the same source-described Melodian people.",
+        "Lavender is an existing visual identifier, not a personal name supplied by the prose.",
+        "No gender or family relationship is established.",
+        "Specific duties and personal history in the backstory are authored additions."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Lavender Melodian — Canonical Storybook Art",
+          "src": "assets/characters/lavender-melodian.png",
+          "alt": "The round fuzzy Lavender Melodian with long ears and glowing golden-tipped antennae smiles among violet moonlit blossoms.",
+          "caption": "The lavender member of the illustrated trio has a small round body, long ears, large eyes, and glowing-tipped antennae. All three belong to the same source-described Melodian people."
+        }
+      ]
+    }
   },
   {
     "id": "first-flower",
     "name": "The First Flower",
-    "kind": "being",
+    "kind": "plant",
     "role": "Keeper of the missing note",
     "summary": "Deep in the Singing Forest, a silver-and-gold flower answers a gift that no treasure chest can hold.",
     "appearance": "An enormous flower with silver-and-gold petals, one glowing inner petal, and tiny lights drifting around it like fireflies. A carved stone stands beneath it.",
@@ -958,12 +1667,47 @@
       "The glowing inner petal remains with the flower; the crew does not take it.",
       "Do not merge this flower with Luma Bloom's humming seed or the starflower planted beside the porch."
     ],
-    "section": "wonder"
+    "section": "plant",
+    "production": {
+      "summary": "Canonical storybook visual spec for The First Flower (Keeper of the missing note), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Midnight Shadow",
+          "hex": "#010413",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Slate Charcoal",
+          "hex": "#3F3635",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#9A7859",
+          "usage": "Signature warm highlight or luminous accent"
+        }
+      ],
+      "guardrails": [
+        "An enormous flower with silver-and-gold petals, one glowing inner petal, and tiny lights drifting around it like fireflies. A carved stone stands beneath it.",
+        "The source supplies no creator, exact age, speaking voice, or punishment for visitors.",
+        "The glowing inner petal remains with the flower; the crew does not take it.",
+        "Do not merge this flower with Luma Bloom's humming seed or the starflower planted beside the porch."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The First Flower — Canonical Storybook Art",
+          "src": "assets/moonlit-first-flower-clearing.png",
+          "alt": "Juliet approaches the silver-and-gold First Flower while Uni and Starbeard pause beside its carved stone.",
+          "caption": "An enormous flower with silver-and-gold petals, one glowing inner petal, and tiny lights drifting around it like fireflies. A carved stone stands beneath it."
+        }
+      ]
+    }
   },
   {
     "id": "moonlit-blossoms",
     "name": "The Moonlit Blossoms",
-    "kind": "group",
+    "kind": "plant",
     "role": "The voices of a flower-covered planet",
     "summary": "Bells, cellos, flutes, and deep purple notes become the lullaby that lets a whole world sleep.",
     "appearance": "Flowers ranging from button-small to wider than The Cosmic Wanderer. Blue blossoms chime, golden blossoms hum, pink blossoms whistle, and enormous purple blossoms make deep gentle sounds.",
@@ -1026,12 +1770,57 @@
       "Keep blue/bells, gold/cellos, pink/flutes, and large purple/deep tones consistent.",
       "These are distinct from Luma Bloom's bridge-building bell flowers."
     ],
-    "section": "community"
+    "section": "plant",
+    "production": {
+      "summary": "Canonical storybook visual spec for The Moonlit Blossoms (The voices of a flower-covered planet), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Starbeard Navy",
+          "hex": "#060E33",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Twilight Indigo",
+          "hex": "#312E6F",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Nebula Plum",
+          "hex": "#382D33",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Coral Ember",
+          "hex": "#9B604D",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#CA8750",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "Flowers ranging from button-small to wider than The Cosmic Wanderer. Blue blossoms chime, golden blossoms hum, pink blossoms whistle, and enormous purple blossoms make deep gentle sounds.",
+        "A collective entry preserves the many unnamed blossoms without inventing individual people.",
+        "Keep blue/bells, gold/cellos, pink/flutes, and large purple/deep tones consistent.",
+        "These are distinct from Luma Bloom's bridge-building bell flowers."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Moonlit Blossoms — Canonical Storybook Art",
+          "src": "assets/moonlit-flower-orchestra.png",
+          "alt": "Blue, gold, pink, and enormous purple flowers perform around Juliet, Uni, and Starbeard beneath the three moons.",
+          "caption": "Flowers ranging from button-small to wider than The Cosmic Wanderer. Blue blossoms chime, golden blossoms hum, pink blossoms whistle, and enormous purple blossoms make deep gentle sounds."
+        }
+      ]
+    }
   },
   {
     "id": "vine-door-flowers",
     "name": "The Five Vine-Door Flowers",
-    "kind": "group",
+    "kind": "plant",
     "role": "The Singing Forest's musical doorway",
     "summary": "Five glowing flowers offer a passage that opens through a tune instead of a shove.",
     "appearance": "Five glowing flowers on a wall of enormous vines. One is notably the largest and produces the booming note that sends Starbeard's hat flying.",
@@ -1078,6 +1867,41 @@
       "The largest boom-producing flower is retained within this functional ensemble.",
       "Conscious motives, speech, punitive intent, and an appointed guardian role are unestablished."
     ],
-    "section": "community"
+    "section": "plant",
+    "production": {
+      "summary": "Canonical storybook visual spec for The Five Vine-Door Flowers (The Singing Forest's musical doorway), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Twilight Indigo",
+          "hex": "#1F1D31",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Crimson Velvet",
+          "hex": "#5E403B",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#B0755A",
+          "usage": "Signature warm highlight or luminous accent"
+        }
+      ],
+      "guardrails": [
+        "Five glowing flowers on a wall of enormous vines. One is notably the largest and produces the booming note that sends Starbeard's hat flying.",
+        "The source establishes five flowers but does not give every flower an individual identity or note.",
+        "The largest boom-producing flower is retained within this functional ensemble.",
+        "Conscious motives, speech, punitive intent, and an appointed guardian role are unestablished."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Five Vine-Door Flowers — Canonical Storybook Art",
+          "src": "assets/moonlit-forest.png",
+          "alt": "The friends play the glowing flowers on the vine door as a booming note lifts Starbeard's hat.",
+          "caption": "Five glowing flowers on a wall of enormous vines. One is notably the largest and produces the booming note that sends Starbeard's hat flying."
+        }
+      ]
+    }
   }
 ]

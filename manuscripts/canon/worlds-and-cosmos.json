@@ -1,0 +1,1874 @@
+[
+  {
+    "id": "cosmic-wanderer",
+    "name": "The Cosmic Wanderer",
+    "aliases": [
+      "Cosmic Wanderer"
+    ],
+    "kind": "vessel",
+    "section": "vessel",
+    "role": "Quilted timber-and-brass starship of the Moonlit Blossom voyage",
+    "summary": "A cozy, handcrafted wooden starship dressed in star-quilted blankets, round brass portholes, and warm hanging lanterns—built to feel like a bedtime cabin sailing across open galaxies.",
+    "appearance": "A rounded, storybook wooden sailing-starship with glowing brass compasses, circular stargazing portholes, star-stitched midnight-blue and crimson cabin quilts, warm hanging amber lanterns, and billowing starlit sails.",
+    "image": "assets/moonlit-cosmic-wanderer.png",
+    "imageAlt": "The Cosmic Wanderer glides through deep starlight with warm brass portholes and glowing storybook sails.",
+    "imagePosition": "50% 45%",
+    "storyIds": [
+      "moonlit"
+    ],
+    "established": [
+      "Carries Starbeard, Juliet, and Uni to the Moonlit Blossom Planet after Juliet spots the singing world through the round bridge porthole.",
+      "Its quilted bridge doubles as both navigation deck and cozy bedtime bunk where compasses, lanterns, and star charts sit within easy reach."
+    ],
+    "backstory": [
+      "Starbeard built and patched the Cosmic Wanderer like an heirloom quilt—every brass rivet and stitched cushion remembers an earlier journey and keeps nervous travelers grounded far from home."
+    ],
+    "relationships": [
+      {
+        "name": "Starbeard",
+        "detail": "Captain, shipwright, and keeper of its brass compasses."
+      },
+      {
+        "name": "Juliet",
+        "detail": "Lookout at the round porthole and co-navigator."
+      },
+      {
+        "name": "Uni",
+        "detail": "Cozy cabin companion whose horn warms the bridge."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "moonlit",
+        "location": "Bridge, launch, and sailing-away spreads"
+      }
+    ],
+    "notes": [
+      "Keep The Cosmic Wanderer distinct from Sock Caper's Starlight Wanderer, Herbie, and The Blue Pearl."
+    ],
+    "production": {
+      "summary": "Keep The Cosmic Wanderer warm, tactile, and storybook-crafted—dark timber, riveted brass portholes, quilted indigo-and-crimson cabin fabrics, and golden lantern light.",
+      "palette": [
+        { "name": "Starship Timber", "hex": "#4A3123", "usage": "Curved hull planking & cabin ribs" },
+        { "name": "Porthole Brass", "hex": "#D49B42", "usage": "Round window frames, compass housings & rivets" },
+        { "name": "Quilted Midnight", "hex": "#1B2A64", "usage": "Star-embroidered bridge blankets & sails" },
+        { "name": "Lantern Amber", "hex": "#FFCA6B", "usage": "Hanging cabin lamps & navigation glow" },
+        { "name": "Cape Crimson", "hex": "#8F2D36", "usage": "Warm patchwork accent squares inside the cabin" }
+      ],
+      "guardrails": [
+        "Always preserve the warm quilted timber-and-brass cozy interior—never turn it into sterile metallic sci-fi.",
+        "Keep the circular stargazing bridge porthole prominent in interior scenes."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Cosmic Wanderer Underway",
+          "src": "assets/moonlit-cosmic-wanderer.png",
+          "alt": "The Cosmic Wanderer sailing through starlight.",
+          "caption": "Canonical exterior silhouette, glowing brass portholes, and star-filled voyage atmosphere."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Quilted Bridge Interior",
+          "src": "assets/moonlit-meet-the-crew.png",
+          "alt": "Starbeard, Juliet, and Uni inside the quilted Cosmic Wanderer bridge.",
+          "caption": "Interior lighting reference showing round brass portholes, hanging amber lantern, and star-quilted deck."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Sailing Homeward",
+          "src": "assets/moonlit-sailing-away.png",
+          "alt": "The Cosmic Wanderer sailing away from the Moonlit Blossom Planet.",
+          "caption": "Scale reference of the ship departing across a three-mooned twilight sky."
+        }
+      ]
+    }
+  },
+  {
+    "id": "starlight-wanderer",
+    "name": "The Starlight Wanderer",
+    "aliases": [
+      "Starlight Wanderer"
+    ],
+    "kind": "vessel",
+    "section": "vessel",
+    "role": "Cozy deep-space cruiser of The Great Galactic Sock Caper",
+    "summary": "Starbeard's well-lived-in cosmic explorer—complete with glowing star-charts, Admiral Pigeon's perch, a mysteriously lively laundry bay, and a communicator link to Starblaze.",
+    "appearance": "A sturdy deep-blue and brass storybook starship with sweeping illuminated windows, a cozy cabin cluttered with maps and sock baskets, and glowing golden thruster rings designed to glide cleanly through celestial passageways.",
+    "image": "assets/sock-caper-celestial-passageway.png",
+    "imageAlt": "The Starlight Wanderer glides through a shimmering celestial passageway filled with stardust and swirling light.",
+    "imagePosition": "50% 50%",
+    "storyIds": [
+      "sockCaper"
+    ],
+    "established": [
+      "Serves as home base for Starbeard, Uni, and Admiral Pigeon during The Great Galactic Sock Caper, where static sparks inside the laundry bay open a warm wormhole mystery.",
+      "Links via ship communicator to Starblaze while navigating the Celestial Passageway."
+    ],
+    "backstory": [
+      "While the Cosmic Wanderer is stitched for dreamy bedtime sailing, the Starlight Wanderer is outfitted for longer family voyages—complete with laundry lines, tea mugs, and extra stowage for rescued odds and ends."
+    ],
+    "relationships": [
+      {
+        "name": "Starbeard",
+        "detail": "Captain and chief sock-detective aboard."
+      },
+      {
+        "name": "Admiral Pigeon",
+        "detail": "Navigator who keeps a watchful eye from his bridge perch."
+      },
+      {
+        "name": "Starblaze (Blaze)",
+        "detail": "Communicator voice guiding the crew from afar."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "sockCaper",
+        "location": "Laundry mission, celestial passageway & cozy ending spreads"
+      }
+    ],
+    "notes": [
+      "Keep its Sock Caper vessel name distinct from Moonlit Blossom's Cosmic Wanderer."
+    ],
+    "production": {
+      "summary": "Keep The Starlight Wanderer cozy, lived-in, and warmly lit with swirling stardust blues, gold trim, and domestic cabin charm.",
+      "palette": [
+        { "name": "Passageway Indigo", "hex": "#1B295F", "usage": "Hull shadows & deep-space backdrop" },
+        { "name": "Starlight Gold", "hex": "#F5C96A", "usage": "Hull trim, cabin lamps & propulsion rings" },
+        { "name": "Static Lavender", "hex": "#B49CF2", "usage": "Celestial passageway shimmer & wormhole glow" },
+        { "name": "Laundry Linen", "hex": "#EDE3CF", "usage": "Warm cabin textiles & star-charts" },
+        { "name": "Brass Comms", "hex": "#B67E3B", "usage": "Bridge instruments & ship communicator" }
+      ],
+      "guardrails": [
+        "Preserve the lived-in warmth—baskets, charts, lanterns, and a proper perch for Admiral Pigeon.",
+        "Keep its silhouette distinct from Herbie (shuttle) and The Blue Pearl (electric cruiser)."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Navigating the Celestial Passageway",
+          "src": "assets/sock-caper-celestial-passageway.png",
+          "alt": "The Starlight Wanderer moving through a luminous celestial passageway.",
+          "caption": "Canonical exterior voyage plate showing starlight trails and glowing hull details."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Shipboard Laundry Mission",
+          "src": "assets/sock-caper-laundry-mission.png",
+          "alt": "Inside the Starlight Wanderer cabin during the sock investigation.",
+          "caption": "Interior cabin color, cozy lighting, and domestic shipboard scale."
+        }
+      ]
+    }
+  },
+  {
+    "id": "homeward-carrier",
+    "name": "Homeward",
+    "aliases": [
+      "Carrier Homeward"
+    ],
+    "kind": "vessel",
+    "section": "vessel",
+    "role": "Captain Vela's silver Galactic Pigean Space Corps carrier",
+    "summary": "A gleaming silver-and-brass space carrier housing flight bays of glass-and-brass pigeon space bubbles, command perches, and convoy escort crews.",
+    "appearance": "A graceful silver star-carrier accented with warm brass rings, arched panoramic launch bays, glowing blue drive engines, and interior timber-and-gold command perches scaled for ordinary feathered pigeons.",
+    "image": "assets/admiral-pigeon-origins/book-2/cover.png",
+    "imageAlt": "Pigeon space bubbles launch from the glowing brass-and-silver carrier Homeward across a starry nebula.",
+    "imagePosition": "50% 45%",
+    "storyIds": [
+      "admiralPigeonTwo",
+      "admiralPigeonThree"
+    ],
+    "established": [
+      "Commanded by Captain Vela, Homeward carries Pigeon, Bramble, Tiller, and Dr. Nib on their convoy escort through Larkspur Passage and later to the defense and rescue of Bellflower Gate.",
+      "Its vaulted observation deck is where Captain Vela awards Pigeon his promotion to Flight Lieutenant and later celebrates his appointment as Admiral."
+    ],
+    "backstory": [
+      "Named Homeward to remind every pilot in the Galactic Pigean Space Corps that no mission is finished until every traveler and rescue pod makes it safely back to the perch."
+    ],
+    "relationships": [
+      {
+        "name": "Captain Vela",
+        "detail": "Steady commanding officer of Homeward."
+      },
+      {
+        "name": "Admiral Pigeon",
+        "detail": "Earned his wings and command aboard Homeward."
+      },
+      {
+        "name": "Dr. Nib",
+        "detail": "Chief engineer maintaining its space bubbles and splat pods."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "admiralPigeonTwo",
+        "location": "Cover & Chapters 3–12"
+      },
+      {
+        "storyId": "admiralPigeonThree",
+        "location": "Chapters 1–12"
+      }
+    ],
+    "notes": [
+      "All interior railings and stations are natural bird perches, never human-hand consoles."
+    ],
+    "production": {
+      "summary": "Keep Homeward luminous silver, warm brass, and panoramic glass—built around bird-scaled perch decks and bubble launch bays.",
+      "palette": [
+        { "name": "Carrier Silver", "hex": "#C8D3E3", "usage": "Sweeping outer hull & bulkhead arches" },
+        { "name": "Corps Brass", "hex": "#D29B44", "usage": "Launch rings, perch plates & bubble frames" },
+        { "name": "Ion Blue", "hex": "#4EB4FF", "usage": "Drive engines & space-bubble shields" },
+        { "name": "Bellflower Navy", "hex": "#16244F", "usage": "Deep galaxy backdrop & banner trim" },
+        { "name": "Hearth Gold", "hex": "#F7D277", "usage": "Deck illumination & ceremonial banners" }
+      ],
+      "guardrails": [
+        "All bridge controls and decks use brass-and-wood perches suitable for natural pigeon feet.",
+        "Space bubbles are docked craft launched from Homeward's bays, never clothing."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Homeward & Bubble Flight Launch",
+          "src": "assets/admiral-pigeon-origins/book-2/cover.png",
+          "alt": "The carrier Homeward launching brass-and-glass pigeon space bubbles.",
+          "caption": "Canonical exterior silhouette and launch bay scale."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Homeward Command Deck",
+          "src": "assets/admiral-pigeon-origins/book-2/chapter-12.png",
+          "alt": "Captain Vela and Pigeon on Homeward's vaulted command deck.",
+          "caption": "Interior deck reference showing brass perches, vaulted glass windows, and docked bubbles."
+        }
+      ]
+    }
+  },
+  {
+    "id": "hearth-convoy-ships",
+    "name": "Apricot, Kettle & Lantern",
+    "aliases": [
+      "Hearth Convoy Ships",
+      "Teacup",
+      "Apricot",
+      "Kettle",
+      "Lantern"
+    ],
+    "kind": "vessel",
+    "section": "vessel",
+    "role": "Civilian freighters & clinic ships of the Hearth Convoy",
+    "summary": "Warm-hearted civilian cargo and medical ships—including the teapot-shaped Teacup, sturdy freighters Apricot and Kettle, and the clinic vessel Lantern—escorted safely through the Bellflower Galaxy.",
+    "appearance": "Whimsical, sturdy brass-and-enamel civilian star-ships: container-lined freighters with garden pods, a charming floating teapot hull (Teacup), and warm lantern-lit clinic cabins inside Lantern.",
+    "image": "assets/admiral-pigeon-origins/book-3/chapter-02.png",
+    "imageAlt": "Civilian freighters including the teapot-shaped Teacup wait in formation beside Bellflower Gate.",
+    "imagePosition": "50% 42%",
+    "storyIds": [
+      "admiralPigeonTwo",
+      "admiralPigeonThree"
+    ],
+    "established": [
+      "Apricot, Kettle, and Lantern form the Hearth Convoy guided past Iron Talon blockades to Mallow Station.",
+      "Teacup, captained by fieldmouse Captain Marr, anchors the civilian fleet waiting for safe passage through Bellflower Gate."
+    ],
+    "backstory": [
+      "Ordinary working ships with warm names—chosen because every crate of grain, seed cake, and medicine they haul keeps small stations alive."
+    ],
+    "relationships": [
+      {
+        "name": "Captain Marr",
+        "detail": "Fieldmouse captain of Teacup."
+      },
+      {
+        "name": "Captain Hobb",
+        "detail": "Captain of Kettle."
+      },
+      {
+        "name": "Lantern's captain",
+        "detail": "Commander of the clinic ship Lantern."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "admiralPigeonTwo",
+        "location": "Chapters 5–10"
+      },
+      {
+        "storyId": "admiralPigeonThree",
+        "location": "Chapter 2"
+      }
+    ],
+    "notes": [
+      "Civilian hulls look warm, practical, and eccentric compared to sharp angular Iron Talon warships."
+    ],
+    "production": {
+      "summary": "Keep civilian convoy ships round, practical, and welcoming—teapots, brass-ribbed freighters, warm amber cabin windows, and bright cargo canisters.",
+      "palette": [
+        { "name": "Teacup Iron", "hex": "#2F3B52", "usage": "Teapot hull & armored cargo plating" },
+        { "name": "Convoy Brass", "hex": "#CFA054", "usage": "Ribbing, cargo latches & porthole frames" },
+        { "name": "Apricot Cargo", "hex": "#D87C46", "usage": "Civilian freight containers & hull stripes" },
+        { "name": "Lantern Cabin", "hex": "#FFE299", "usage": "Warm clinic windows & navigation lamps" },
+        { "name": "Gate Starlight", "hex": "#7CB8FF", "usage": "Convoy transit lane glow" }
+      ],
+      "guardrails": [
+        "Contrast civilian curves and warm portholes sharply against angular dark Iron Talon vessels.",
+        "Preserve Teacup's iconic floating-teapot silhouette."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Civilian Convoy & Teacup at Bellflower Gate",
+          "src": "assets/admiral-pigeon-origins/book-3/chapter-02.png",
+          "alt": "Teacup and civilian freighters waiting near Bellflower Gate.",
+          "caption": "Canonical scale and silhouette reference for Teacup and convoy freighters."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Hearth Convoy Under Escort",
+          "src": "assets/admiral-pigeon-origins/book-2/chapter-05.png",
+          "alt": "The Hearth Convoy traveling through deep space under pigeon escort.",
+          "caption": "Convoy formation and cargo vessel detail."
+        }
+      ]
+    }
+  },
+  {
+    "id": "old-wing-cavern",
+    "name": "Old Wing Cavern & Lantern Ledge",
+    "aliases": [
+      "Old Wing Cavern",
+      "The Great Stone Wall",
+      "Lantern Ledge"
+    ],
+    "kind": "place",
+    "section": "place",
+    "role": "Ancient carved stone wall sanctuary & storm-watch ledge on Pebble",
+    "summary": "A towering honeycomb of lantern-lit cliffside arches, rooftop seed gardens, woven nests, and mountain-wind corridors where young Pigeon first learned to fly and rescue neighbors.",
+    "appearance": "Warm sandstone cliff arches carved with ancient feathered reliefs, hanging brass oil lanterns, blue wind-curtains fluttering at cliffside balconies, terraced millet gardens, and distant mist-wrapped mountain bridges.",
+    "image": "assets/admiral-pigeon-origins/book-1/cover.png",
+    "imageAlt": "Young Pigeon looks out across the towering carved stone arches and warm lanterns of Old Wing Cavern.",
+    "imagePosition": "50% 42%",
+    "storyIds": [
+      "admiralPigeonOne"
+    ],
+    "established": [
+      "Home to Mother Tansy, Father Bram, Gran Cora, and the Old Wing community inside Pebble's Great Stone Wall.",
+      "Connected by treacherous storm-swept wind routes to Lantern Ledge, where Keeper Moss and young Button awaited rescue during the great gale."
+    ],
+    "backstory": [
+      "Generations of messenger pigeons carved alcoves, wind-chimes, and lantern hooks into the canyon wall so any storm-tossed flyer could spot home from miles away."
+    ],
+    "relationships": [
+      {
+        "name": "Admiral Pigeon",
+        "detail": "Grew up inside Old Wing Cavern."
+      },
+      {
+        "name": "Keeper Moss",
+        "detail": "Tends the watch hall at nearby Lantern Ledge."
+      },
+      {
+        "name": "Old Wing's neighbors and rescuers",
+        "detail": "The close-knit community calling the Great Stone Wall home."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "admiralPigeonOne",
+        "location": "Cover & Chapters 1–12"
+      }
+    ],
+    "notes": [
+      "Architecture blends natural cliff caves with cozy handcrafted stone arches, timber shelves, and brass lanterns."
+    ],
+    "production": {
+      "summary": "Keep Old Wing Cavern warm, ancient, and golden-lit—carved sandstone arches, cozy wooden shelves, fluttering blue storm curtains, and glowing brass lanterns.",
+      "palette": [
+        { "name": "Carved Sandstone", "hex": "#B78863", "usage": "Cliff walls, stone arches & feather carvings" },
+        { "name": "Watch-Hall Lantern", "hex": "#FFBE55", "usage": "Hanging oil lamps & hearth glow" },
+        { "name": "Storm Curtain Blue", "hex": "#4E6B94", "usage": "Woven window curtains & gathering gale skies" },
+        { "name": "Garden Millet", "hex": "#D8B464", "usage": "Seed bowls, woven baskets & straw nests" },
+        { "name": "Canyon Mist", "hex": "#7D7A9E", "usage": "Distant mountain arches & twilight valleys" }
+      ],
+      "guardrails": [
+        "Always scale bowls, shelves, curtains, and balconies naturally to pigeon size.",
+        "Keep the golden lantern warmth contrasting against cool purple-blue mountain storms outside."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Great Stone Wall Exterior",
+          "src": "assets/admiral-pigeon-origins/book-1/cover.png",
+          "alt": "Old Wing Cavern's carved cliffside arches at golden hour.",
+          "caption": "Primary architectural establishing shot for Old Wing Cavern."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Cliffside Window & Blue Storm Curtain",
+          "src": "assets/admiral-pigeon-origins/book-1/chapter-06.png",
+          "alt": "Interior stone alcove looking out at storm clouds past a fluttering blue curtain.",
+          "caption": "Interior stonework, woven curtain, and storm-sky contrast."
+        }
+      ]
+    }
+  },
+  {
+    "id": "bellflower-gate",
+    "name": "Bellflower Gate",
+    "aliases": [
+      "The Silver Floral Gate"
+    ],
+    "kind": "place",
+    "section": "place",
+    "role": "Monumental silver floral transit gate of the Bellflower Galaxy",
+    "summary": "A breathtaking ring-station sculpted like an unfurling silver bellflower in deep space—the vital crossroads kept open by gate workers, civilian convoys, and the Galactic Pigean Space Corps.",
+    "appearance": "An enormous luminous circular transit ring framed with silver botanical filigree, blue starlight portal rings, glowing docking towers, brass signal beacons, and bustling maintenance catwalks.",
+    "image": "assets/admiral-pigeon-origins/book-3/cover.png",
+    "imageAlt": "Bellflower Gate gleams as a giant silver-and-blue floral space portal surrounded by escort vessels.",
+    "imagePosition": "50% 45%",
+    "storyIds": [
+      "admiralPigeonTwo",
+      "admiralPigeonThree"
+    ],
+    "established": [
+      "Site of the decisive Battle of Bellflower Gate, where Commander Pigeon led rescue flights that saved both allies and stranded Iron Talon survivors, paving the way for peace.",
+      "Operated by the Bellhouse workers who returned to reopen its glowing navigation lanes for civilian ships."
+    ],
+    "backstory": [
+      "Built as a symbol of open passage between distant stars, its silver petals brighten whenever travelers arrive in peace."
+    ],
+    "relationships": [
+      {
+        "name": "Bellflower Gate's crews and rescuers",
+        "detail": "The many wings and workers who keep the gate open."
+      },
+      {
+        "name": "The Bellhouse worker leader",
+        "detail": "Leads the station crews restoring the gate after battle."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "admiralPigeonThree",
+        "location": "Cover & Chapters 1–12"
+      }
+    ],
+    "notes": [
+      "Keep its graceful silver floral ring recognizable across wide space shots and close-up dock scenes."
+    ],
+    "production": {
+      "summary": "Keep Bellflower Gate monumental, ornate, and luminous—silver botanical ring filigree glowing with sapphire-blue transit light and warm brass beacons.",
+      "palette": [
+        { "name": "Bellflower Silver", "hex": "#DCE5F4", "usage": "Sculpted floral ring filigree & station spires" },
+        { "name": "Portal Sapphire", "hex": "#4A90F2", "usage": "Inner transit ring energy & nebula glow" },
+        { "name": "Signal Brass", "hex": "#D8A148", "usage": "Docking beacons, catwalks & freight lamps" },
+        { "name": "Deep Galaxy Violet", "hex": "#2A245C", "usage": "Surrounding cosmic clouds" },
+        { "name": "Beacon Emerald", "hex": "#33D69F", "usage": "Safe-passage channel indicator lights" }
+      ],
+      "guardrails": [
+        "Always preserve the circular floral-filigree silhouette so Bellflower Gate reads instantly in silhouette.",
+        "Keep docking lamps colorful (amber, green, magenta) as seen in Dr. Nib's maintenance scenes."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Bellflower Gate Portal Ring",
+          "src": "assets/admiral-pigeon-origins/book-3/cover.png",
+          "alt": "Bellflower Gate shining in deep space.",
+          "caption": "Hero establishing view of the silver floral transit gate."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Gate Signal Towers & Lamps",
+          "src": "assets/admiral-pigeon-origins/book-3/chapter-06.png",
+          "alt": "Maintenance towers and colored freight lamps beside Bellflower Gate.",
+          "caption": "Close-up industrial brass, colored freight beacons, and gate background."
+        }
+      ]
+    }
+  },
+  {
+    "id": "starling-academy",
+    "name": "Starling Academy",
+    "aliases": [
+      "Starling Academy on Luma"
+    ],
+    "kind": "place",
+    "section": "place",
+    "role": "Sunlit crystal-and-garden academy where Starbeard, Admiral Pigeon, Teacher Mira & Pip first met",
+    "summary": "A radiant moon-side school of arched glass pavilions, cascading crystal waterfalls, botanical robot gardens, and glowing stepping-stone paths on the moon Luma.",
+    "appearance": "Airy ivory-and-gold storybook towers beside amethyst crystal cliffs and waterfalls, terraced botanical walkways tended by friendly round gardening robots, and warm sunlit classrooms opening onto gardens.",
+    "image": "assets/prism-galaxy/page-01.png",
+    "imageAlt": "Starling Academy rises beside sparkling crystal waterfalls and terraced sunlit gardens on the moon Luma.",
+    "imagePosition": "50% 45%",
+    "storyIds": [
+      "prismGalaxy"
+    ],
+    "established": [
+      "Setting of The Runaway Cup, where newly appointed Admiral Pigeon and young Captain Star Beard first meet Teacher Mira and help calm the newly awakened teacup Pip.",
+      "Borders Crystal Cave and features gardens tended by painting, watering, and seedling-carrying robots."
+    ],
+    "backstory": [
+      "Founded as a welcoming conservatory where curious minds—organic, feathered, and newly awakened porcelain alike—learn gently by observing and asking kind questions."
+    ],
+    "relationships": [
+      {
+        "name": "Teacher Mira",
+        "detail": "Beloved mentor at Starling Academy."
+      },
+      {
+        "name": "Pip",
+        "detail": "Awakened and first learned to bounce through its sunlit paths."
+      },
+      {
+        "name": "The Academy Gardening Robots",
+        "detail": "Cheerful mechanical caretakers of its paths and ferns."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "prismGalaxy",
+        "location": "Cover & Pages 1–24"
+      }
+    ],
+    "notes": [
+      "Visually bright, prismatic, and botanical—distinct from the deep twilight palette of bedtime books."
+    ],
+    "production": {
+      "summary": "Keep Starling Academy sunlit, luminous, and prismatic—ivory spires, violet crystal waterfalls, golden courtyard pavers, and lush garden greens.",
+      "palette": [
+        { "name": "Academy Ivory", "hex": "#F2ECE0", "usage": "Arched pavilions, towers & walkways" },
+        { "name": "Prism Amethyst", "hex": "#8B6CE8", "usage": "Crystalline cliff formations & garden gems" },
+        { "name": "Sunlit Courtyard Gold", "hex": "#F4C268", "usage": "Warm sunlight reflections & brass trim" },
+        { "name": "Cascade Aqua", "hex": "#6BCBE8", "usage": "Waterfalls, stepping-stone lights & Pip's glaze" },
+        { "name": "Botanical Emerald", "hex": "#4E8E5A", "usage": "Terraced hedges, ferns & academy gardens" }
+      ],
+      "guardrails": [
+        "Preserve the bright daytime Prism Galaxy mood—waterfalls, violet crystal clusters, and lush greenery.",
+        "Keep glowing circular floor tiles along the courtyard walkways."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Starling Academy Grounds",
+          "src": "assets/prism-galaxy/page-01.png",
+          "alt": "Starling Academy surrounded by waterfalls and glowing crystals.",
+          "caption": "Primary architectural establishing shot for Starling Academy."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Courtyard Garden Path",
+          "src": "assets/prism-galaxy/page-05.png",
+          "alt": "Sunlit academy walkway with violet crystals, waterfalls, and botanical beds.",
+          "caption": "Ground-level paving, crystal accents, and daytime color harmony."
+        }
+      ]
+    }
+  },
+  {
+    "id": "zogo-asteroid-station",
+    "name": "Zogo’s Asteroid Station",
+    "aliases": [
+      "Zogo Station"
+    ],
+    "kind": "place",
+    "section": "place",
+    "role": "Cozy timber-and-crystal deep-space fuel outpost run by Zogo",
+    "summary": "A welcoming wooden trading dock perched on a drifting asteroid, illuminated by glowing blue crystal baskets, patchwork domes, and hanging brass lamps.",
+    "appearance": "A rustic timber boardwalk anchored onto craggy dark asteroid rock, crowned with a blue-crystal geodesic dome, warm timber shack windows, brass gauges, and wicker baskets brimming with electric-blue fuel crystals.",
+    "image": "assets/zogo-station.png",
+    "imageAlt": "Zogo’s glowing timber-and-crystal fuel station perched on a drifting asteroid in deep space.",
+    "imagePosition": "50% 45%",
+    "storyIds": [
+      "pluto"
+    ],
+    "established": [
+      "Starbeard, Uni, and Star stop at Zogo's asteroid fuel station during The Treasure of Pluto and the Luminous Labyrinth to resupply with glowing blue crystals and hear directions onward."
+    ],
+    "backstory": [
+      "Every long-haul deep-space traveler knows Zogo keeps extra warm blankets, fresh fuel crystals, and friendly advice ready on the dock—no matter how late you drift in."
+    ],
+    "relationships": [
+      {
+        "name": "Zogo",
+        "detail": "Friendly green proprietor and station keeper."
+      },
+      {
+        "name": "Starbeard",
+        "detail": "Grateful visitor resupplying on the Pluto voyage."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "pluto",
+        "location": "Asteroid fuel station spread"
+      }
+    ],
+    "notes": [
+      "Keep the contrast between rough dark asteroid rock, warm wood-and-lantern docks, and bright cobalt fuel crystals."
+    ],
+    "production": {
+      "summary": "Keep Zogo's Station warm and handmade—weathered boardwalk timber, glowing electric-blue crystal domes and baskets, and starry outer-belt space.",
+      "palette": [
+        { "name": "Fuel Crystal Blue", "hex": "#289CFF", "usage": "Glowing fuel baskets & geodesic dome panels" },
+        { "name": "Dock Timber", "hex": "#6E4A2E", "usage": "Boardwalk planks, barrels & workshop walls" },
+        { "name": "Asteroid Slate", "hex": "#3B4054", "usage": "Craggy drifting rocks & foundation" },
+        { "name": "Outpost Amber", "hex": "#F2B649", "usage": "Hanging dock lamps & glowing windows" },
+        { "name": "Deep Belt Indigo", "hex": "#12183B", "usage": "Surrounding starry asteroid belt" }
+      ],
+      "guardrails": [
+        "Always feature glowing electric-blue fuel crystals in woven baskets beside the wooden dock.",
+        "Keep the architecture handmade and welcoming rather than industrial."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Zogo’s Asteroid Fuel Dock",
+          "src": "assets/zogo-station.png",
+          "alt": "Zogo welcoming travelers at his crystal-lit asteroid fuel station.",
+          "caption": "Canonical exterior setting, crystal dome, and lighting reference."
+        }
+      ]
+    }
+  },
+  {
+    "id": "cosmic-cafe",
+    "name": "The Cosmic Café",
+    "aliases": [
+      "Cosmic Cafe"
+    ],
+    "kind": "place",
+    "section": "place",
+    "role": "Warm lantern-lit roadside diner floating along the deep-space starways",
+    "summary": "A bustling, jewel-warm celestial café where weary space travelers gather for steaming mugs, glowing pastries, and gentle music between distant worlds.",
+    "appearance": "A whimsical arched observatory-diner glowing with amber lanterns, constellations painted across vaulted ceilings, carved wooden booths, and panoramic windows looking out over swirling nebulae.",
+    "image": "assets/cosmic-cafe.png",
+    "imageAlt": "Inside the warm, lantern-lit Cosmic Café surrounded by starry windows and friendly space travelers.",
+    "imagePosition": "50% 45%",
+    "storyIds": [
+      "pluto"
+    ],
+    "established": [
+      "A memorable rest stop along the Pluto voyage where travelers share warmth, treats, and stories under the stars."
+    ],
+    "backstory": [
+      "Rumored to serve the finest cinnamon star-buns and hot cocoa in three sectors, the Cosmic Café welcomes explorers, pigeons, unicorns, and curious blue companions alike."
+    ],
+    "relationships": [
+      {
+        "name": "Starbeard",
+        "detail": "Frequent fan of its warm mugs and star-charts."
+      },
+      {
+        "name": "Uni",
+        "detail": "Always ready for a cozy table near the starry windows."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "pluto",
+        "location": "Cosmic Café spread"
+      }
+    ],
+    "notes": [
+      "Emphasize golden hospitality contrasting with the deep violet-blue cosmos outside."
+    ],
+    "production": {
+      "summary": "Keep The Cosmic Café glowing with warm café amber, dark observatory wood, twinkling ceiling constellations, and panoramic deep-space windows.",
+      "palette": [
+        { "name": "Café Lantern Gold", "hex": "#FFBE5C", "usage": "Warm hanging fixtures & tabletop glow" },
+        { "name": "Nebula Indigo", "hex": "#1B2559", "usage": "Night-sky panorama beyond the arched windows" },
+        { "name": "Booth Mahogany", "hex": "#5C3526", "usage": "Curved wooden tables, counters & trim" },
+        { "name": "Starlight Violet", "hex": "#8D73D8", "usage": "Swirling nebula accents & glassware shine" },
+        { "name": "Cocoa Cream", "hex": "#F8EBD2", "usage": "Steaming mugs, pastry glazes & warm highlights" }
+      ],
+      "guardrails": [
+        "Keep the atmosphere cozy, family-friendly, and richly detailed with starry windows.",
+        "Balance warm golden interiors with cool midnight-blue space outside."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Cosmic Café",
+          "src": "assets/cosmic-cafe.png",
+          "alt": "The warm glowing Cosmic Café amidst deep space.",
+          "caption": "Canonical architectural and lighting reference for the Cosmic Café."
+        }
+      ]
+    }
+  },
+  {
+    "id": "celestial-isles",
+    "name": "The Celestial Isles",
+    "aliases": [
+      "Celestial Isles"
+    ],
+    "kind": "place",
+    "section": "place",
+    "role": "Floating starlight-garden islands linked by golden bridges",
+    "summary": "A radiant archipelago of cloud-cradled floating islands connected by shimmering golden walkways, blooming crystal gardens, and heart-shaped constellations guarded by Estrella.",
+    "appearance": "Dreamy floating terraced islands draped in violet clouds, luminous lavender-and-gold flowers, ornate starlight archways, and a sweeping golden bridge ascending toward a glowing heart of stars.",
+    "image": "assets/celestial-isles.png",
+    "imageAlt": "Golden starlight bridges weave between floating flower-covered islands under purple twilight clouds.",
+    "imagePosition": "55% 45%",
+    "storyIds": [
+      "pluto"
+    ],
+    "established": [
+      "Guarded by tall, star-skinned Estrella, who guides Starbeard, Uni, and Star across the golden bridge toward the Luminous Labyrinth."
+    ],
+    "backstory": [
+      "Every bridge on the Celestial Isles brightens beneath footsteps taken in kindness, linking floating sanctuaries of memory and reflection."
+    ],
+    "relationships": [
+      {
+        "name": "Estrella",
+        "detail": "Graceful guardian and guide of the Celestial Isles."
+      },
+      {
+        "name": "The Luminous Labyrinth",
+        "detail": "The golden maze reached just beyond the Isles."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "pluto",
+        "location": "Celestial Isles spread"
+      }
+    ],
+    "notes": [
+      "Keep the floating-island silhouettes soft, luminous, and framed in violet-gold twilight."
+    ],
+    "production": {
+      "summary": "Keep The Celestial Isles ethereal, warm-gold and twilight-violet—floating botanical terraces linked by glowing golden star-bridges.",
+      "palette": [
+        { "name": "Starbridge Gold", "hex": "#FAD06C", "usage": "Sweeping golden bridges & heart-star beacon" },
+        { "name": "Twilight Cloud Violet", "hex": "#5E4A9B", "usage": "Billowing sky clouds & floating cliffs" },
+        { "name": "Estrella Midnight", "hex": "#1C2457", "usage": "Deep celestial shadows & archway silhouettes" },
+        { "name": "Isles Lavender", "hex": "#B7A0F2", "usage": "Cloud rims & glowing blossoms" },
+        { "name": "Mist Pearl", "hex": "#EFE7FB", "usage": "Bright starlight mist & highlights" }
+      ],
+      "guardrails": [
+        "Always include floating islands, soft violet cloud-banks, and luminous golden walkways.",
+        "Keep the mood serene, luminous, and full of wonder."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Golden Bridge of the Celestial Isles",
+          "src": "assets/celestial-isles.png",
+          "alt": "Estrella leading travelers across the golden bridge of the Celestial Isles.",
+          "caption": "Canonical color palette, bridge architecture, and twilight atmosphere."
+        }
+      ]
+    }
+  },
+  {
+    "id": "luminous-labyrinth",
+    "name": "The Luminous Labyrinth",
+    "aliases": [
+      "Luminous Labyrinth"
+    ],
+    "kind": "place",
+    "section": "place",
+    "role": "Golden starlight maze of courage, wonder & shared memories",
+    "summary": "A breathtaking glowing maze of golden-veined crystal hedges and starlight corridors beyond Pluto, where the greatest treasure turns out to be the friends walking beside you.",
+    "appearance": "Towering translucent walls woven from golden filigree and stardust light, curving around shimmering mosaic floors beneath a swirling cosmic canopy.",
+    "image": "assets/luminous-labyrinth.png",
+    "imageAlt": "Golden glowing walls of the Luminous Labyrinth wind across a starry cosmic expanse.",
+    "imagePosition": "50% 45%",
+    "storyIds": [
+      "pluto"
+    ],
+    "established": [
+      "The culminating landmark of The Treasure of Pluto and the Luminous Labyrinth, where Starbeard, Uni, and Star navigate glowing passages together."
+    ],
+    "backstory": [
+      "Rather than trapping travelers, the Luminous Labyrinth gently reflects what they care about most—opening clearest to those who walk together and look out for the smallest companion."
+    ],
+    "relationships": [
+      {
+        "name": "Star",
+        "detail": "Walked every golden turn beside Starbeard and Uni."
+      },
+      {
+        "name": "The Cosmic Elder",
+        "detail": "Offers guiding starlight in the shared dream connected to the voyage."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "pluto",
+        "location": "Cover & Luminous Labyrinth spreads"
+      }
+    ],
+    "notes": [
+      "Keep labyrinth corridors inviting and golden-luminous, never dark or claustrophobic."
+    ],
+    "production": {
+      "summary": "Keep The Luminous Labyrinth warm, radiant gold woven into deep cosmic indigo—an inviting maze of light rather than stone.",
+      "palette": [
+        { "name": "Labyrinth Gold", "hex": "#FFCE63", "usage": "Glowing maze corridors & filigree arches" },
+        { "name": "Starway Indigo", "hex": "#192252", "usage": "Cosmic sky & deep corridor shadows" },
+        { "name": "Crystal Teal", "hex": "#4BC5D6", "usage": "Floor reflections & magical accents" },
+        { "name": "Memory Amber", "hex": "#E38B3D", "usage": "Warm lantern highlights & inner walls" },
+        { "name": "Stardust White", "hex": "#FFF9E8", "usage": "Sparkling trail particles & bright edges" }
+      ],
+      "guardrails": [
+        "Walls should glow with golden filigree light and remain welcoming for young readers.",
+        "Always pair warm amber-gold corridors with deep starry blue-violet skies."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Inside the Luminous Labyrinth",
+          "src": "assets/luminous-labyrinth.png",
+          "alt": "Glowing golden passages of the Luminous Labyrinth.",
+          "caption": "Canonical corridor geometry, golden light, and cosmic sky."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Pluto & Luminous Labyrinth Cover",
+          "src": "assets/book-pluto-labyrinth-cover.png",
+          "alt": "Book cover featuring the Luminous Labyrinth and starlight crew.",
+          "caption": "Additional color harmony and scale reference."
+        }
+      ]
+    }
+  },
+  {
+    "id": "caramel-cove-harbors",
+    "name": "Caramel Cove, Yose Might & the Charging Harbors",
+    "aliases": [
+      "Caramel Cove",
+      "Yose Might",
+      "Supercharger Galleons",
+      "Charging Harbors"
+    ],
+    "kind": "place",
+    "section": "place",
+    "role": "Energy-pirate coastal realm, snowy geyser sanctuary & glowing Charging Galleons",
+    "summary": "Captain Black Beard's coastal harbor kingdom of Caramel Cove, snow-wrapped granite valley Yose Might, and the ornate timber-and-cyan Supercharger Galleons linking redwood roads to mural towns.",
+    "appearance": "Mist-draped coastal pines and rocky coves, ornate pirate-galleon electric charging stations crowned with glowing solar sails and cyan stalls, snowy pine valleys steaming with hot tea, and colorful small-town murals.",
+    "image": "assets/blackbeard-golden-whale/page-05.png",
+    "imageAlt": "The Blue Pearl charges beneath the glowing solar sails and brass lanterns of a Supercharger Galleon.",
+    "imagePosition": "50% 10%",
+    "storyIds": [
+      "blackbeardGoldenWhale"
+    ],
+    "established": [
+      "In Capt. Blackbeard & the Golden Whale (Issue One), Black Beard sails The Blue Pearl across 38 unique Charging Harbors—from the Oregon Coast and Snake River through Idaho Falls, snowy Yose Might, Utah's mural ports, and Bryce Canyon."
+    ],
+    "backstory": [
+      "Every Supercharger Galleon blends old-world maritime harbor hospitality with clean electric-cyan starship energy—a place for a tired captain to plug in, brew a kettle of tea, and trade holo-calls with Starbeard."
+    ],
+    "relationships": [
+      {
+        "name": "Captain Black Beard",
+        "detail": "Charted 38 Charging Harbors on his Golden Whale quest."
+      },
+      {
+        "name": "The Blue Pearl",
+        "detail": "Plugs in at every Supercharger Galleon along the route."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "blackbeardGoldenWhale",
+        "location": "Issue One: Pages 1–9"
+      }
+    ],
+    "notes": [
+      "Keep the signature fusion of warm brass-lantern harbor wood and glowing electric-cyan charging arches."
+    ],
+    "production": {
+      "summary": "Keep Caramel Cove and the Charging Harbors richly atmospheric—coastal redwood mist, warm lantern-lit galleon timber, bright electric-cyan charge stalls, and snow-dusted mountain passes.",
+      "palette": [
+        { "name": "Harbor Charge Cyan", "hex": "#3ED8F5", "usage": "Charging stalls, wet asphalt reflections & holo-calls" },
+        { "name": "Galleon Lantern Gold", "hex": "#F8BE52", "usage": "Harbor lamps, arched roofs & cabin windows" },
+        { "name": "Coastal Pine", "hex": "#1F4442", "usage": "Redwood forests & mountain evergreens" },
+        { "name": "Yose Might Snow", "hex": "#E7EEF8", "usage": "Winter mountain roads & snowy pine boughs" },
+        { "name": "Twilight Harbor Navy", "hex": "#12214A", "usage": "Night skies above Supercharger Galleons" }
+      ],
+      "guardrails": [
+        "Always blend maritime pirate-harbor timber & brass lanterns with clean futuristic electric-cyan energy.",
+        "Preserve wet-pavement neon reflections at nighttime Charging Harbors."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Supercharger Galleon & Western Harbors",
+          "src": "assets/blackbeard-golden-whale/page-05.png",
+          "alt": "Comic page showing the Supercharger Galleon, Snake River harbor, and Idaho Falls mural.",
+          "caption": "Reference for Supercharger Galleon solar sails, cyan charge stalls, and western mural ports."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Yose Might Snowy Tea Stop",
+          "src": "assets/blackbeard-golden-whale/page-06.png",
+          "alt": "Snow-wrapped Yose Might pines and falcon-wing tea shelter.",
+          "caption": "Winter Yose Might mountain palette and cozy tea-stop lighting."
+        }
+      ]
+    }
+  },
+  {
+    "id": "winged-heart-sanctuary",
+    "name": "The Winged-Heart Sanctuary",
+    "aliases": [
+      "Winged-Heart Sanctuary"
+    ],
+    "kind": "place",
+    "section": "place",
+    "role": "Twilight horse-meadow, wooden sailboat cove & lantern story-circle sanctuary",
+    "summary": "A peaceful twilight refuge kept by Warden Valen and Clara Quill—where gentle star-dappled horses graze by a timber pavilion, wooden sailboats rock in a calm cove, and warm lantern circles welcome weary travelers.",
+    "appearance": "Rolling twilight meadows dotted with golden fireflies and soft wildflowers, a weathered timber-and-lantern pavilion, gentle star-dappled horses, and a quiet starry harbor cove with a warm wooden sailboat.",
+    "image": "assets/studio/warden-valen/polished-portrait.png",
+    "imageAlt": "Twilight horse meadow and lantern pavilion at the Winged-Heart Sanctuary.",
+    "imagePosition": "50% 45%",
+    "storyIds": [
+      "newHorizons"
+    ],
+    "newHorizons": true,
+    "established": [
+      "Introduced in New Horizons as the sanctuary founded and tended by Warden Valen and Clara Quill for Young Warriors, families, and travelers seeking calm, courage, and creative healing."
+    ],
+    "backstory": [
+      "Anyone arriving at the Winged-Heart Sanctuary is invited to slow their breath beside the horses, paint swirling music-ribbons by lantern light, or catch a steady breeze out across the starry cove."
+    ],
+    "relationships": [
+      {
+        "name": "Warden Valen",
+        "detail": "Meadow guardian, horse-guide, and star-sailor."
+      },
+      {
+        "name": "Clara Quill",
+        "detail": "Story-chronicler, art-weaver, and lantern-circle host."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "newHorizons",
+        "location": "New Horizons canon & Sanctuary art bible"
+      }
+    ],
+    "notes": [
+      "Keep all emblems purely symbolic (winged silver heart-flame) without text or real-world signage."
+    ],
+    "production": {
+      "summary": "Keep The Winged-Heart Sanctuary serene, warm, and grounding—indigo twilight skies, golden pavilion lanterns, lush meadow grasses, gentle horses, and sparkling cobalt water.",
+      "palette": [
+        { "name": "Sanctuary Twilight", "hex": "#1B2856", "usage": "Starry sky above the meadow & cove" },
+        { "name": "Lantern Circle Gold", "hex": "#F4C261", "usage": "Pavilion lanterns, fireflies & story-circle warmth" },
+        { "name": "Quill Cobalt", "hex": "#2858C8", "usage": "Cove reflections & starlit music-ribbons" },
+        { "name": "Meadow Sage", "hex": "#3B6254", "usage": "Evening grass, trees & horse pasture" },
+        { "name": "Winged-Heart Silver", "hex": "#DCE6F5", "usage": "Symbolic winged heart-flame motif" }
+      ],
+      "guardrails": [
+        "Keep the sanctuary peaceful, warm, and unhurried—horses, wooden boats, paint ribbons, and lantern circles.",
+        "Never include real-world business names, street addresses, or lettering on emblems."
+      ],
+      "sheets": [
+        {
+          "stage": "Polished Art",
+          "title": "Twilight Horse Meadow & Sailboat Cove",
+          "src": "assets/studio/warden-valen/polished-portrait.png",
+          "alt": "Warden Valen in the twilight meadow with gentle horses and lanterns.",
+          "caption": "Sanctuary meadow lighting, twilight palette, and timber pavilion mood."
+        },
+        {
+          "stage": "Polished Art",
+          "title": "Lantern Story Circle & Art-Weaving Pavilion",
+          "src": "assets/studio/clara-quill/polished-portrait.png",
+          "alt": "Clara Quill painting glowing music ribbons beneath warm sanctuary lanterns.",
+          "caption": "Lantern circle atmosphere, cobalt-and-gold shimmer, and storytelling nook."
+        }
+      ]
+    }
+  },
+  {
+    "id": "home-porch-base",
+    "name": "The Home Porch & Star-Treasure Base",
+    "aliases": [
+      "Home Base",
+      "The Porch"
+    ],
+    "kind": "place",
+    "section": "place",
+    "role": "The warm homeward porch where every bedtime voyage begins and ends",
+    "summary": "A cozy timber porch lit by golden dawn and bedroom night-lights, lined with treasured maps, jars of stardust, and a glowing three-petaled starflower planted right beside the steps.",
+    "appearance": "A snug storybook home porch with carved wooden steps, quilted pillows, shelves of journey keepsakes, warm indoor window light, and a soft dawn sky overhead.",
+    "image": "assets/home-base-treasures.png",
+    "imageAlt": "Keepsakes, star-maps, and glowing treasures arranged warmly inside Starbeard and Juliet’s home base.",
+    "imagePosition": "50% 45%",
+    "storyIds": [
+      "planets",
+      "doughnut",
+      "moonlit",
+      "starwater"
+    ],
+    "established": [
+      "Where Juliet, Starbeard, and Uni wake beneath the dawn sky beside the Three-Petaled Starflower at the end of The Three Little Planets, and where every treasured souvenir comes home."
+    ],
+    "backstory": [
+      "No matter how far across the galaxy a red-cape sail or a marmalade map carries the crew, every adventure curves back to this warm porch and a tucked-in quilt."
+    ],
+    "relationships": [
+      {
+        "name": "The Three-Petaled Starflower",
+        "detail": "Blooms beside the porch steps as a living memory of the Three Little Planets."
+      },
+      {
+        "name": "Juliet",
+        "detail": "Curator of every shiny pebble, map, and keepsake on the shelf."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "planets",
+        "location": "Dawn return spread"
+      },
+      {
+        "storyId": "doughnut",
+        "location": "Home base treasures spread"
+      }
+    ],
+    "notes": [
+      "Keep the home porch feeling safe, familiar, and filled with small mementos from prior books."
+    ],
+    "production": {
+      "summary": "Keep Home Base unmistakably cozy—honey-colored wood, dawn rose-gold light, quilted blues, and little keepsakes echoing every journey.",
+      "palette": [
+        { "name": "Hearth Wood", "hex": "#704832", "usage": "Porch floorboards, shelves & beams" },
+        { "name": "Dawn Window Gold", "hex": "#FFD27A", "usage": "Morning light & warm bedside lamps" },
+        { "name": "Quilt Indigo", "hex": "#22346E", "usage": "Blankets, pillows & night-sky tapestry" },
+        { "name": "Starflower Rose", "hex": "#E88BA8", "usage": "Dawn sky blush & blossom accents" },
+        { "name": "Keepsake Cream", "hex": "#FAF1DF", "usage": "Parchment maps & pillow trim" }
+      ],
+      "guardrails": [
+        "Include subtle visual callbacks (starflower, brass compass, folded maps) without cluttering focal characters."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Home Base Keepsake Shelf",
+          "src": "assets/home-base-treasures.png",
+          "alt": "Warm wooden shelves filled with space-voyage keepsakes and glowing treasures.",
+          "caption": "Canonical home-base interior palette and prop design."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Dawn Return by the Porch",
+          "src": "assets/home.png",
+          "alt": "Juliet, Starbeard, and Uni resting at dawn beside the glowing starflower.",
+          "caption": "Porch exterior lighting and Three-Petaled Starflower placement."
+        }
+      ]
+    }
+  },
+  {
+    "id": "planet-tumble-turn",
+    "name": "Tumble-Turn",
+    "aliases": [
+      "Planet Tumble-Turn"
+    ],
+    "kind": "planet",
+    "section": "cosmos",
+    "role": "The first of the Three Little Planets—a topsy-turvy world of floating bubble trees",
+    "summary": "A playful upside-down miniature planet where pearl-bubble trees drift softly through pastel twilight skies and giggling pearl-bubble youngsters bounce between branch-nests.",
+    "appearance": "A small mossy-and-lavender planet with gravity-defying floating bubble trees, translucent iridescent orbs rising like soap bubbles from leafy branches, and warm glowing nest-lanterns.",
+    "image": "assets/tumble-turn.png",
+    "imageAlt": "Floating bubble trees and shimmering pearl-bubbles drift across the topsy-turvy sky of Tumble-Turn.",
+    "imagePosition": "50% 45%",
+    "storyIds": [
+      "planets"
+    ],
+    "established": [
+      "First stop on Starbeard's beard-map in The Three Little Planets, where Juliet and Uni rescue the drifting Baby Pearl-Bubble and return it safely to its waiting nestmates."
+    ],
+    "backstory": [
+      "On Tumble-Turn, gravity behaves like a friendly game of catch—nothing falls hard, and every drifting seed or bubble floats gently until someone reaches up to guide it home."
+    ],
+    "relationships": [
+      {
+        "name": "The Baby Pearl-Bubble",
+        "detail": "Drifting youngster rescued above Tumble-Turn's canopy."
+      },
+      {
+        "name": "Tumble-Turn's Bubble Trees",
+        "detail": "Floating forest giving the planet its buoyant canopy."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "planets",
+        "location": "Tumble-Turn arrival & rescue spreads"
+      }
+    ],
+    "notes": [
+      "Distinct from Luma Bloom (bell-flower meadows) and Naptune (cloud-ring crescent moon)."
+    ],
+    "production": {
+      "summary": "Keep Tumble-Turn buoyant, pastel-iridescent, and playful—mint-and-lavender bubble trees, pearlescent floating orbs, and soft starry twilight.",
+      "palette": [
+        { "name": "Pearl-Bubble Opal", "hex": "#E3ECFF", "usage": "Iridescent floating bubbles & highlights" },
+        { "name": "Tumble Twilight", "hex": "#28356E", "usage": "Starry evening sky" },
+        { "name": "Canopy Teal", "hex": "#3B8C88", "usage": "Floating tree leaves & mossy slopes" },
+        { "name": "Nest Warmth", "hex": "#F5BF69", "usage": "Glowing branch-nests & lantern light" },
+        { "name": "Drift Lavender", "hex": "#A98CE8", "usage": "Bubble reflections & horizon mist" }
+      ],
+      "guardrails": [
+        "Trees and bubbles should feel weightless and gentle—never stormy or perilous.",
+        "Keep pearl-bubbles softly opalescent with subtle rainbow rim shine."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Floating Forest of Tumble-Turn",
+          "src": "assets/tumble-turn.png",
+          "alt": "Tumble-Turn's floating bubble trees against a starry sky.",
+          "caption": "Establishing planetary landscape and buoyant canopy colors."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Baby Pearl-Bubble Rescue",
+          "src": "assets/tumble-turn-rescue.png",
+          "alt": "Returning the Baby Pearl-Bubble to Tumble-Turn's glowing branch-nest.",
+          "caption": "Close-up foliage, warm nest lighting, and pearl-bubble scale."
+        }
+      ]
+    }
+  },
+  {
+    "id": "planet-luma-bloom",
+    "name": "Luma Bloom",
+    "aliases": [
+      "Planet Luma Bloom"
+    ],
+    "kind": "planet",
+    "section": "cosmos",
+    "role": "The second of the Three Little Planets—a meadow world of singing bell flowers",
+    "summary": "A luminous botanical world where velvety hills of bell-shaped blossoms awaken in golden light-bridges whenever the tiny Humming Seed begins its melody.",
+    "appearance": "Rolling twilight meadows blanketed with glowing pastel bell-flowers, arches of woven golden musical light spanning between hilltops, and firefly-bright pollen drifting into the stars.",
+    "image": "assets/luma-bloom.png",
+    "imageAlt": "Glowing bell-flowers and bridges of golden light shimmer across the hills of Luma Bloom.",
+    "imagePosition": "50% 45%",
+    "storyIds": [
+      "planets"
+    ],
+    "established": [
+      "Second stop on the Three Little Planets voyage, where Juliet listens closely to the quiet Humming Seed so the bell-flower meadows can sing together into a glowing bridge of light."
+    ],
+    "backstory": [
+      "Luma Bloom never rushes its springtime—it waits patiently for even the smallest voice in the soil to feel heard before lighting up the whole horizon."
+    ],
+    "relationships": [
+      {
+        "name": "The Humming Seed",
+        "detail": "The smallest singer who awakens Luma Bloom's chorus."
+      },
+      {
+        "name": "Luma Bloom's Bell Flowers",
+        "detail": "Luminous meadow blossoms forming the light bridge."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "planets",
+        "location": "Luma Bloom spread"
+      }
+    ],
+    "notes": [
+      "Keep Luma Bloom (Three Little Planets) distinct from the moon Luma in the Prism Galaxy."
+    ],
+    "production": {
+      "summary": "Keep Luma Bloom velvety, musical, and bioluminescent—deep twilight hills illuminated by golden-coral and cyan bell-flowers.",
+      "palette": [
+        { "name": "Light-Bridge Gold", "hex": "#FFDB78", "usage": "Glowing musical arches & blossom centers" },
+        { "name": "Bell-Flower Rose", "hex": "#F08CAE", "usage": "Luminous bell-shaped petals" },
+        { "name": "Meadow Indigo", "hex": "#202A63", "usage": "Night-sky backdrop & hillside shadows" },
+        { "name": "Bioluminescent Mint", "hex": "#7AE6C8", "usage": "Dewy stems & glowing pollen trails" },
+        { "name": "Velvet Moss", "hex": "#2F5852", "usage": "Rolling meadow slopes" }
+      ],
+      "guardrails": [
+        "Do not confuse Planet Luma Bloom with Starling Academy's moon Luma.",
+        "Always convey music visually through warm ribbons and bridges of golden pollen light."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Bell-Flower Meadows of Luma Bloom",
+          "src": "assets/luma-bloom.png",
+          "alt": "Glowing bell-flowers illuminating the hills of Luma Bloom.",
+          "caption": "Canonical landscape, bioluminescent petals, and light-bridge palette."
+        }
+      ]
+    }
+  },
+  {
+    "id": "planet-naptune",
+    "name": "Naptune",
+    "aliases": [
+      "Planet Naptune"
+    ],
+    "kind": "planet",
+    "section": "cosmos",
+    "role": "The third of the Three Little Planets—a dreamy cloud-ring world of sleepy stars",
+    "summary": "A pillowy twilight world ringed with silver-blue clouds where tiny sleepy stars doze and a gentle crescent moon waits for one last lullaby.",
+    "appearance": "Soft swirling cloud-rings in powder blue, lavender, and moonlight silver encircling a peaceful crescent moon and constellations of drowsy golden star-beams.",
+    "image": "assets/naptune.png",
+    "imageAlt": "Soft cloud rings and sleepy little stars drift around Naptune’s glowing silver crescent moon.",
+    "imagePosition": "50% 45%",
+    "storyIds": [
+      "planets"
+    ],
+    "established": [
+      "Final planetary stop in The Three Little Planets, where Juliet, Starbeard, and Uni help Naptune's wide-awake Crescent Moon settle gently into dreams alongside the Sleepy Stars."
+    ],
+    "backstory": [
+      "Every yawn in the universe drifts like a silver cloud toward Naptune's rings, turning restless nights into soft starry blankets."
+    ],
+    "relationships": [
+      {
+        "name": "Naptune's Crescent Moon",
+        "detail": "The wide-awake dreamer at the heart of Naptune's rings."
+      },
+      {
+        "name": "Naptune's Sleepy Stars",
+        "detail": "Small drowsy stars nestled among the cloud rings."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "planets",
+        "location": "Naptune & dream spreads"
+      }
+    ],
+    "notes": [
+      "Keep Naptune's silver crescent moon completely distinct from Rosegold Ring's Golden Moon."
+    ],
+    "production": {
+      "summary": "Keep Naptune hushed, pillowy, and serene—moonlight silver, powder-blue cloud rings, soft lavender shadows, and gentle warm star-glow.",
+      "palette": [
+        { "name": "Crescent Silver", "hex": "#E8EEFA", "usage": "Silver moonlit clouds & crescent rim" },
+        { "name": "Dream Indigo", "hex": "#1B265A", "usage": "Deep bedtime night sky" },
+        { "name": "Cloud Periwinkle", "hex": "#8DA4E0", "usage": "Swirling pillowy planetary rings" },
+        { "name": "Lullaby Gold", "hex": "#F7D47C", "usage": "Sleepy stars & soft dream sparkles" },
+        { "name": "Twilight Lilac", "hex": "#A890D8", "usage": "Cloud undersides & gentle mist" }
+      ],
+      "guardrails": [
+        "Always keep Naptune calm, hushed, and lullaby-soft—never high-contrast or jagged.",
+        "Keep Naptune's crescent silver/pale gold, distinct from Rosegold Ring's round golden moon."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Naptune’s Cloud Rings",
+          "src": "assets/naptune.png",
+          "alt": "Swirling cloud rings and sleepy stars of Naptune.",
+          "caption": "Canonical planetary view and soothing bedtime color palette."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Drifting Into Naptune’s Dream",
+          "src": "assets/naptune-dream.png",
+          "alt": "Starbeard, Juliet, and Uni sailing gently through Naptune's starry dreams.",
+          "caption": "Dreamscape lighting and cloud texture reference."
+        }
+      ]
+    }
+  },
+  {
+    "id": "planet-rosegold-ring",
+    "name": "Rosegold Ring",
+    "aliases": [
+      "The Doughnut Planet",
+      "Rosegold Ring"
+    ],
+    "kind": "planet",
+    "section": "cosmos",
+    "role": "The doughnut-shaped world of chiming sugar trees & tiny moonlets",
+    "summary": "A whimsical golden-torus planet discovered via Juliet's marmalade map—dotted with chiming sprinkle-sugar trees, circling moonlets, and a rescued round golden moon.",
+    "appearance": "A luminous rose-gold doughnut-shaped world glowing with warm caramel hills, glittering sugar-crystal groves, pastel sprinkles twinkling in its atmosphere, and tiny round moonlets orbiting the center hole.",
+    "image": "assets/doughnut-arrival.png",
+    "imageAlt": "The golden doughnut-shaped world Rosegold Ring gleams amid tiny circling moonlets and starry skies.",
+    "imagePosition": "50% 45%",
+    "storyIds": [
+      "doughnut"
+    ],
+    "established": [
+      "Destination of Starbeard and the Doughnut Planet Map, reached after navigating the Sprinkle Belt so Juliet and Uni can help free Rosegold Ring's stuck Golden Moon."
+    ],
+    "backstory": [
+      "Whenever Rosegold Ring spins smoothly again, its chiming trees ring like tiny wind-bells and the warm scent of toasted cinnamon drifts halfway to the Sprinkle Belt."
+    ],
+    "relationships": [
+      {
+        "name": "Rosegold Ring's Golden Moon",
+        "detail": "Little golden neighbor rescued at the center of the ring."
+      },
+      {
+        "name": "Rosegold Ring's Chiming Trees",
+        "detail": "Musical groves ringing across the doughnut terrain."
+      },
+      {
+        "name": "The Sprinkle Belt",
+        "detail": "Glittering asteroid ring guarding the approach to Rosegold Ring."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "doughnut",
+        "location": "Cover, arrival & rescue spreads"
+      }
+    ],
+    "notes": [
+      "Always render its unmistakable torus/doughnut planetary geometry cleanly."
+    ],
+    "production": {
+      "summary": "Keep Rosegold Ring warm, festive, and luminous—glazed rose-gold terrain, amber caramel hills, twinkling pastel sugar crystals, and deep indigo space.",
+      "palette": [
+        { "name": "Rosegold Glaze", "hex": "#E8A284", "usage": "Torus hills & warm sunlit curves" },
+        { "name": "Marmalade Gold", "hex": "#F8C864", "usage": "Golden moon glow & chiming tree highlights" },
+        { "name": "Sprinkle Coral", "hex": "#F2798F", "usage": "Sugar-crystal accents & festive highlights" },
+        { "name": "Cosmos Navy", "hex": "#162052", "usage": "Star-filled space around the ring" },
+        { "name": "Mint Frosting", "hex": "#8EE3CC", "usage": "Sparkling sugar highlights & moonlet shimmer" }
+      ],
+      "guardrails": [
+        "Always preserve the open circular hole at the center of the doughnut-shaped planet.",
+        "Keep Rosegold Ring's round Golden Moon distinct from Naptune's silver Crescent Moon."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Approaching Rosegold Ring",
+          "src": "assets/doughnut-arrival.png",
+          "alt": "Rosegold Ring's doughnut silhouette with tiny circling moonlets.",
+          "caption": "Canonical planetary geometry and rose-gold color harmony."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Rescuing the Golden Moon",
+          "src": "assets/doughnut-rescue.png",
+          "alt": "Setting Rosegold Ring's golden moon moving smoothly again.",
+          "caption": "Surface scale, chiming trees, and golden moon glow."
+        }
+      ]
+    }
+  },
+  {
+    "id": "sprinkle-belt",
+    "name": "The Sprinkle Belt",
+    "aliases": [
+      "Sprinkle Belt"
+    ],
+    "kind": "phenomenon",
+    "section": "cosmos",
+    "role": "Glittering rainbow sugar-crystal asteroid belt along the route to Rosegold Ring",
+    "summary": "A dazzling ribbon of tumbling pastel sugar-crystal asteroids and stardust swirls that Starbeard, Juliet, and Uni steer through on their way to the Doughnut Planet.",
+    "appearance": "Hundreds of faceted glowing candy-colored crystal asteroids—coral, mint, lemon-gold, and lavender—drifting in sparkling arcs through deep midnight space.",
+    "image": "assets/sprinkle-belt.png",
+    "imageAlt": "Sparkling pastel crystal asteroids swirl through deep space in the Sprinkle Belt.",
+    "imagePosition": "50% 45%",
+    "storyIds": [
+      "doughnut"
+    ],
+    "established": [
+      "Crossed by Starbeard, Juliet, and Uni using Juliet's marmalade map on their approach to Rosegold Ring."
+    ],
+    "backstory": [
+      "Sailors say the Sprinkle Belt chimes softly against a starship hull like hailstones made of spun sugar—loud enough to make Uni giggle."
+    ],
+    "relationships": [
+      {
+        "name": "Rosegold Ring",
+        "detail": "The doughnut planet nestled just beyond the Sprinkle Belt."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "doughnut",
+        "location": "Sprinkle Belt & course-setting spreads"
+      }
+    ],
+    "notes": [
+      "Keep the belt magical and colorful rather than dangerous dark rock."
+    ],
+    "production": {
+      "summary": "Keep The Sprinkle Belt bright, faceted, and joyful—glittering pastel sugar asteroids tumbling across deep Starbeard-navy space.",
+      "palette": [
+        { "name": "Belt Midnight", "hex": "#131C48", "usage": "Deep cosmic backdrop" },
+        { "name": "Sugar Coral", "hex": "#FF879C", "usage": "Glowing pink-coral crystal asteroids" },
+        { "name": "Lemon Star", "hex": "#FFE27A", "usage": "Warm golden crystal facets" },
+        { "name": "Mint Crystal", "hex": "#7BEBD0", "usage": "Cool mint-teal tumbling sprinkles" },
+        { "name": "Glaze Lavender", "hex": "#B99EFF", "usage": "Stardust wakes & crystal refraction" }
+      ],
+      "guardrails": [
+        "Keep asteroids faceted and crystalline—sparkling like translucent sugar gems, not dull gray boulders."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Sailing Through the Sprinkle Belt",
+          "src": "assets/sprinkle-belt.png",
+          "alt": "Starship navigating gleaming colorful crystal asteroids of the Sprinkle Belt.",
+          "caption": "Canonical color palette and asteroid scale."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Charting the Course",
+          "src": "assets/doughnut-course.png",
+          "alt": "Plotting a path past swirling starry ribbons toward Rosegold Ring.",
+          "caption": "Navigation and cosmic trail reference."
+        }
+      ]
+    }
+  },
+  {
+    "id": "planet-moonlit-blossom",
+    "name": "Moonlit Blossom Planet",
+    "aliases": [
+      "The Moonlit Blossom Planet",
+      "The Singing Forest"
+    ],
+    "kind": "planet",
+    "section": "cosmos",
+    "role": "Three-mooned twilight flower world of the Melodians & Singing Forest",
+    "summary": "A lush twilight world bathed under three glowing moons, carpeted with musical blossoms, carved stone clues, and the Singing Forest whose harmony shines into deep space.",
+    "appearance": "Deep velvet-indigo skies illuminated by three luminous moons, rolling meadows of glowing violet-blue and silver blossoms, winding lantern-lit forest paths, and ribbons of golden musical light rising from every petal.",
+    "image": "assets/moonlit-planet-song.png",
+    "imageAlt": "Golden ribbons of music rise from flower-covered meadows beneath three glowing moons on the Moonlit Blossom Planet.",
+    "imagePosition": "50% 45%",
+    "storyIds": [
+      "moonlit"
+    ],
+    "established": [
+      "Home to the Eldest, Blue, and Lavender Melodians, the Five Vine-Door Flowers, and the First Flower guarding the missing note of the Moonlight Song."
+    ],
+    "backstory": [
+      "When the planet's full harmony rings out beneath all three moons, ships passing light-years away can feel a gentle hum right in their brass compasses."
+    ],
+    "relationships": [
+      {
+        "name": "The Eldest Melodian",
+        "detail": "Caretaker of the planet's unfinished Moonlight Song."
+      },
+      {
+        "name": "The First Flower",
+        "detail": "Silver-and-gold heart of the Singing Forest."
+      },
+      {
+        "name": "The Moonlit Blossoms",
+        "detail": "The blooming flower orchestra blanketing its hills."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "moonlit",
+        "location": "Cover, meadow, Singing Forest & planet-song spreads"
+      }
+    ],
+    "notes": [
+      "Always keep three moons visible in wide sky vistas of Moonlit Blossom Planet."
+    ],
+    "production": {
+      "summary": "Keep Moonlit Blossom Planet velvety, lush, and enchanted—three pale moons overhead, indigo-violet blossom meadows, and golden ribbons of song.",
+      "palette": [
+        { "name": "Three-Moon Gold", "hex": "#FFE299", "usage": "Triple moons & golden ribbons of song" },
+        { "name": "Blossom Violet", "hex": "#7D66C9", "usage": "Glowing meadow flowers & twilight mist" },
+        { "name": "Singing Forest Indigo", "hex": "#172052", "usage": "Deep velvet sky & woodland shadows" },
+        { "name": "Petal Periwinkle", "hex": "#9EB8FA", "usage": "Moonlit flower highlights" },
+        { "name": "Mossy Path", "hex": "#2B4A54", "usage": "Forest floor & mossy stone markers" }
+      ],
+      "guardrails": [
+        "Include the iconic trio of moons in wide sky shots.",
+        "Represent the planet's song visually as flowing golden ribbons of glowing stardust notes."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Restored Planet Song",
+          "src": "assets/moonlit-planet-song.png",
+          "alt": "Golden ribbons of music rising across the Moonlit Blossom Planet.",
+          "caption": "Hero vista of the blooming meadows, golden music ribbons, and starry sky."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Under the Three-Mooned Sky",
+          "src": "assets/moonlit-under-universe.png",
+          "alt": "Starbeard, Juliet, and Uni gazing across the twilight blossom landscape.",
+          "caption": "Atmospheric depth and triple-moon lighting reference."
+        }
+      ]
+    }
+  },
+  {
+    "id": "planet-pebble",
+    "name": "Pebble",
+    "aliases": [
+      "Planet Pebble",
+      "The Bellflower Galaxy Homeworld"
+    ],
+    "kind": "planet",
+    "section": "cosmos",
+    "role": "Mountain-carved homeworld of Admiral Pigeon & the Planetary Pigeon Airforce",
+    "summary": "A rugged, wind-swept world of towering carved canyons, mist-wrapped arches, and warm cliffside settlements where generations of pigeons mastered storm-flying before reaching the stars.",
+    "appearance": "Dramatic terraced mountain canyons laced with carved stone bridges, ancient cliff dwellings aglow with warm amber lanterns, emerald valley ridges, and dramatic sweeping cloud fronts.",
+    "image": "assets/admiral-pigeon-origins/book-1/chapter-10.png",
+    "imageAlt": "Pigeon flyers soar across Pebble’s sweeping mountain canyons and stone bridges toward warm lantern-lit cliffs.",
+    "imagePosition": "50% 42%",
+    "storyIds": [
+      "admiralPigeonOne",
+      "admiralPigeonTwo"
+    ],
+    "established": [
+      "Homeworld of Pigeon, Mother Tansy, Father Bram, Gran Cora, Bramble, Tiller, and Sergeant Flint, featuring Old Wing Cavern, Lantern Ledge, and High Perch Station."
+    ],
+    "backstory": [
+      "Pebble's unpredictable mountain crosswinds forged the calm teamwork and sharp navigation that later made the Galactic Pigean Space Corps famous across the Bellflower Galaxy."
+    ],
+    "relationships": [
+      {
+        "name": "Old Wing Cavern & Lantern Ledge",
+        "detail": "Pebble's beloved cliffside sanctuaries."
+      },
+      {
+        "name": "Admiral Pigeon",
+        "detail": "First learned to read Pebble's canyon winds as a fledgling."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "admiralPigeonOne",
+        "location": "Chapters 1–12"
+      }
+    ],
+    "notes": [
+      "Keep Pebble grounded, wind-swept, and canyon-rich—warm stone cliffs against dramatic alpine skies."
+    ],
+    "production": {
+      "summary": "Keep Pebble soaring and atmospheric—carved sandstone valleys, misty mountain bridges, warm cliffside lanterns, and crisp open wind skies.",
+      "palette": [
+        { "name": "Pebble Sandstone", "hex": "#B58A68", "usage": "Mountain ridges & carved viaducts" },
+        { "name": "Canyon Sky Blue", "hex": "#6A8EC2", "usage": "High-altitude winds & mountain daylight" },
+        { "name": "Storm Cloud Slate", "hex": "#4B5272", "usage": "Dramatic gale fronts & cliff shadows" },
+        { "name": "Sanctuary Amber", "hex": "#F7BC5A", "usage": "Cliff-face watch lanterns" },
+        { "name": "Ridge Pine", "hex": "#3B5B4A", "usage": "Valley slopes & cliffside greenery" }
+      ],
+      "guardrails": [
+        "Emphasize grand canyon verticality and wind currents scaled for soaring pigeon formations."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Soaring Over Pebble’s Canyons",
+          "src": "assets/admiral-pigeon-origins/book-1/chapter-10.png",
+          "alt": "Rescue pigeons flying across Pebble's cliffside valleys.",
+          "caption": "Planetary terrain, canyon scale, and mountain-sky palette."
+        }
+      ]
+    }
+  },
+  {
+    "id": "moon-luma",
+    "name": "Luma (Prism Galaxy Moon)",
+    "aliases": [
+      "Moon Luma",
+      "Crystal Cave on Luma"
+    ],
+    "kind": "planet",
+    "section": "cosmos",
+    "role": "Sunlit crystal-and-waterfall moon in the Prism Galaxy",
+    "summary": "A sparkling moon of violet crystal ridges, singing waterfalls, sunlit botanical terraces, and echoing Crystal Caves—home to Starling Academy and Pip's awakening.",
+    "appearance": "Luminous pastel skies arching above terraced white stone domes, giant faceted amethyst-and-aqua crystals emerging from mossy cliffs, and shimmering streams tumbling into rainbow pools.",
+    "image": "assets/prism-galaxy/cover.png",
+    "imageAlt": "The sunlit crystalline moon Luma shines behind Starling Academy, waterfalls, and glowing turquoise magic.",
+    "imagePosition": "50% 45%",
+    "storyIds": [
+      "prismGalaxy"
+    ],
+    "established": [
+      "Moon in the Prism Galaxy hosting Starling Academy and Crystal Cave, where Pip first learns to control blue-light magic with gentle guidance from Teacher Mira, Admiral Pigeon, and young Star Beard."
+    ],
+    "backstory": [
+      "Luma's natural crystal veins refract starlight into gentle prismatic rainbows all day long, making it the brightest harbor in the Prism Galaxy."
+    ],
+    "relationships": [
+      {
+        "name": "Starling Academy",
+        "detail": "Perched above Luma's waterfalls and crystal gardens."
+      },
+      {
+        "name": "Pip",
+        "detail": "First discovered blue-light magic on Luma's sunlit grounds."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "prismGalaxy",
+        "location": "Cover & Pages 1–24"
+      }
+    ],
+    "notes": [
+      "Keep Moon Luma (Prism Galaxy) distinct from Planet Luma Bloom (The Three Little Planets)."
+    ],
+    "production": {
+      "summary": "Keep Moon Luma radiant, prismatic, and crystalline—daytime sapphire skies, faceted violet crystals, cascading waterfalls, and warm sunlit stonework.",
+      "palette": [
+        { "name": "Luma Crystal Violet", "hex": "#8A68E2", "usage": "Crystalline cliffs & Crystal Cave formations" },
+        { "name": "Prism Sky Blue", "hex": "#5DA8EC", "usage": "Daytime skies & waterfall pools" },
+        { "name": "Porcelain Aqua", "hex": "#44C9D6", "usage": "Magical reflections & crystal light" },
+        { "name": "Sunbeam Gold", "hex": "#F8CD6A", "usage": "Warm sunlight & academy dome trim" },
+        { "name": "Terrace Emerald", "hex": "#4E9260", "usage": "Mossy ledges & lush botanical gardens" }
+      ],
+      "guardrails": [
+        "Always distinguish Moon Luma's bright daytime crystals from Planet Luma Bloom's twilight bell-flowers."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Luma’s Crystalline Horizon",
+          "src": "assets/prism-galaxy/cover.png",
+          "alt": "The Runaway Cup cover showing Luma's crystal spires and sunlit waterfalls.",
+          "caption": "Hero color harmony and crystalline terrain of Moon Luma."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Crystal Cave Interior",
+          "src": "assets/prism-galaxy/page-12.png",
+          "alt": "Inside Luma's shimmering Crystal Cave.",
+          "caption": "Crystalline interior light refraction reference."
+        }
+      ]
+    }
+  },
+  {
+    "id": "planet-pluto-caverns",
+    "name": "Pluto & the Frozen Crystal Caverns",
+    "aliases": [
+      "Pluto",
+      "Pluto's Ice Caverns"
+    ],
+    "kind": "planet",
+    "section": "cosmos",
+    "role": "Icy blue outer-rim world of glowing treasure caverns & asteroid fields",
+    "summary": "A dazzling frozen-blue outer-system world ringed with drifting icy asteroids, concealing radiant crystal caverns where the Sensei teaches, shadowy crystal creatures hum, and Star first joined the crew.",
+    "appearance": "Glacial sapphire-blue ice arches shimmering with ruby, emerald, and diamond crystals, outer asteroid belts glowing under distant starlight, and a warm golden treasure chest illuminating the cavern floor.",
+    "image": "assets/pluto-asteroids.png",
+    "imageAlt": "Icy blue asteroids drift before the gleaming frozen horizon of Pluto in deep starlight.",
+    "imagePosition": "50% 45%",
+    "storyIds": [
+      "pluto"
+    ],
+    "established": [
+      "Opening destination of The Treasure of Pluto and the Luminous Labyrinth, where Starbeard and Uni pass the icy asteroid field, meet the Sensei and Pluto's Crystal Creatures, and are joined by the loyal little blue companion JuJu named Star."
+    ],
+    "backstory": [
+      "Though far out at the quiet edge of the solar neighborhood, Pluto's heart-shaped glacier and crystal caverns sparkle brighter than any palace once you carry a warm lantern inside."
+    ],
+    "relationships": [
+      {
+        "name": "Star",
+        "detail": "First joined the crew in Pluto's icy caverns."
+      },
+      {
+        "name": "The Sensei",
+        "detail": "Teaches Space Samurai wisdom inside the crystal cavern."
+      },
+      {
+        "name": "Pluto's Crystal Creatures",
+        "detail": "The cavern's shy, humming residents."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "pluto",
+        "location": "Asteroid approach & ice cavern treasure spreads"
+      }
+    ],
+    "notes": [
+      "Pair cool glacial sapphire ice with sparkling multicolored gem glints and warm lantern gold."
+    ],
+    "production": {
+      "summary": "Keep Pluto crisp, icy, and jewel-lit—glacial sapphire caverns, frosted drifting asteroids, jewel-toned crystal walls, and warm golden treasure light.",
+      "palette": [
+        { "name": "Glacier Sapphire", "hex": "#2B68B8", "usage": "Frozen ice cavern arches & Pluto's surface" },
+        { "name": "Frost Cyan", "hex": "#8EE0FF", "usage": "Icy highlights & crystalline reflections" },
+        { "name": "Cavern Ruby", "hex": "#E04468", "usage": "Sparkling treasure gems & crystal facets" },
+        { "name": "Treasure Gold", "hex": "#FFD264", "usage": "Glowing cavern chest & lantern warmth" },
+        { "name": "Outer-Rim Navy", "hex": "#10183D", "usage": "Deep outer solar-system space" }
+      ],
+      "guardrails": [
+        "Balance crisp icy blues with jewel sparkles and warm golden glow so the caverns feel wondrous rather than bleak."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Pluto’s Icy Asteroid Approach",
+          "src": "assets/pluto-asteroids.png",
+          "alt": "Approaching Pluto through drifting icy asteroids.",
+          "caption": "Orbital approach and outer-system asteroid palette."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Pluto’s Crystal Treasure Cavern",
+          "src": "assets/pluto-treasure.png",
+          "alt": "Inside Pluto's sparkling blue ice cavern beside the glowing treasure chest.",
+          "caption": "Cavern interior ice textures, gem highlights, and Sensei staging."
+        }
+      ]
+    }
+  },
+  {
+    "id": "warm-underwear-wormhole",
+    "name": "The Warm Underwear Wormhole & Celestial Passageway",
+    "aliases": [
+      "Warm Underwear Wormhole",
+      "Celestial Passageway"
+    ],
+    "kind": "phenomenon",
+    "section": "cosmos",
+    "role": "Static-charged cozy cosmic shortcut of Sector Nine",
+    "summary": "A hilariously cozy, crackling lavender-and-gold wormhole sparked by static cling—connecting Sector Nine's shimmering Celestial Passageway straight to missing socks everywhere.",
+    "appearance": "A swirling vortex of electric lavender, warm dryer-gold light, crackling blue static sparks, and floating constellations of mismatched socks and drifting cozy textiles.",
+    "image": "assets/sock-caper-warm-underwear-wormhole.png",
+    "imageAlt": "A swirling lavender-and-gold static-charged cosmic wormhole glows brightly in deep space.",
+    "imagePosition": "50% 45%",
+    "storyIds": [
+      "sockCaper"
+    ],
+    "established": [
+      "Discovered during The Great Galactic Sock Caper when a cosmic static mystery pulls missing socks into a warm, crackling vortex along the Celestial Passageway."
+    ],
+    "backstory": [
+      "Astronomers have never formally explained why static-charged laundry creates miniature wormholes—though Admiral Pigeon insists it always happens right when you need a matching pair."
+    ],
+    "relationships": [
+      {
+        "name": "The Starlight Wanderer",
+        "detail": "Glides through the Celestial Passageway toward the wormhole."
+      },
+      {
+        "name": "The Great Galactic Sock Thief of Sector Nine",
+        "detail": "Long blamed in captain's tales for every sock swallowed by the vortex."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "sockCaper",
+        "location": "Celestial Passageway & Warm Underwear Wormhole spreads"
+      }
+    ],
+    "notes": [
+      "Keep the phenomenon playful, glowing, and cozy—warm gold light paired with playful static lavender."
+    ],
+    "production": {
+      "summary": "Keep the Warm Underwear Wormhole playful, luminous, and swirling—electric lavender vortices, golden stardust spirals, and crackling blue static arcs.",
+      "palette": [
+        { "name": "Static Lavender", "hex": "#B491FF", "usage": "Swirling vortex ribbons & nebula glow" },
+        { "name": "Dryer-Warm Gold", "hex": "#FFD678", "usage": "Bright wormhole core & cozy glow" },
+        { "name": "Spark Cyan", "hex": "#5FD9FF", "usage": "Playful static-electricity crackles" },
+        { "name": "Sector Nine Navy", "hex": "#121A46", "usage": "Surrounding starry deep space" },
+        { "name": "Sock Coral", "hex": "#F07E74", "usage": "Warm playful accent glints" }
+      ],
+      "guardrails": [
+        "Keep the vortex whimsical and inviting rather than menacing.",
+        "Always emphasize swirling circular motion and tiny crackling static sparks."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Warm Underwear Wormhole",
+          "src": "assets/sock-caper-warm-underwear-wormhole.png",
+          "alt": "The swirling static-charged Warm Underwear Wormhole.",
+          "caption": "Hero phenomenon palette and swirling vortex geometry."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Celestial Passageway",
+          "src": "assets/sock-caper-celestial-passageway.png",
+          "alt": "The Starlight Wanderer sailing through the shimmering Celestial Passageway.",
+          "caption": "Approaching star-stream and surrounding cosmic lighting."
+        }
+      ]
+    }
+  },
+  {
+    "id": "moon-sand-starwater-plains",
+    "name": "The Moon-Sand Starwater Plains",
+    "aliases": [
+      "Moon-Sand Plains",
+      "Starwater Desert"
+    ],
+    "kind": "planet",
+    "section": "cosmos",
+    "role": "Silvery twilight dunes hiding cool underground starwater springs",
+    "summary": "A serene, glowing moon-sand world of gentle silvery dunes, musical cacti, humming star-shells, and hidden pockets of sparkling starwater waiting for patient hands.",
+    "appearance": "Soft undulating silver-blue desert dunes sparkling under a giant starry sky, dotted with glowing star-shells, a cheerful singing cactus, and shimmering turquoise starwater rising from gentle excavations.",
+    "image": "assets/starwater-bottle-reveal.png",
+    "imageAlt": "Sparkling starlight water glows softly beneath the silvery twilight dunes of the Moon-Sand Plains.",
+    "imagePosition": "50% 45%",
+    "storyIds": [
+      "starwater"
+    ],
+    "established": [
+      "Setting of Starbeard and the Starwater, where Juliet, Starbeard, and Uni listen to the Sleepy Space Crab, Singing Cactus, and Humming Star-Shells, find a buried wooden spade, and dig patiently for cool sparkling starwater."
+    ],
+    "backstory": [
+      "The moon-sand plains reward curiosity and patience over hurry—when you listen quietly to the shells and cactus, the dunes themselves show where the sweetest starwater hides."
+    ],
+    "relationships": [
+      {
+        "name": "The Sleepy Space Crab",
+        "detail": "Quiet moon-sand resident who knows every cool dune."
+      },
+      {
+        "name": "The Singing Cactus",
+        "detail": "Musical neighbor cheering travelers across the dunes."
+      },
+      {
+        "name": "The Humming Star-Shells",
+        "detail": "Sing softly right beside the buried wooden spade."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "starwater",
+        "location": "Cover & Moon-Sand Starwater spreads"
+      }
+    ],
+    "notes": [
+      "Keep the dunes cool silvery moon-sand illuminated by turquoise starwater and warm golden lantern light."
+    ],
+    "production": {
+      "summary": "Keep the Moon-Sand Plains tranquil, silvery, and luminous—pale moonlit dunes, deep indigo skies, warm golden lantern light, and sparkling aqua starwater.",
+      "palette": [
+        { "name": "Moon-Sand Silver", "hex": "#C8D4EA", "usage": "Undulating twilight desert dunes" },
+        { "name": "Starwater Aqua", "hex": "#5CE6F5", "usage": "Glowing underground spring & bottle sparkle" },
+        { "name": "Dune Twilight Navy", "hex": "#141F4F", "usage": "Star-studded desert night sky" },
+        { "name": "Spade Amber", "hex": "#E2A653", "usage": "Wooden spade, lantern warmth & star-shell shimmer" },
+        { "name": "Cactus Sage", "hex": "#4E9A74", "usage": "Musical desert neighbor accents" }
+      ],
+      "guardrails": [
+        "Keep the desert cool and moonlit rather than hot scorching orange.",
+        "Always give starwater a sparkling liquid-starlight aqua glow."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Sparkling Starwater Reveal",
+          "src": "assets/starwater-bottle-reveal.png",
+          "alt": "Glowing starwater shining across the silvery moon-sand dunes.",
+          "caption": "Canonical moon-sand dune textures and glowing starwater palette."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Patient Dig on the Moon-Sand",
+          "src": "assets/starwater-patient-dig.png",
+          "alt": "Juliet, Starbeard, and Uni digging gently in the silvery dunes.",
+          "caption": "Ground-level sand highlights and starry twilight sky."
+        }
+      ]
+    }
+  }
+]

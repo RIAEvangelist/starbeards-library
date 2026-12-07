@@ -57,7 +57,7 @@ function buildProductionSection(entry) {
     const header = document.createElement('div');
     header.className = 'production-studio-header';
     header.append(el('p', 'Studio Model Sheets & Continuity Spec', 'character-eyebrow'));
-    const heading = el('h2', entry.name + ' — Art Bible & Character Sheets');
+    const heading = el('h2', entry.name + ' — Art Bible & Reference Sheets');
     heading.id = 'production-studio-title';
     header.append(heading);
     if (prod.summary) {
@@ -118,7 +118,7 @@ function buildProductionSection(entry) {
                 const img = document.createElement('img');
                 img.src = sheet.src;
                 img.alt = sheet.alt || sheet.title;
-                img.loading = 'lazy';
+                img.decoding = 'async';
                 btn.append(img);
                 btn.addEventListener('click', function onZoom() {
                     openLightbox(sheet);

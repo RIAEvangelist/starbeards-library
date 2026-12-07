@@ -54,7 +54,58 @@
       "Tansy remains alive throughout the trilogy.",
       "These fictional family details establish nothing about the author's real family."
     ],
-    "section": "character"
+    "section": "character",
+    "production": {
+      "summary": "Canonical storybook visual spec for Mother Tansy (Maker, repairer, and Pigeon's mother), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Crimson Velvet",
+          "hex": "#976F66",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Warm Timber",
+          "hex": "#43200C",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#8E4119",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Deep Crimson Velvet",
+          "hex": "#665453",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Bright Lantern Amber",
+          "hex": "#F2B476",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "An ordinary gray pigeon with natural wings and feet, a dark charcoal beak, and a small pale cere. Existing illustrations show her without clothing or worn accessories.",
+        "Tansy remains alive throughout the trilogy.",
+        "These fictional family details establish nothing about the author's real family."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Mother Tansy — Canonical Storybook Art",
+          "src": "assets/characters/mother-tansy.png",
+          "alt": "Young Pigeon sits in a millet bowl while his ordinary gray pigeon parents look on inside their blue-curtained home.",
+          "caption": "An ordinary gray pigeon with natural wings and feet, a dark charcoal beak, and a small pale cere. Existing illustrations show her without clothing or worn accessories."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Old Wing Cavern Family Nest",
+          "src": "assets/admiral-pigeon-origins/book-1/chapter-01.png",
+          "alt": "Old Wing Cavern Family Nest",
+          "caption": "Mother Tansy and Father Bram watching over young Pigeon in Old Wing Cavern."
+        }
+      ]
+    }
   },
   {
     "id": "father-bram",
@@ -111,7 +162,58 @@
       "Bram remains alive throughout the trilogy.",
       "Father Bram and Bramble are distinct identities."
     ],
-    "section": "character"
+    "section": "character",
+    "production": {
+      "summary": "Canonical storybook visual spec for Father Bram (Rooftop gardener and Pigeon's father), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Crimson Velvet",
+          "hex": "#3E1D11",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Deep Crimson Velvet",
+          "hex": "#763624",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#AB806D",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Crimson Velvet Accent",
+          "hex": "#8A6154",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Bright Lantern Amber",
+          "hex": "#EBAF79",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "An ordinary gray pigeon, shown slightly larger or taller than Tansy in existing art, with a charcoal beak and pale cere. He wears no clothes.",
+        "Bram remains alive throughout the trilogy.",
+        "Father Bram and Bramble are distinct identities."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Father Bram — Canonical Storybook Art",
+          "src": "assets/characters/father-bram.png",
+          "alt": "An exhausted Pigeon dozes by a breakfast bowl as Father Bram brings a seed cake and Gran Cora sits nearby.",
+          "caption": "An ordinary gray pigeon, shown slightly larger or taller than Tansy in existing art, with a charcoal beak and pale cere. He wears no clothes."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Breakfast After the Storm Rescue",
+          "src": "assets/admiral-pigeon-origins/book-1/chapter-11.png",
+          "alt": "Breakfast After the Storm Rescue",
+          "caption": "Father Bram bringing a seed cake to tired Pigeon beside Gran Cora."
+        }
+      ]
+    }
   },
   {
     "id": "gran-cora",
@@ -168,7 +270,51 @@
       "Cora remains alive throughout the trilogy.",
       "The manuscripts do not specify whether she is Tansy's mother or Bram's mother."
     ],
-    "section": "character"
+    "section": "character",
+    "production": {
+      "summary": "Canonical storybook visual spec for Gran Cora (Retired military messenger and family storyteller), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Crimson Velvet",
+          "hex": "#754D44",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Deep Crimson Velvet",
+          "hex": "#503232",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Cosmic Lavender",
+          "hex": "#A690BA",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Coral Ember",
+          "hex": "#AD7A6A",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Bright Coral Ember",
+          "hex": "#C9948F",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "An elderly ordinary gray pigeon with a slightly crooked tail feather. Art gives her softer silver head and brow feathers, a charcoal beak, and a pale cere. She can still fly competently and wears no costume or glasses.",
+        "Cora remains alive throughout the trilogy.",
+        "The manuscripts do not specify whether she is Tansy's mother or Bram's mother."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Gran Cora — Canonical Storybook Art",
+          "src": "assets/characters/gran-cora.png",
+          "alt": "Elderly gray pigeon Gran Cora with soft silver brow feathers studies the ancient route cloth.",
+          "caption": "An elderly ordinary gray pigeon with a slightly crooked tail feather. Art gives her softer silver head and brow feathers, a charcoal beak, and a pale cere. She can still fly competently and wears no costume or glasses."
+        }
+      ]
+    }
   },
   {
     "id": "messenger-fern",
@@ -220,7 +366,51 @@
       "No exact generation, dates, lifespan, or complete military career is established.",
       "The route cloth is a practical inherited map, not a prophecy or magical weapon."
     ],
-    "section": "character"
+    "section": "character",
+    "production": {
+      "summary": "Canonical storybook visual spec for Messenger Fern (Ancestor whose routes still guide the family), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Midnight Shadow",
+          "hex": "#281D10",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Warm Timber",
+          "hex": "#785237",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Cloud Mist",
+          "hex": "#9EA3AE",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Starlight Cream",
+          "hex": "#F3E5D1",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#B07D51",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "A female pigeon. Her individual plumage, age, and portrait are not specified by the manuscripts or illustration manifests.",
+        "No exact generation, dates, lifespan, or complete military career is established.",
+        "The route cloth is a practical inherited map, not a prophecy or magical weapon."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Messenger Fern — Canonical Storybook Art",
+          "src": "assets/characters/messenger-fern.png",
+          "alt": "Alert dove-gray pigeon Messenger Fern perches on a sunlit stone ledge beside a tiny tied message scroll and brass lantern.",
+          "caption": "A female pigeon. Her individual plumage, age, and portrait are not specified by the manuscripts or illustration manifests."
+        }
+      ]
+    }
   },
   {
     "id": "bramble",
@@ -277,7 +467,58 @@
       "Bramble is distinct from Father Bram.",
       "The pajama squid he retrieves is a passenger's stuffed toy, not his own living companion."
     ],
-    "section": "character"
+    "section": "character",
+    "production": {
+      "summary": "Canonical storybook visual spec for Bramble (Load handler, rescuer, and steadfast friend), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Midnight Shadow",
+          "hex": "#1A090A",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Crimson Velvet",
+          "hex": "#663F3E",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#C88462",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Deep Crimson Velvet",
+          "hex": "#925E55",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Crimson Velvet Accent",
+          "hex": "#49231D",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "A sturdy gray-brown pigeon. Existing art adds warm brown wing feathers, a muted violet throat, a broad build, pink-to-red feet, and the shared charcoal beak with pale cere. No clothing.",
+        "Bramble is distinct from Father Bram.",
+        "The pajama squid he retrieves is a passenger's stuffed toy, not his own living companion."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Bramble — Canonical Storybook Art",
+          "src": "assets/characters/bramble.png",
+          "alt": "Bramble's capsule tows Pigeon's powerless bubble through a rocky arch while Tiller leads the way.",
+          "caption": "A sturdy gray-brown pigeon. Existing art adds warm brown wing feathers, a muted violet throat, a broad build, pink-to-red feet, and the shared charcoal beak with pale cere. No clothing."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Towing Rescue Through the Arch",
+          "src": "assets/admiral-pigeon-origins/book-2/chapter-11.png",
+          "alt": "Towing Rescue Through the Arch",
+          "caption": "Bramble’s bubble towing Pigeon safely through the rocky asteroid arch."
+        }
+      ]
+    }
   },
   {
     "id": "tiller",
@@ -333,7 +574,50 @@
     "notes": [
       "His early rivalry resolves through earned cooperation, preserving his ability and dignity."
     ],
-    "section": "character"
+    "section": "character",
+    "production": {
+      "summary": "Canonical storybook visual spec for Tiller (Fast flyer and trusted scout), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Midnight Shadow",
+          "hex": "#271308",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Warm Timber",
+          "hex": "#844D2B",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#CD864C",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Coral Ember",
+          "hex": "#A1807C",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Bright Lantern Amber",
+          "hex": "#F8D194",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "A quick pigeon in the prose; existing art establishes a lean pale-gray body, subtle wing bars, a little silver-teal neck sheen, orange eyes, and natural uncostumed anatomy.",
+        "His early rivalry resolves through earned cooperation, preserving his ability and dignity."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Tiller — Canonical Storybook Art",
+          "src": "assets/characters/tiller.png",
+          "alt": "Lean pale-gray pigeon Tiller pilots his glowing brass-and-glass space capsule.",
+          "caption": "A quick pigeon in the prose; existing art establishes a lean pale-gray body, subtle wing bars, a little silver-teal neck sheen, orange eyes, and natural uncostumed anatomy."
+        }
+      ]
+    }
   },
   {
     "id": "sergeant-flint",
@@ -389,7 +673,50 @@
     "notes": [
       "Flint does not transfer to the Galactic Pigean Space Corps with the trio."
     ],
-    "section": "character"
+    "section": "character",
+    "production": {
+      "summary": "Canonical storybook visual spec for Sergeant Flint (Planetary Pigeon Airforce instructor), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Midnight Shadow",
+          "hex": "#1C0702",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Crimson Velvet",
+          "hex": "#4F3735",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Warm Timber",
+          "hex": "#672B05",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#C88653",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Deep Lantern Amber",
+          "hex": "#B5601E",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "An outwardly unremarkable pigeon with an arresting direct gaze. Art establishes a sturdy dark-slate body, charcoal beak and pale cere. His service does not give him clothing or a hat.",
+        "Flint does not transfer to the Galactic Pigean Space Corps with the trio."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Sergeant Flint — Canonical Storybook Art",
+          "src": "assets/characters/sergeant-flint.png",
+          "alt": "Sturdy dark-slate Sergeant Flint watches with an attentive, steady gaze.",
+          "caption": "An outwardly unremarkable pigeon with an arresting direct gaze. Art establishes a sturdy dark-slate body, charcoal beak and pale cere. His service does not give him clothing or a hat."
+        }
+      ]
+    }
   },
   {
     "id": "keeper-moss",
@@ -440,7 +767,51 @@
       "Moss is included among the fourteen rescued residents.",
       "She is distinct from Old Wing's unnamed cavern keeper and from Gran Cora."
     ],
-    "section": "character"
+    "section": "character",
+    "production": {
+      "summary": "Canonical storybook visual spec for Keeper Moss (Keeper of Lantern Ledge's watch hall), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Warm Timber",
+          "hex": "#3C261C",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Deep Warm Timber",
+          "hex": "#7B4E36",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#E8B98D",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Crimson Velvet",
+          "hex": "#7D676B",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Coral Ember",
+          "hex": "#A6847B",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "An elderly female pigeon. Individual plumage and a definitive portrait are not established; the linked illustration shows the watch-hall rescue context.",
+        "Moss is included among the fourteen rescued residents.",
+        "She is distinct from Old Wing's unnamed cavern keeper and from Gran Cora."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Keeper Moss — Canonical Storybook Art",
+          "src": "assets/characters/keeper-moss.png",
+          "alt": "Elderly gray pigeon Keeper Moss leans gently over the route cloth inside the lantern-lit watch hall.",
+          "caption": "An elderly female pigeon. Individual plumage and a definitive portrait are not established; the linked illustration shows the watch-hall rescue context."
+        }
+      ]
+    }
   },
   {
     "id": "button",
@@ -491,7 +862,51 @@
       "Button is separate from the two very young initial basket passengers.",
       "No exact age or later military career is established."
     ],
-    "section": "character"
+    "section": "character",
+    "production": {
+      "summary": "Canonical storybook visual spec for Button (Young Lantern Ledge resident), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Crimson Velvet",
+          "hex": "#7C5C60",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Deep Crimson Velvet",
+          "hex": "#481F10",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Coral Ember",
+          "hex": "#A87669",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Starbeard Navy",
+          "hex": "#33364D",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Celestial Blue",
+          "hex": "#6C749F",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "A small young pigeon; art shows fluffy gray feathers, orange-brown eyes, a little teal at the throat, pink feet, and a charcoal beak with pale cere.",
+        "Button is separate from the two very young initial basket passengers.",
+        "No exact age or later military career is established."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Button — Canonical Storybook Art",
+          "src": "assets/characters/button.png",
+          "alt": "Small fluffy gray pigeon Button takes a brave step toward the rain-streaked doorway.",
+          "caption": "A small young pigeon; art shows fluffy gray feathers, orange-brown eyes, a little teal at the throat, pink feet, and a charcoal beak with pale cere."
+        }
+      ]
+    }
   },
   {
     "id": "captain-vela",
@@ -547,7 +962,58 @@
       "Authoritative manuscript title: Captain Vela.",
       "Book Two's chapter 5 and 12 art prompts incorrectly call her Commander Vela; those prompt labels do not change her rank."
     ],
-    "section": "character"
+    "section": "character",
+    "production": {
+      "summary": "Canonical storybook visual spec for Captain Vela (Captain of Homeward), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Crimson Velvet",
+          "hex": "#55342D",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#D2A388",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Deep Lantern Amber",
+          "hex": "#A1552C",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Lantern Amber Accent",
+          "hex": "#CC733B",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Starlight Gold",
+          "hex": "#FBE9B0",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "A dark-gray female pigeon with a small notch in her beak and an unhurried walk. Charcoal beak, pale cere, natural anatomy, no uniform or hat.",
+        "Authoritative manuscript title: Captain Vela.",
+        "Book Two's chapter 5 and 12 art prompts incorrectly call her Commander Vela; those prompt labels do not change her rank."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Captain Vela — Canonical Storybook Art",
+          "src": "assets/characters/captain-vela.png",
+          "alt": "Captain Vela stands beside Pigeon's new command perch as Bramble, Tiller, and Nib gather for his promotion.",
+          "caption": "A dark-gray female pigeon with a small notch in her beak and an unhurried walk. Charcoal beak, pale cere, natural anatomy, no uniform or hat."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Command Perch Promotion on Homeward",
+          "src": "assets/admiral-pigeon-origins/book-2/chapter-12.png",
+          "alt": "Command Perch Promotion on Homeward",
+          "caption": "Captain Vela presiding over Pigeon’s promotion aboard Homeward."
+        }
+      ]
+    }
   },
   {
     "id": "doctor-nib",
@@ -607,7 +1073,58 @@
       "Stardew gel and splat pods are fantastical; provide no real fabrication recipe.",
       "Splat pods obscure lenses temporarily and do not disable every instrument or engine."
     ],
-    "section": "character"
+    "section": "character",
+    "production": {
+      "summary": "Canonical storybook visual spec for Dr. Nib (Space-corps engineer and splat-pod inventor), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Crimson Velvet",
+          "hex": "#692E16",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Deep Crimson Velvet",
+          "hex": "#33140C",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Crimson Velvet Accent",
+          "hex": "#924D3A",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Stone Silver",
+          "hex": "#98888E",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#D78D5C",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "A small ordinary gray pigeon, shown with tousled crown feathers. Charcoal beak and pale cere; no glasses, goggles, lab coat, gloves, or worn tools.",
+        "Stardew gel and splat pods are fantastical; provide no real fabrication recipe.",
+        "Splat pods obscure lenses temporarily and do not disable every instrument or engine."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Dr. Nib — Canonical Storybook Art",
+          "src": "assets/characters/doctor-nib.png",
+          "alt": "Nib examines glowing freight lamps from a closed maintenance capsule while Tiller scouts nearby.",
+          "caption": "A small ordinary gray pigeon, shown with tousled crown feathers. Charcoal beak and pale cere; no glasses, goggles, lab coat, gloves, or worn tools."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Inspecting Gate Freight Lamps",
+          "src": "assets/admiral-pigeon-origins/book-3/chapter-06.png",
+          "alt": "Inspecting Gate Freight Lamps",
+          "caption": "Dr. Nib checking colored signal lamps from a sealed maintenance bubble."
+        }
+      ]
+    }
   },
   {
     "id": "commander-grint",
@@ -656,7 +1173,51 @@
     ],
     "section": "character",
     "portraitNeedsSolo": true,
-    "portraitFocusNote": "Command ship view · solo portrait queued"
+    "portraitFocusNote": "Command ship view · solo portrait queued",
+    "production": {
+      "summary": "Canonical storybook visual spec for Commander Grint (Iron Talon commander at Larkspur Passage), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Midnight Shadow",
+          "hex": "#171018",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Cosmic Lavender",
+          "hex": "#30318F",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Crimson Velvet",
+          "hex": "#6B3C37",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Nebula Plum",
+          "hex": "#917282",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Twilight Indigo",
+          "hex": "#5D5179",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "The manuscripts do not specify Grint's species or personal appearance. The illustration shows an Iron Talon patrol ship, not a portrait of him.",
+        "Grint is explicitly distinct from Lieutenant Rusk.",
+        "His species, later fate, and personal relationship with Clang are not established."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Commander Grint — Canonical Storybook Art",
+          "src": "assets/admiral-pigeon-origins/book-2/chapter-08.png",
+          "alt": "An Iron Talon patrol ship opens a second observation lens after pigeons smear its front window.",
+          "caption": "The manuscripts do not specify Grint's species or personal appearance. The illustration shows an Iron Talon patrol ship, not a portrait of him."
+        }
+      ]
+    }
   },
   {
     "id": "marshal-clang",
@@ -713,7 +1274,52 @@
       "His ships retain instruments, radio, engines, and cleaning systems during the splat attacks.",
       "No death, escape after surrender, or later political career is established."
     ],
-    "section": "character"
+    "section": "character",
+    "production": {
+      "summary": "Canonical storybook visual spec for Marshal Clang (Commander of the Iron Talon Fleet), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Midnight Shadow",
+          "hex": "#171427",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Celestial Blue",
+          "hex": "#214194",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Cosmic Lavender",
+          "hex": "#A2A0C9",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Nebula Plum",
+          "hex": "#492C3C",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Deep Celestial Blue",
+          "hex": "#5C66AF",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "Clang's species and body are unspecified. His flagship, Crown of Order, resembles an enormous black teapot with cannons and polished observation lenses.",
+        "Do not assign an inherently evil species to the Iron Talon Fleet.",
+        "His ships retain instruments, radio, engines, and cleaning systems during the splat attacks.",
+        "No death, escape after surrender, or later political career is established."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Marshal Clang — Canonical Storybook Art",
+          "src": "assets/characters/marshal-clang.png",
+          "alt": "Marshal Clang’s enormous black teapot-shaped flagship Crown of Order looms in deep space.",
+          "caption": "Clang's species and body are unspecified. His flagship, Crown of Order, resembles an enormous black teapot with cannons and polished observation lenses."
+        }
+      ]
+    }
   },
   {
     "id": "captain-hobb",
@@ -763,7 +1369,50 @@
     "notes": [
       "Do not merge Hobb with the unnamed exhausted captain who falls asleep at Mallow; that captain's identity is unspecified."
     ],
-    "section": "character"
+    "section": "character",
+    "production": {
+      "summary": "Canonical storybook visual spec for Captain Hobb (Captain of Kettle), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Midnight Shadow",
+          "hex": "#281B18",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Starbeard Navy",
+          "hex": "#0D2872",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Crimson Velvet",
+          "hex": "#544246",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#8D623C",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Deep Starbeard Navy",
+          "hex": "#4B5B86",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "A male captain whose species and personal appearance are unspecified. Kettle is an old practical freighter with prominent water tanks.",
+        "Do not merge Hobb with the unnamed exhausted captain who falls asleep at Mallow; that captain's identity is unspecified."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Captain Hobb — Canonical Storybook Art",
+          "src": "assets/characters/captain-hobb.png",
+          "alt": "Captain Hobb’s sturdy weathered freighter Kettle rests among asteroids with its prominent blue riveted water tanks.",
+          "caption": "A male captain whose species and personal appearance are unspecified. Kettle is an old practical freighter with prominent water tanks."
+        }
+      ]
+    }
   },
   {
     "id": "captain-marr",
@@ -815,7 +1464,50 @@
     ],
     "section": "character",
     "portraitNeedsSolo": true,
-    "portraitFocusNote": "Freighter Teacup view · solo portrait queued"
+    "portraitFocusNote": "Freighter Teacup view · solo portrait queued",
+    "production": {
+      "summary": "Canonical storybook visual spec for Captain Marr (Fieldmouse captain of Teacup), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Twilight Indigo",
+          "hex": "#1C1E46",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Starbeard Navy",
+          "hex": "#253583",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Celestial Blue",
+          "hex": "#355ABE",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Nebula Plum",
+          "hex": "#6D3B53",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Coral Ember",
+          "hex": "#9A6354",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "A female fieldmouse. The prose does not establish specific fur coloring or clothing. Her vessel is a large freighter, not literally a teacup.",
+        "Marr is distinct from Lantern's unnamed captain and its young fieldmouse passenger."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Captain Marr — Canonical Storybook Art",
+          "src": "assets/admiral-pigeon-origins/book-3/chapter-02.png",
+          "alt": "Civilian freighters, including the large Teacup, wait near Bellflower Gate as three pigeon capsules watch the approach.",
+          "caption": "A female fieldmouse. The prose does not establish specific fur coloring or clothing. Her vessel is a large freighter, not literally a teacup."
+        }
+      ]
+    }
   },
   {
     "id": "lieutenant-rusk",
@@ -862,7 +1554,51 @@
       "Rusk is a moth and is distinct from Commander Grint.",
       "His later aid is established; a formal change of allegiance or future commission is not."
     ],
-    "section": "character"
+    "section": "character",
+    "production": {
+      "summary": "Canonical storybook visual spec for Lieutenant Rusk (Iron Talon officer rescued at Bellflower Gate), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Midnight Shadow",
+          "hex": "#2D1207",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Nebula Plum",
+          "hex": "#433248",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#E99B54",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Warm Timber",
+          "hex": "#5F2E17",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Deep Lantern Amber",
+          "hex": "#B25F29",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "A male moth with antennae and natural insect anatomy. The illustrations describe a small fuzzy body and feathery antennae.",
+        "Rusk is a moth and is distinct from Commander Grint.",
+        "His later aid is established; a formal change of allegiance or future commission is not."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Lieutenant Rusk — Canonical Storybook Art",
+          "src": "assets/characters/lieutenant-rusk.png",
+          "alt": "Fuzzy moth Lieutenant Rusk with wide feathery antennae stands alert in a warm brass doorway.",
+          "caption": "A male moth with antennae and natural insect anatomy. The illustrations describe a small fuzzy body and feathery antennae."
+        }
+      ]
+    }
   },
   {
     "id": "lantern-captain",
@@ -913,7 +1649,51 @@
       "She has no established personal name.",
       "Do not merge her with Captain Marr or the unnamed tired captain at Mallow."
     ],
-    "section": "character"
+    "section": "character",
+    "production": {
+      "summary": "Canonical storybook visual spec for Lantern's captain (Captain of the Hearth Convoy's clinic ship), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Midnight Shadow",
+          "hex": "#1D1718",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Celestial Blue",
+          "hex": "#1E40A1",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Warm Timber",
+          "hex": "#624227",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Deep Warm Timber",
+          "hex": "#7A6054",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#F4AA42",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "An unnamed female captain. Species, clothing, and individual visual traits are unspecified.",
+        "She has no established personal name.",
+        "Do not merge her with Captain Marr or the unnamed tired captain at Mallow."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Lantern's captain — Canonical Storybook Art",
+          "src": "assets/characters/lantern-captain.png",
+          "alt": "The warm amber-lit convoy clinic ship Lantern sails steadily through deep asteroid space.",
+          "caption": "An unnamed female captain. Species, clothing, and individual visual traits are unspecified."
+        }
+      ]
+    }
   },
   {
     "id": "apricot-captain",
@@ -964,7 +1744,51 @@
       "No personal name or species is established.",
       "The captain who falls asleep at Mallow is not explicitly identified as Apricot's captain."
     ],
-    "section": "character"
+    "section": "character",
+    "production": {
+      "summary": "Canonical storybook visual spec for Apricot's captain (Captain of the lead Hearth Convoy freighter), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Midnight Shadow",
+          "hex": "#251E28",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Starbeard Navy",
+          "hex": "#062569",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#9C6135",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Crimson Velvet",
+          "hex": "#554145",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Bright Lantern Amber",
+          "hex": "#D1B383",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "An unnamed captain with no specified gender, species, or individual appearance. Apricot has mismatched loading doors.",
+        "No personal name or species is established.",
+        "The captain who falls asleep at Mallow is not explicitly identified as Apricot's captain."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Apricot's captain — Canonical Storybook Art",
+          "src": "assets/characters/apricot-captain.png",
+          "alt": "The plucky convoy freighter Apricot shows its distinctive mismatched apricot-red and green cargo loading doors.",
+          "caption": "An unnamed captain with no specified gender, species, or individual appearance. Apricot has mismatched loading doors."
+        }
+      ]
+    }
   },
   {
     "id": "paper-bird-passenger",
@@ -1012,7 +1836,59 @@
       "The paper bird is an inanimate keepsake.",
       "The illustration's comforting wing gesture is staging beyond the prose's recorded conversation."
     ],
-    "section": "character"
+    "section": "character",
+    "production": {
+      "summary": "Canonical storybook visual spec for The paper-bird passenger (Young fieldmouse aboard Lantern), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Lantern Amber",
+          "hex": "#B37B62",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Warm Timber",
+          "hex": "#5F2E15",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Deep Lantern Amber",
+          "hex": "#974E27",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Lantern Amber Accent",
+          "hex": "#DA8042",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Bright Lantern Amber",
+          "hex": "#F8D598",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "A young female fieldmouse. Existing art shows a small brown mouse with rounded ears holding a folded white paper bird.",
+        "She remains unnamed and is distinct from Captain Marr.",
+        "The paper bird is an inanimate keepsake.",
+        "The illustration's comforting wing gesture is staging beyond the prose's recorded conversation."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The paper-bird passenger — Canonical Storybook Art",
+          "src": "assets/characters/paper-bird-passenger.png",
+          "alt": "A worried fieldmouse child holds a folded white paper bird beside Pigeon in Lantern's warm cabin.",
+          "caption": "A young female fieldmouse. Existing art shows a small brown mouse with rounded ears holding a folded white paper bird."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Aboard Clinic Ship Lantern",
+          "src": "assets/admiral-pigeon-origins/book-2/chapter-07.png",
+          "alt": "Aboard Clinic Ship Lantern",
+          "caption": "The young fieldmouse holding a folded white paper bird beside Pigeon inside Lantern."
+        }
+      ]
+    }
   },
   {
     "id": "young-beetle-pilot",
@@ -1058,7 +1934,50 @@
     "notes": [
       "No formal defection, later rank, or exact age is established."
     ],
-    "section": "character"
+    "section": "character",
+    "production": {
+      "summary": "Canonical storybook visual spec for The young beetle pilot (Pilot of Rusk's damaged landing boat), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Midnight Shadow",
+          "hex": "#25130A",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Crimson Velvet",
+          "hex": "#482B26",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Twilight Indigo",
+          "hex": "#4A427F",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Deep Crimson Velvet",
+          "hex": "#915C51",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#D3AE82",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "A very young male beetle with natural insect anatomy. No specific shell color, clothing, or personal name is established.",
+        "No formal defection, later rank, or exact age is established."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The young beetle pilot — Canonical Storybook Art",
+          "src": "assets/characters/young-beetle-pilot.png",
+          "alt": "The very young glossy dark-bronze beetle pilot sits attentively behind warm amber-lit brass cockpit controls.",
+          "caption": "A very young male beetle with natural insect anatomy. No specific shell color, clothing, or personal name is established."
+        }
+      ]
+    }
   },
   {
     "id": "independent-cruiser-captain",
@@ -1105,7 +2024,51 @@
       "The captain in chapters 8 and 9 is explicitly the same independently turning captain.",
       "No personal name, species, or postwar career is established."
     ],
-    "section": "character"
+    "section": "character",
+    "production": {
+      "summary": "Canonical storybook visual spec for The independent cruiser captain (Iron Talon captain who acts without Clang's permission), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Warm Timber",
+          "hex": "#3C2417",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Celestial Blue",
+          "hex": "#3863BC",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Deep Celestial Blue",
+          "hex": "#124599",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#B98F71",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Crimson Velvet",
+          "hex": "#816660",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "An unnamed female captain whose species and bodily appearance are unspecified. She commands the cruiser on the right of the battle formation.",
+        "The captain in chapters 8 and 9 is explicitly the same independently turning captain.",
+        "No personal name, species, or postwar career is established."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The independent cruiser captain — Canonical Storybook Art",
+          "src": "assets/characters/independent-cruiser-captain.png",
+          "alt": "The sleek independent cruiser glides through deep space beside Bellflower Gate.",
+          "caption": "An unnamed female captain whose species and bodily appearance are unspecified. She commands the cruiser on the right of the battle formation."
+        }
+      ]
+    }
   },
   {
     "id": "bellhouse-worker-leader",
@@ -1152,7 +2115,51 @@
       "Species and anatomical tool-use details are unspecified; the toolbox is established.",
       "She is not assigned a military rank or personal name in the manuscript."
     ],
-    "section": "character"
+    "section": "character",
+    "production": {
+      "summary": "Canonical storybook visual spec for The Bellhouse worker leader (Leader of the gate workers returning to their station), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Lantern Amber",
+          "hex": "#F9C681",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Crimson Velvet",
+          "hex": "#392A2D",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Deep Crimson Velvet",
+          "hex": "#694941",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Stone Silver",
+          "hex": "#887F94",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Bright Lantern Amber",
+          "hex": "#CB9B76",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "An unnamed female worker whose species is unspecified. Her identifying object is a battered toolbox tied shut with string, carried aboard the recovery ship.",
+        "Species and anatomical tool-use details are unspecified; the toolbox is established.",
+        "She is not assigned a military rank or personal name in the manuscript."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Bellhouse worker leader — Canonical Storybook Art",
+          "src": "assets/characters/bellhouse-worker-leader.png",
+          "alt": "The determined Bellhouse worker leader carries her battered red toolbox tied shut with string down the bright evacuation corridor.",
+          "caption": "An unnamed female worker whose species is unspecified. Her identifying object is a battered toolbox tied shut with string, carried aboard the recovery ship."
+        }
+      ]
+    }
   },
   {
     "id": "tortoise-governor",
@@ -1195,7 +2202,51 @@
       "Governor is a descriptive directory label, not an established formal title.",
       "The moon, precise offense, and personal name remain open."
     ],
-    "section": "character"
+    "section": "character",
+    "production": {
+      "summary": "Canonical storybook visual spec for The tortoise governor (Entire government of an unnamed moon), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Warm Timber",
+          "hex": "#45270F",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Starbeard Navy",
+          "hex": "#233173",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#A16B43",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Deep Warm Timber",
+          "hex": "#755239",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Bright Lantern Amber",
+          "hex": "#B3846F",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "A tortoise. No specific size, shell coloring, gender, clothing, or portrait is established.",
+        "Governor is a descriptive directory label, not an established formal title.",
+        "The moon, precise offense, and personal name remain open."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The tortoise governor — Canonical Storybook Art",
+          "src": "assets/characters/tortoise-governor.png",
+          "alt": "A wise elderly tortoise governor rests beside a glowing star chart with Bellflower Gate shining through the porthole behind.",
+          "caption": "A tortoise. No specific size, shell coloring, gender, clothing, or portrait is established."
+        }
+      ]
+    }
   },
   {
     "id": "old-wing-cavern-keeper",
@@ -1242,7 +2293,51 @@
       "Distinct from Keeper Moss at Lantern Ledge.",
       "The later station keeper who amends official maps may be this individual; the text does not confirm or reject that identity."
     ],
-    "section": "character"
+    "section": "character",
+    "production": {
+      "summary": "Canonical storybook visual spec for The Old Wing cavern keeper (Keeper of current mountain-route knowledge), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Warm Timber",
+          "hex": "#402D24",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Slate Charcoal",
+          "hex": "#68585E",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#A76022",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Deep Warm Timber",
+          "hex": "#773F21",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Deep Lantern Amber",
+          "hex": "#987463",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "The keeper's individual species, gender, and visual traits are not explicitly described in the relevant scene.",
+        "Distinct from Keeper Moss at Lantern Ledge.",
+        "The later station keeper who amends official maps may be this individual; the text does not confirm or reject that identity."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Old Wing cavern keeper — Canonical Storybook Art",
+          "src": "assets/characters/old-wing-cavern-keeper.png",
+          "alt": "Old Wing Cavern’s watch keepers stand beside warm glowing brass lanterns and woven rescue baskets.",
+          "caption": "The keeper's individual species, gender, and visual traits are not explicitly described in the relevant scene."
+        }
+      ]
+    }
   },
   {
     "id": "storm-warning-messenger",
@@ -1290,7 +2385,50 @@
     ],
     "section": "character",
     "portraitNeedsSolo": true,
-    "portraitFocusNote": "Old Wing storm scene · solo portrait queued"
+    "portraitFocusNote": "Old Wing storm scene · solo portrait queued",
+    "production": {
+      "summary": "Canonical storybook visual spec for The storm-warning messenger (Flyer who brings Lantern Ledge's distress report), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Midnight Shadow",
+          "hex": "#2A1206",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Twilight Indigo",
+          "hex": "#564A61",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#AA643D",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Warm Timber",
+          "hex": "#72381A",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Bright Lantern Amber",
+          "hex": "#CF9E86",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "A female pigeon messenger, arriving breathless and gripping the landing rail. Individual feather colors and accessories are unspecified; ordinary pigeon anatomy applies.",
+        "She has no established name or later identified appearance."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The storm-warning messenger — Canonical Storybook Art",
+          "src": "assets/admiral-pigeon-origins/book-1/chapter-06.png",
+          "alt": "Pigeon and Gran Cora watch the blue curtain move unusually as storm clouds gather beyond Old Wing Cavern.",
+          "caption": "A female pigeon messenger, arriving breathless and gripping the landing rail. Individual feather colors and accessories are unspecified; ordinary pigeon anatomy applies."
+        }
+      ]
+    }
   },
   {
     "id": "old-wing-neighbors-and-rescuers",
@@ -1369,7 +2507,52 @@
       "No identity is inferred between Cora's captain acquaintance, the spoon's owner, and Pigeon's grandfather.",
       "The cavern keeper and station keeper may be one person; the manuscripts leave this open."
     ],
-    "section": "community"
+    "section": "place",
+    "production": {
+      "summary": "Canonical storybook visual spec for Old Wing's neighbors and rescuers (Remembered relatives, cavern neighbors, and the storm-rescue community), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Midnight Shadow",
+          "hex": "#130C0C",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#8F5230",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Starbeard Navy",
+          "hex": "#2A4875",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Celestial Blue",
+          "hex": "#8998B8",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Warm Timber",
+          "hex": "#61301A",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "The onstage community is described as pigeons with natural anatomy. Individual appearances are mostly unstated; shared art conventions give pigeons charcoal beaks and pale ceres without clothing.",
+        "This is a coverage group, not a claim that every role mention identifies a different person.",
+        "Pigeon's grandfather's name, living status, and precise family branch remain unspecified.",
+        "No identity is inferred between Cora's captain acquaintance, the spoon's owner, and Pigeon's grandfather."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Old Wing's neighbors and rescuers — Canonical Storybook Art",
+          "src": "assets/admiral-pigeon-origins/book-1/chapter-10.png",
+          "alt": "A rope-supported basket carries Button and a sleeping youngster across a mountain gap while the rescue flock waits and assists.",
+          "caption": "The onstage community is described as pigeons with natural anatomy. Individual appearances are mostly unstated; shared art conventions give pigeons charcoal beaks and pale ceres without clothing."
+        }
+      ]
+    }
   },
   {
     "id": "hearth-convoy-crews-and-neighbors",
@@ -1452,7 +2635,51 @@
       "Role instances remain unmerged when their identities are uncertain; the record does not assert that every voice is a distinct confirmed recurring character.",
       "The folded paper bird is an inanimate gift, not an additional passenger or sentient being."
     ],
-    "section": "community"
+    "section": "place",
+    "production": {
+      "summary": "Canonical storybook visual spec for The Hearth Convoy's crews and neighbors (Travelers, working crews, and briefly glimpsed people around Larkspur and Mallow), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Twilight Indigo",
+          "hex": "#3D3574",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Nebula Plum",
+          "hex": "#341E27",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Warm Timber",
+          "hex": "#7B3B1B",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Crimson Velvet",
+          "hex": "#976C5F",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#A55627",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "An interplanetary supporting cast. Most individuals have no specified species or appearance; the paper-bird child is a fieldmouse and Homeward's recurring flyers are ordinary pigeons.",
+        "Role instances remain unmerged when their identities are uncertain; the record does not assert that every voice is a distinct confirmed recurring character.",
+        "The folded paper bird is an inanimate gift, not an additional passenger or sentient being."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Hearth Convoy's crews and neighbors — Canonical Storybook Art",
+          "src": "assets/admiral-pigeon-origins/book-2/chapter-05.png",
+          "alt": "Pigeon and his companions examine a pictorial map of the three convoy ships trapped near a broken moon.",
+          "caption": "An interplanetary supporting cast. Most individuals have no specified species or appearance; the paper-bird child is a fieldmouse and Homeward's recurring flyers are ordinary pigeons."
+        }
+      ]
+    }
   },
   {
     "id": "bellflower-gate-crews-and-rescuers",
@@ -1535,6 +2762,51 @@
       "The pajama squid and its Bed Admiral title belong to a stuffed toy with no established sentience.",
       "The pigeons are pivotal participants in a combined victory, not the sole people ending the war."
     ],
-    "section": "community"
+    "section": "place",
+    "production": {
+      "summary": "Canonical storybook visual spec for Bellflower Gate's crews and rescuers (The many wings and working crews behind the open gate), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Celestial Blue",
+          "hex": "#2C49A6",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Deep Celestial Blue",
+          "hex": "#4975E3",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Crimson Velvet",
+          "hex": "#5B2E1D",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Deep Crimson Velvet",
+          "hex": "#91573F",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Twilight Indigo",
+          "hex": "#292850",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "A mixed allied, civilian, and enemy cast. Pigeon flyers retain ordinary natural anatomy and use sealed capsules outside ships; most other briefly mentioned people's species are unspecified.",
+        "Brief similar roles may belong to previously mentioned individuals; no unconfirmed identity merger or invented separation is asserted.",
+        "The pajama squid and its Bed Admiral title belong to a stuffed toy with no established sentience.",
+        "The pigeons are pivotal participants in a combined victory, not the sole people ending the war."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Bellflower Gate's crews and rescuers — Canonical Storybook Art",
+          "src": "assets/characters/bellflower-gate-crews-and-rescuers.png",
+          "alt": "Allied vessels and civilian transports stream safely through the glowing floral ring of Bellflower Gate.",
+          "caption": "A mixed allied, civilian, and enemy cast. Pigeon flyers retain ordinary natural anatomy and use sealed capsules outside ships; most other briefly mentioned people's species are unspecified."
+        }
+      ]
+    }
   }
 ]

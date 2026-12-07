@@ -40,7 +40,47 @@
       "Static Cling is humorous personification in dialogue. It is not established as an independent living cousin.",
       "Starbeard's accidental carrying of Uni's sock does not establish that he is the legendary thief."
     ],
-    "section": "character"
+    "section": "character",
+    "production": {
+      "summary": "Canonical storybook visual spec for The Great Galactic Sock Thief of Sector Nine (A feared figure in the captain's stories), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Midnight Shadow",
+          "hex": "#11121D",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Warm Timber",
+          "hex": "#462A1B",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Crimson Velvet",
+          "hex": "#715245",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#A88159",
+          "usage": "Depth shadow & grounding contrast"
+        }
+      ],
+      "guardrails": [
+        "No appearance is described. The Sock Thief is discussed and suspected, never seen in this adventure.",
+        "The new backstory is explicitly an in-world legend, not a confirmed off-page crime.",
+        "Static Cling is humorous personification in dialogue. It is not established as an independent living cousin.",
+        "Starbeard's accidental carrying of Uni's sock does not establish that he is the legendary thief."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Great Galactic Sock Thief of Sector Nine — Canonical Storybook Art",
+          "src": "assets/characters/great-galactic-sock-thief.png",
+          "alt": "A starry purple sock drifts on a trail of stardust toward a glowing cosmic keyhole as a mysterious cloak tip vanishes inside.",
+          "caption": "No appearance is described. The Sock Thief is discussed and suspected, never seen in this adventure."
+        }
+      ]
+    }
   },
   {
     "id": "sensei",
@@ -90,7 +130,58 @@
       "Sensei is a title; no personal name or home world is established.",
       "He is distinct from the Lumi elder and the cosmic elder in the shared dream."
     ],
-    "section": "character"
+    "section": "character",
+    "production": {
+      "summary": "Canonical storybook visual spec for The Sensei (Teacher of the Space Samurai ways), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Midnight Shadow",
+          "hex": "#0D1425",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Crimson Velvet",
+          "hex": "#512F31",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Twilight Indigo",
+          "hex": "#69617B",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Starbeard Navy",
+          "hex": "#374677",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#9D654B",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "The manuscript describes a robed man carrying a sword made of light. The existing Pluto illustration depicts an older man with long silver hair tied high, a long silver beard, and a dark blue robe patterned in gold.",
+        "Sensei is a title; no personal name or home world is established.",
+        "He is distinct from the Lumi elder and the cosmic elder in the shared dream."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Sensei — Canonical Storybook Art",
+          "src": "assets/characters/sensei.png",
+          "alt": "The silver-haired Sensei stands beside Starbeard and Uni in Pluto's blue ice cavern near a chest of gems.",
+          "caption": "The manuscript describes a robed man carrying a sword made of light. The existing Pluto illustration depicts an older man with long silver hair tied high, a long silver beard, and a dark blue robe patterned in gold."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Pluto Ice Cavern Meeting",
+          "src": "assets/pluto-treasure.png",
+          "alt": "Pluto Ice Cavern Meeting",
+          "caption": "The Sensei welcoming Starbeard and Uni inside Pluto’s crystal treasure cavern."
+        }
+      ]
+    }
   },
   {
     "id": "space-samurai",
@@ -132,7 +223,51 @@
       "This is a named tradition in the story, not a newly invented on-page crowd.",
       "Keep any future ranks or ceremonies separate from Starbeard's established lesson."
     ],
-    "section": "community"
+    "section": "place",
+    "production": {
+      "summary": "Canonical storybook visual spec for The Space Samurai (An ancient teaching tradition), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Starbeard Navy",
+          "hex": "#0A1D41",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Celestial Blue",
+          "hex": "#2F699C",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Deep Celestial Blue",
+          "hex": "#488EBD",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Deep Starbeard Navy",
+          "hex": "#193F6E",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Bright Celestial Blue",
+          "hex": "#68B0D2",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "The story gives the wider tradition no uniform or shared physical appearance. The Sensei's robe and sword belong to his individual depiction.",
+        "This is a named tradition in the story, not a newly invented on-page crowd.",
+        "Keep any future ranks or ceremonies separate from Starbeard's established lesson."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Space Samurai — Canonical Storybook Art",
+          "src": "assets/characters/space-samurai.png",
+          "alt": "Two ceremonial swords of golden light rest peacefully crossed atop an icy stone altar in Pluto’s blue ice sanctuary.",
+          "caption": "The story gives the wider tradition no uniform or shared physical appearance. The Sensei's robe and sword belong to his individual depiction."
+        }
+      ]
+    }
   },
   {
     "id": "pluto-crystal-creatures",
@@ -178,7 +313,51 @@
       "Treat them as residents encountered along the route, not proven villains.",
       "These living creatures are distinct from the nonliving dragon-shaped crystal landmark in The Runaway Cup."
     ],
-    "section": "community"
+    "section": "place",
+    "production": {
+      "summary": "Canonical storybook visual spec for Pluto's Crystal Creatures (The cavern's humming residents), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Celestial Blue",
+          "hex": "#1E5191",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Deep Celestial Blue",
+          "hex": "#376FAF",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Starbeard Navy",
+          "hex": "#192F60",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Bright Celestial Blue",
+          "hex": "#97AED9",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Celestial Blue Accent",
+          "hex": "#659ACE",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "The manuscript calls them shadowy crystal creatures. It establishes no number, body plan, personal names, or clothing.",
+        "Treat them as residents encountered along the route, not proven villains.",
+        "These living creatures are distinct from the nonliving dragon-shaped crystal landmark in The Runaway Cup."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Pluto's Crystal Creatures — Canonical Storybook Art",
+          "src": "assets/characters/pluto-crystal-creatures.png",
+          "alt": "Three mysterious luminous crystal creatures pause quietly among Pluto’s glowing blue ice arches.",
+          "caption": "The manuscript calls them shadowy crystal creatures. It establishes no number, body plan, personal names, or clothing."
+        }
+      ]
+    }
   },
   {
     "id": "lumi",
@@ -224,7 +403,46 @@
       "Lumi names a people. Their planet is unnamed in this story.",
       "Do not identify their planet with Luma or Luma Bloom solely because the names sound alike."
     ],
-    "section": "community"
+    "section": "place",
+    "production": {
+      "summary": "Canonical storybook visual spec for The Lumi (Hosts of the Festival of Light), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Midnight Shadow",
+          "hex": "#10131E",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Starbeard Navy",
+          "hex": "#384E75",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Crimson Velvet",
+          "hex": "#876C68",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#B9987D",
+          "usage": "Depth shadow & grounding contrast"
+        }
+      ],
+      "guardrails": [
+        "The prose describes tiny rainbow creatures. Existing festival art depicts rounded, luminous creatures in varied colors with expressive faces, small limbs, and antenna-like projections.",
+        "Lumi names a people. Their planet is unnamed in this story.",
+        "Do not identify their planet with Luma or Luma Bloom solely because the names sound alike."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Lumi — Canonical Storybook Art",
+          "src": "assets/characters/lumi.png",
+          "alt": "Tiny round rainbow Lumi creatures laugh and dance together beside a river of starlight.",
+          "caption": "The prose describes tiny rainbow creatures. Existing festival art depicts rounded, luminous creatures in varied colors with expressive faces, small limbs, and antenna-like projections."
+        }
+      ]
+    }
   },
   {
     "id": "lumi-elder",
@@ -274,7 +492,51 @@
       "The Lumi elder is distinct from the Sensei and the cosmic elder in the shared dream.",
       "The source leaves the elder's personal name and the crystals' manufacture unspecified."
     ],
-    "section": "character"
+    "section": "character",
+    "production": {
+      "summary": "Canonical storybook visual spec for The Lumi Elder (Giver of the guiding crystals), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Starbeard Navy",
+          "hex": "#021D4D",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Deep Starbeard Navy",
+          "hex": "#3C486F",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Stone Silver",
+          "hex": "#787078",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#CCB396",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Celestial Blue",
+          "hex": "#406996",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "The manuscript identifies a gentle Lumi elder without a personal name or gender. Festival art depicts the elder as a larger pale luminous figure with a white beard and glowing antenna tips, holding a crystal cluster.",
+        "The Lumi elder is distinct from the Sensei and the cosmic elder in the shared dream.",
+        "The source leaves the elder's personal name and the crystals' manufacture unspecified."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Lumi Elder — Canonical Storybook Art",
+          "src": "assets/characters/lumi-elder.png",
+          "alt": "The gentle, pale luminous Lumi Elder cradles glowing crystals beside the starlight river.",
+          "caption": "The manuscript identifies a gentle Lumi elder without a personal name or gender. Festival art depicts the elder as a larger pale luminous figure with a white beard and glowing antenna tips, holding a crystal cluster."
+        }
+      ]
+    }
   },
   {
     "id": "zogo",
@@ -316,7 +578,58 @@
       "Zogo's species and home planet are unnamed.",
       "His blue fuel crystals, the Lumi gift, and the labyrinth's star crystal are separate treasures with different established functions."
     ],
-    "section": "character"
+    "section": "character",
+    "production": {
+      "summary": "Canonical storybook visual spec for Zogo (Owner of the asteroid fuel station), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Midnight Shadow",
+          "hex": "#221811",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Warm Timber",
+          "hex": "#754D29",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Antique Brass",
+          "hex": "#9E9B76",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Deep Teal",
+          "hex": "#3F4B4D",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Deep Antique Brass",
+          "hex": "#736B52",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "A cheerful green alien. The existing illustration gives him a rounded face, two antennae, pointed ears, textured green skin, and practical brown overalls.",
+        "Zogo's species and home planet are unnamed.",
+        "His blue fuel crystals, the Lumi gift, and the labyrinth's star crystal are separate treasures with different established functions."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Zogo — Canonical Storybook Art",
+          "src": "assets/characters/zogo.png",
+          "alt": "Green Zogo welcomes Starbeard and Uni beside a basket of blue crystals at his asteroid station.",
+          "caption": "A cheerful green alien. The existing illustration gives him a rounded face, two antennae, pointed ears, textured green skin, and practical brown overalls."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Zogo’s Asteroid Station Dock",
+          "src": "assets/zogo-station.png",
+          "alt": "Zogo’s Asteroid Station Dock",
+          "caption": "Zogo beside his glowing blue crystal basket at his timber asteroid outpost."
+        }
+      ]
+    }
   },
   {
     "id": "estrella",
@@ -363,7 +676,59 @@
       "The illustration's heart-shaped glow does not replace the manuscript's description of the Heart as a sphere.",
       "Background memory portraits in the illustration do not independently establish new encounters or character identities."
     ],
-    "section": "character"
+    "section": "character",
+    "production": {
+      "summary": "Canonical storybook visual spec for Estrella (Guardian of the Celestial Isles), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Starbeard Navy",
+          "hex": "#14193B",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Coral Ember",
+          "hex": "#B78E94",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Cosmic Lavender",
+          "hex": "#746896",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Twilight Indigo",
+          "hex": "#4E4570",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#DFA87E",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "A tall guardian whose midnight skin shimmers with tiny stars. Existing art gives her flowing dark blue hair, a long blue-and-gold celestial gown, and gold adornments.",
+        "No species, royal title, age, or family relationship is established.",
+        "The illustration's heart-shaped glow does not replace the manuscript's description of the Heart as a sphere.",
+        "Background memory portraits in the illustration do not independently establish new encounters or character identities."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Estrella — Canonical Storybook Art",
+          "src": "assets/characters/estrella.png",
+          "alt": "Tall, star-skinned Estrella leads Starbeard, Uni, and their small companion across a golden bridge among floating islands.",
+          "caption": "A tall guardian whose midnight skin shimmers with tiny stars. Existing art gives her flowing dark blue hair, a long blue-and-gold celestial gown, and gold adornments."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Golden Bridge of the Celestial Isles",
+          "src": "assets/celestial-isles.png",
+          "alt": "Golden Bridge of the Celestial Isles",
+          "caption": "Estrella guiding the crew across the floating starlight bridges."
+        }
+      ]
+    }
   },
   {
     "id": "cosmic-elder",
@@ -405,7 +770,53 @@
       "Keep the established appearance within the shared dream; a physical waking-world visit is unconfirmed.",
       "He is distinct from the Sensei and the Lumi elder. No creator-god identity or family relationship is established."
     ],
-    "section": "character"
+    "section": "character",
+    "production": {
+      "summary": "Canonical storybook visual spec for The Cosmic Elder (The guide in the shared dream), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Twilight Indigo",
+          "hex": "#3A3D7C",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Starbeard Navy",
+          "hex": "#111A4A",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Nebula Plum",
+          "hex": "#866D82",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Coral Ember",
+          "hex": "#B29089",
+          "usage": "Depth shadow & grounding contrast"
+        }
+      ],
+      "guardrails": [
+        "An ancient elder with galaxies in his eyes. Existing dream art depicts a vast blue-violet figure with flowing silver-white hair, a long beard, and robes scattered with golden stars.",
+        "Keep the established appearance within the shared dream; a physical waking-world visit is unconfirmed.",
+        "He is distinct from the Sensei and the Lumi elder. No creator-god identity or family relationship is established."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Cosmic Elder — Canonical Storybook Art",
+          "src": "assets/characters/cosmic-elder.png",
+          "alt": "The cosmic elder offers tiny stars to Starbeard and Uni within their shared stardust dream.",
+          "caption": "An ancient elder with galaxies in his eyes. Existing dream art depicts a vast blue-violet figure with flowing silver-white hair, a long beard, and robes scattered with golden stars."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Shared Stardust Dream",
+          "src": "assets/shared-dream.png",
+          "alt": "The Shared Stardust Dream",
+          "caption": "The Cosmic Elder offering tiny glowing stars inside the shared bedtime dream."
+        }
+      ]
+    }
   },
   {
     "id": "academy-gardening-robots",
@@ -451,12 +862,56 @@
       "The prose gives no exact team size; an older art prompt's count is not a roster.",
       "No source establishes that the watering robot or painting learner is one of these individuals."
     ],
-    "section": "community"
+    "section": "place",
+    "production": {
+      "summary": "Canonical storybook visual spec for The Academy Gardening Robots (Small gardeners with a very tall delivery), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Lantern Amber",
+          "hex": "#C58B58",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Cloud Mist",
+          "hex": "#B9B3CF",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Nebula Plum",
+          "hex": "#30252D",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Deep Lantern Amber",
+          "hex": "#9E6233",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Crimson Velvet",
+          "hex": "#966D70",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "Tiny gardening robots carrying a seedling taller than themselves. Existing page art depicts rounded pale bodies, brass joints and trim, blue lights, and small articulated legs.",
+        "The prose gives no exact team size; an older art prompt's count is not a roster.",
+        "No source establishes that the watering robot or painting learner is one of these individuals."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Academy Gardening Robots — Canonical Storybook Art",
+          "src": "assets/prism-galaxy/page-02.png",
+          "alt": "Small pale-and-brass gardening robots carry a tall seedling past the newly landed captain and Admiral Pigeon.",
+          "caption": "Tiny gardening robots carrying a seedling taller than themselves. Existing page art depicts rounded pale bodies, brass joints and trim, blue lights, and small articulated legs."
+        }
+      ]
+    }
   },
   {
     "id": "mechanical-fern",
     "name": "The Mechanical Fern",
-    "kind": "being",
+    "kind": "plant",
     "role": "A learner growing one new leaf",
     "summary": "At Starling Academy, even a new leaf can be the beginning of a lesson.",
     "appearance": "A mechanical fern practicing a new leaf. Existing classroom art depicts green fronds in a brass mechanical planter with blue light and articulated fittings.",
@@ -497,7 +952,51 @@
       "Keep the fern distinct from the ordinary seedling carried by the gardening robots.",
       "A precise origin, consciousness model, and personal name remain unspecified."
     ],
-    "section": "wonder"
+    "section": "plant",
+    "production": {
+      "summary": "Canonical storybook visual spec for The Mechanical Fern (A learner growing one new leaf), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Warm Timber",
+          "hex": "#33180C",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Deep Warm Timber",
+          "hex": "#775123",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#FDC34A",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Deep Lantern Amber",
+          "hex": "#A9803A",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Lantern Amber Accent",
+          "hex": "#DC8733",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "A mechanical fern practicing a new leaf. Existing classroom art depicts green fronds in a brass mechanical planter with blue light and articulated fittings.",
+        "Keep the fern distinct from the ordinary seedling carried by the gardening robots.",
+        "A precise origin, consciousness model, and personal name remain unspecified."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Mechanical Fern — Canonical Storybook Art",
+          "src": "assets/characters/mechanical-fern.png",
+          "alt": "The Mechanical Fern stretches fresh green fronds from its glowing brass mechanical planter.",
+          "caption": "A mechanical fern practicing a new leaf. Existing classroom art depicts green fronds in a brass mechanical planter with blue light and articulated fittings."
+        }
+      ]
+    }
   },
   {
     "id": "academy-painting-robot",
@@ -543,7 +1042,51 @@
       "The painting robot and Pip are separate learners.",
       "The shared potato motif does not establish that the robot caused Pip's glowing-potato light shape in the cave."
     ],
-    "section": "character"
+    "section": "character",
+    "production": {
+      "summary": "Canonical storybook visual spec for The Painting Robot (The delighted painter of potato-shaped circles), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Lantern Amber",
+          "hex": "#B27242",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Crimson Velvet",
+          "hex": "#392823",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Bright Lantern Amber",
+          "hex": "#DEAB82",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Warm Timber",
+          "hex": "#753D17",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Starlight Cream",
+          "hex": "#FBEEDA",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "A little round robot. Existing classroom art depicts pale rounded head and body sections, brass fittings, luminous blue eyes, and an articulated arm holding a paintbrush.",
+        "The painting robot and Pip are separate learners.",
+        "The shared potato motif does not establish that the robot caused Pip's glowing-potato light shape in the cave."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Painting Robot — Canonical Storybook Art",
+          "src": "assets/characters/academy-painting-robot.png",
+          "alt": "A little round brass-and-white robot with glowing blue eyes enthusiastically paints a potato-shaped circle on an easel.",
+          "caption": "A little round robot. Existing classroom art depicts pale rounded head and body sections, brass fittings, luminous blue eyes, and an articulated arm holding a paintbrush."
+        }
+      ]
+    }
   },
   {
     "id": "academy-watering-robot",
@@ -593,7 +1136,58 @@
       "Preserve the story's passage between the robot's legs when staging an adaptation, even where the illustration's lower mechanism is ambiguous.",
       "Do not silently merge this helper with the painting robot or the seedling-carrying team."
     ],
-    "section": "character"
+    "section": "character",
+    "production": {
+      "summary": "Canonical storybook visual spec for The Watering Robot (A garden helper beside an unexpected chase), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Lantern Amber",
+          "hex": "#BF8B72",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Warm Timber",
+          "hex": "#352313",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Deep Warm Timber",
+          "hex": "#6B3E17",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Bright Lantern Amber",
+          "hex": "#F8CC92",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Lantern Amber Accent",
+          "hex": "#EBA66F",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "A watering robot in the academy garden. The prose describes the cup passing between its legs; existing art shows a round pale body with brass fittings, blue lights, and a watering nozzle.",
+        "Preserve the story's passage between the robot's legs when staging an adaptation, even where the illustration's lower mechanism is ambiguous.",
+        "Do not silently merge this helper with the painting robot or the seedling-carrying team."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Watering Robot — Canonical Storybook Art",
+          "src": "assets/characters/academy-watering-robot.png",
+          "alt": "A round watering robot sprays the garden path while the frightened cup, Pigeon, and young captain race past.",
+          "caption": "A watering robot in the academy garden. The prose describes the cup passing between its legs; existing art shows a round pale body with brass fittings, blue lights, and a watering nozzle."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Starling Academy Garden Chase",
+          "src": "assets/prism-galaxy/page-05.png",
+          "alt": "Starling Academy Garden Chase",
+          "caption": "The round botanical watering robot tending the courtyard beside Pip’s chase."
+        }
+      ]
+    }
   },
   {
     "id": "the-blue-pearl",
@@ -678,7 +1272,22 @@
         "Keep the rooftop wooden steamer trunk, twin brass lanterns, and gull-wing / falcon-wing rear doors iconic to The Blue Pearl.",
         "Keep The Blue Pearl completely distinct from Herbie (red-and-silver retro VW AI shuttle)."
       ],
-      "sheets": []
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Blue Pearl at the Supercharger Galleon",
+          "src": "assets/blackbeard-golden-whale/page-05.png",
+          "alt": "The Blue Pearl at the Supercharger Galleon",
+          "caption": "The Blue Pearl charging beneath a Supercharger Galleon flying Black Beard’s flaming-skull and twin-lightning pirate flag."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Coastal Redwood Highway Run",
+          "src": "assets/blackbeard-golden-whale/page-02.png",
+          "alt": "Coastal Redwood Highway Run",
+          "caption": "The Blue Pearl splashing down the rain-slicked redwood coast with rooftop trunk and warm brass lanterns."
+        }
+      ]
     },
     "portraitNeedsSolo": true,
     "portraitFocusNote": "New standalone Vessel Art Bible queued"
@@ -769,7 +1378,15 @@
         "Always include his signature oversized Philosopher's Wrench—the emblem of using creativity, heart, and tools to fix the world.",
         "Never clutter his solo portrait with speech bubbles or other characters."
       ],
-      "sheets": []
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Starship Barracks Blueprint Flashback",
+          "src": "assets/blackbeard-golden-whale/page-03.png",
+          "alt": "Starship Barracks Blueprint Flashback",
+          "caption": "Larry, the Great Wizard of Plumbing, commanding pipe blueprints between Captain Black Beard and Starbeard."
+        }
+      ]
     },
     "portraitNeedsSolo": true,
     "portraitFocusNote": "Center: Wizard Larry (new Philosopher’s Wrench art queued)"
@@ -816,6 +1433,56 @@
     ],
     "notes": [
       "Mythical comic symbol and playful Moby-Dick homage within Capt. Blackbeard & the Golden Whale."
-    ]
+    ],
+    "production": {
+      "summary": "Canonical storybook visual spec for The Golden Whale (Mythical winged gold-cruiser leviathan of the mural chase), derived from published book artwork and continuity notes.",
+      "palette": [
+        {
+          "name": "Starbeard Navy",
+          "hex": "#152F3D",
+          "usage": "Primary canonical surface & silhouette tone"
+        },
+        {
+          "name": "Stone Silver",
+          "hex": "#878F95",
+          "usage": "Secondary form & atmospheric midtone"
+        },
+        {
+          "name": "Cloud Mist",
+          "hex": "#B2B4B4",
+          "usage": "Signature warm highlight or luminous accent"
+        },
+        {
+          "name": "Deep Starbeard Navy",
+          "hex": "#36637B",
+          "usage": "Depth shadow & grounding contrast"
+        },
+        {
+          "name": "Lantern Amber",
+          "hex": "#E9B464",
+          "usage": "Fine detail, trim & environmental shimmer"
+        }
+      ],
+      "guardrails": [
+        "A colossal, shimmering golden hybrid of a touring motorcycle and a breaching whale with sculpted golden tail flukes, bright chrome pipes, and sunlit ocean spray flying off its gleaming flanks.",
+        "Mythical comic symbol and playful Moby-Dick homage within Capt. Blackbeard & the Golden Whale."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Golden Whale — Canonical Storybook Art",
+          "src": "assets/characters/golden-whale.png",
+          "alt": "The gleaming Golden Whale, a magical golden motorcycle-whale hybrid, leaps dramatically through foaming blue ocean spray.",
+          "caption": "A colossal, shimmering golden hybrid of a touring motorcycle and a breaching whale with sculpted golden tail flukes, bright chrome pipes, and sunlit ocean spray flying off its gleaming flanks."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Golden Whale Issue One Cover",
+          "src": "assets/blackbeard-golden-whale/cover.png",
+          "alt": "The Golden Whale Issue One Cover",
+          "caption": "The breaching Golden Whale motorcycle-leviathan soaring over Captain Black Beard and Starbeard."
+        }
+      ]
+    }
   }
 ]

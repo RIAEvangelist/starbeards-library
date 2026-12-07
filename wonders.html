@@ -5,43 +5,65 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="color-scheme" content="light dark">
     <meta name="theme-color" content="rgb(6, 14, 43)">
-    <meta name="description" content="Explore the living trees, moons, musical flowers, traditions, and communities of Starbeard’s Library.">
-    <title>Worlds &amp; Communities | Starbeard’s Field Guide</title>
+    <title>Universe Atlas | Starbeard’s Field Guide</title>
     <link rel="icon" href="./assets/cover.png" type="image/png">
     <link rel="stylesheet" href="./node_modules/arcane-os/runtime/arcane/css/theme.css">
     <link rel="stylesheet" href="./node_modules/arcane-os/runtime/arcane/css/primitives.css">
     <link rel="stylesheet" href="./styles.css">
-    <script type="module" src="./modules/page-directory.js"></script>
+    <script type="module">
+        import { initColorSchemeToggle } from './modules/theme.js';
+        initColorSchemeToggle();
+    </script>
 </head>
-<body class="is-characters" data-catalog-page="wonders">
-    <main class="character-view" id="character-view">
+<body class="is-lore">
+    <main class="lore-view" id="lore-view">
         <header class="character-bar">
             <a class="character-library-link" href="./index.html">← <span>Library</span></a>
             <nav class="character-bar-nav" aria-label="Starbeard’s Field Guide navigation">
                 <a class="character-nav-pill" href="./characters.html">Characters</a>
                 <a class="character-nav-pill" href="./vessels.html">Ships &amp; Vessels</a>
-                <a class="character-nav-pill is-current" href="./wonders.html" aria-current="page">Worlds &amp; Communities</a>
+                <a class="character-nav-pill" href="./plants.html">Plants &amp; Flora</a>
+                <a class="character-nav-pill" href="./places.html">Places</a>
+                <a class="character-nav-pill" href="./cosmos.html">Planets &amp; Cosmos</a>
                 <a class="character-nav-pill" href="./lore.html">Lore</a>
                 <a class="character-nav-pill" href="./art-bible.html">Art Bible</a>
                 <button class="character-theme-toggle" type="button" data-theme-toggle aria-label="Switch color theme">☀ Daylight sky</button>
             </nav>
         </header>
-        <div class="character-scroll" id="character-scroll">
-            <section class="character-directory" aria-labelledby="wonders-title">
+        <div class="lore-scroll">
+            <div class="lore-content">
                 <header class="lore-hero">
-                    <p class="character-eyebrow">Living flora, dreaming moons &amp; gathered crews</p>
-                    <h1 id="wonders-title" tabindex="-1">Living Worlds &amp; Communities</h1>
-                    <p class="lore-dek">Singing forests, bubble-trees, crescent moons, crystal caverns, and entire rescue communities—given their own dedicated shelf outside the individual character roster.</p>
+                    <p class="character-eyebrow">Starbeard’s Library · Dedicated Atlas Sections</p>
+                    <h1 tabindex="-1">Explore Every Corner of the Universe</h1>
+                    <p class="lore-dek">Living flora, sanctuaries &amp; communities, and planets &amp; galactic phenomena now each have their own dedicated page with full deep-dive profiles and art sheets.</p>
                 </header>
-                <form class="character-filters" id="catalog-filters" role="search">
-                    <label>Search wonders &amp; crews<input id="catalog-search" type="search" placeholder="A moon, flower, tree, or community…" autocomplete="off"></label>
-                    <label><span id="catalog-filter-label">Category or story</span><select id="catalog-filter" aria-labelledby="catalog-filter-label"><option value="">All living wonders &amp; communities</option></select></label>
-                    <button type="reset">Show all</button>
-                </form>
-                <p class="character-count" id="catalog-count" role="status" aria-live="polite">Opening worlds &amp; communities…</p>
-                <button class="character-retry" id="catalog-retry" type="button" hidden>Try opening again</button>
-                <div class="character-grid" id="catalog-grid"></div>
-            </section>
+                <div class="lore-cards-grid">
+                    <article class="lore-info-card">
+                        <p class="character-eyebrow">10 botanical profiles</p>
+                        <h3>Plants &amp; Cosmic Flora</h3>
+                        <p>Bubble trees, humming seeds, bell flowers, chiming sugar trees, singing cacti, moonlit blossoms, and mechanical ferns.</p>
+                        <a class="character-text-link" href="./plants.html">Open Plants &amp; Flora →</a>
+                    </article>
+                    <article class="lore-info-card">
+                        <p class="character-eyebrow">18 landmarks &amp; crews</p>
+                        <h3>Places &amp; Communities</h3>
+                        <p>Old Wing Cavern, Bellflower Gate, Starling Academy, Cosmic Café, Luminous Labyrinth, Caramel Cove’s Charging Harbors, Winged-Heart Sanctuary, and gathered crews.</p>
+                        <a class="character-text-link" href="./places.html">Open Places &amp; Communities →</a>
+                    </article>
+                    <article class="lore-info-card">
+                        <p class="character-eyebrow">16 planetary &amp; cosmic profiles</p>
+                        <h3>Planets &amp; Galactic Wonders</h3>
+                        <p>Tumble-Turn, Luma Bloom, Naptune, Rosegold Ring, Sprinkle Belt, Moonlit Blossom Planet, Pebble, Luma, Pluto’s caverns, and the Warm Underwear Wormhole.</p>
+                        <a class="character-text-link" href="./cosmos.html">Open Planets &amp; Cosmos →</a>
+                    </article>
+                    <article class="lore-info-card">
+                        <p class="character-eyebrow">7 starships &amp; shuttles</p>
+                        <h3>Ships &amp; Vessels</h3>
+                        <p>Herbie, The Blue Pearl, The Golden Whale, Cosmic Wanderer, Starlight Wanderer, Homeward, and the Hearth Convoy ships.</p>
+                        <a class="character-text-link" href="./vessels.html">Open Ships &amp; Vessels →</a>
+                    </article>
+                </div>
+            </div>
         </div>
     </main>
     <p class="site-copyright"><small>© 2021</small></p>

@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="color-scheme" content="light dark">
     <meta name="theme-color" content="rgb(6, 14, 43)">
-    <meta name="description" content="Studio character model sheets, penciled turnarounds, rough concept studies, and canonical color palettes for Starbeard’s Library.">
+    <meta name="description" content="Complete Studio Art Bible, model sheets, book reference plates, and canonical color palettes across every character, ship, plant, place, and planet in Starbeard’s Library.">
     <title>Studio Art Bible | Starbeard’s Library</title>
     <link rel="icon" href="./assets/cover.png" type="image/png">
     <link rel="stylesheet" href="./node_modules/arcane-os/runtime/arcane/css/theme.css">
@@ -20,7 +20,9 @@
             <nav class="character-bar-nav" aria-label="Starbeard’s Library navigation">
                 <a class="character-nav-pill" href="./characters.html">Characters</a>
                 <a class="character-nav-pill" href="./vessels.html">Ships &amp; Vessels</a>
-                <a class="character-nav-pill" href="./wonders.html">Worlds &amp; Communities</a>
+                <a class="character-nav-pill" href="./plants.html">Plants &amp; Flora</a>
+                <a class="character-nav-pill" href="./places.html">Places</a>
+                <a class="character-nav-pill" href="./cosmos.html">Planets &amp; Cosmos</a>
                 <a class="character-nav-pill" href="./lore.html">Lore</a>
                 <a class="character-nav-pill is-current" href="./art-bible.html" aria-current="page">Art Bible</a>
                 <button class="character-theme-toggle" type="button" data-theme-toggle aria-label="Switch color theme">☀ Daylight sky</button>
@@ -29,11 +31,28 @@
         <div class="lore-scroll" id="lore-scroll">
             <div class="lore-content">
                 <header class="lore-hero">
-                    <p class="character-eyebrow">Consistent character &amp; vessel art across future stories</p>
-                    <h1 id="art-bible-title" tabindex="-1">Studio Art Bible &amp; Model Sheets</h1>
-                    <p class="lore-dek">Open any character or vessel below to inspect their penciled turnaround and expression sheets, loose ink/watercolor/pastel rough studies, polished character pieces, and exact canonical color palettes.</p>
+                    <p class="character-eyebrow">Every character, ship, plant, place &amp; planet — palettes &amp; plates</p>
+                    <h1 id="art-bible-title" tabindex="-1">Studio Art Bible &amp; Reference Sheets</h1>
+                    <p class="lore-dek">Open any entry below to inspect its penciled turnaround sheets, rough concept studies, polished art, canonical storybook reference plates, color palettes, and visual continuity guardrails.</p>
                 </header>
-                <p class="character-count" id="art-bible-count" role="status" aria-live="polite">Loading studio model sheets…</p>
+                <form class="character-filters art-bible-filters" id="art-bible-filters" role="search">
+                    <label>Search art bible<input id="art-bible-search" type="search" placeholder="A character, ship, plant, place, or planet…" autocomplete="off"></label>
+                    <label>Section<select id="art-bible-section">
+                        <option value="">All sections</option>
+                        <option value="character">Characters</option>
+                        <option value="vessel">Ships &amp; Vessels</option>
+                        <option value="plant">Plants &amp; Flora</option>
+                        <option value="place">Places &amp; Communities</option>
+                        <option value="cosmos">Planets &amp; Cosmos</option>
+                    </select></label>
+                    <label>Art stage<select id="art-bible-tier">
+                        <option value="">All specs &amp; plates</option>
+                        <option value="studio">Full Studio Model Sheets</option>
+                        <option value="plates">Book Reference Plates &amp; Palettes</option>
+                    </select></label>
+                    <button type="reset">Reset</button>
+                </form>
+                <p class="character-count" id="art-bible-count" role="status" aria-live="polite">Loading studio art bible…</p>
                 <div class="lore-sheets-grid" id="art-bible-grid"></div>
             </div>
         </div>

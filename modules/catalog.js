@@ -35,7 +35,7 @@ export const BOOKS = {
     }
 };
 
-export const CATALOG_SOURCES = ['core', 'early-supporting', 'origins', 'later-supporting'];
+export const CATALOG_SOURCES = ['core', 'early-supporting', 'origins', 'later-supporting', 'worlds-and-cosmos'];
 
 export const SECTION_META = {
     character: {
@@ -50,17 +50,23 @@ export const SECTION_META = {
         singular: 'Ship / Vessel',
         backLabel: '← Back to ships & vessels'
     },
-    community: {
-        page: 'wonders.html',
-        label: 'Worlds & Communities',
-        singular: 'Community / Crew',
-        backLabel: '← Back to worlds & communities'
+    plant: {
+        page: 'plants.html',
+        label: 'Plants & Flora',
+        singular: 'Plant / Flora',
+        backLabel: '← Back to plants & flora'
     },
-    wonder: {
-        page: 'wonders.html',
-        label: 'Worlds & Communities',
-        singular: 'Living Wonder',
-        backLabel: '← Back to worlds & communities'
+    place: {
+        page: 'places.html',
+        label: 'Places & Communities',
+        singular: 'Place / Community',
+        backLabel: '← Back to places & communities'
+    },
+    cosmos: {
+        page: 'cosmos.html',
+        label: 'Planets & Cosmos',
+        singular: 'Planet / Cosmos',
+        backLabel: '← Back to planets & cosmos'
     }
 };
 
@@ -97,8 +103,17 @@ export function getEntrySection(entry) {
         return entry.section;
     }
     if (entry.kind === 'vessel') return 'vessel';
-    if (entry.kind === 'group') return 'community';
+    if (entry.kind === 'plant') return 'plant';
+    if (entry.kind === 'planet' || entry.kind === 'cosmos' || entry.kind === 'phenomenon') return 'cosmos';
+    if (entry.kind === 'place' || entry.kind === 'group') return 'place';
     return 'character';
+}
+
+export function hasCustomModelSheets(entry) {
+    const sheets = entry.production && Array.isArray(entry.production.sheets) ? entry.production.sheets : [];
+    return sheets.some(function isCustom(s) {
+        return s.stage !== 'Book Reference Plate';
+    });
 }
 
 export function hasModelSheets(entry) {

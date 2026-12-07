@@ -20,7 +20,9 @@
             <nav class="character-bar-nav" aria-label="Starbeard’s Field Guide navigation">
                 <a class="character-nav-pill" href="./characters.html">Characters</a>
                 <a class="character-nav-pill is-current" href="./vessels.html" aria-current="page">Ships &amp; Vessels</a>
-                <a class="character-nav-pill" href="./wonders.html">Worlds &amp; Communities</a>
+                <a class="character-nav-pill" href="./plants.html">Plants &amp; Flora</a>
+                <a class="character-nav-pill" href="./places.html">Places</a>
+                <a class="character-nav-pill" href="./cosmos.html">Planets &amp; Cosmos</a>
                 <a class="character-nav-pill" href="./lore.html">Lore</a>
                 <a class="character-nav-pill" href="./art-bible.html">Art Bible</a>
                 <button class="character-theme-toggle" type="button" data-theme-toggle aria-label="Switch color theme">☀ Daylight sky</button>
@@ -31,16 +33,16 @@
                 <header class="lore-hero">
                     <p class="character-eyebrow">Starships, electric cruisers &amp; sentient shuttles</p>
                     <h1 id="vessels-title" tabindex="-1">Ships &amp; Vessels</h1>
-                    <p class="lore-dek">From Herbie the self-piloting AI shuttle to Captain Black Beard’s falcon-wing Blue Pearl and the breaching Golden Whale—every named vessel that carries our crews between harbors and stars.</p>
+                    <p class="lore-dek">From Herbie the self-piloting AI shuttle, Captain Black Beard’s falcon-wing Blue Pearl, and the Golden Whale to the Cosmic Wanderer, Starlight Wanderer, carrier Homeward, and the Hearth Convoy—every vessel now has its own deep-dive page, color palette, and art plates.</p>
                 </header>
+                <form class="character-filters" id="catalog-filters" role="search">
+                    <label>Search ships &amp; vessels<input id="catalog-search" type="search" placeholder="Herbie, Blue Pearl, Cosmic Wanderer, Homeward…" autocomplete="off"></label>
+                    <label><span id="catalog-filter-label">In this story</span><select id="catalog-filter" aria-labelledby="catalog-filter-label"><option value="">All stories</option></select></label>
+                    <button type="reset">Show all</button>
+                </form>
                 <p class="character-count" id="catalog-count" role="status" aria-live="polite">Loading vessels…</p>
                 <button class="character-retry" id="catalog-retry" type="button" hidden>Try opening again</button>
                 <div class="character-grid" id="catalog-grid"></div>
-                <section class="lore-section" aria-labelledby="fleet-registry-title">
-                    <p class="character-eyebrow">Storybook starships &amp; convoy hulls</p>
-                    <h2 id="fleet-registry-title">Fleet &amp; Harbor Registry</h2>
-                    <div id="vessels-canon-list"></div>
-                </section>
             </section>
         </div>
     </main>

@@ -1,14 +1,12 @@
-// Shared directory controller for characters.html, vessels.html, and wonders.html.
+// Shared directory controller for characters.html, vessels.html, plants.html, places.html, and cosmos.html.
 import {
     BOOKS,
-    SECTION_META,
     createEntryImage,
     el,
     getEntrySection,
+    hasCustomModelSheets,
     hasModelSheets,
-    hasProductionSpec,
     loadCatalog,
-    loadLore,
     profileHref
 } from './catalog.js';
 import { initColorSchemeToggle } from './theme.js';
@@ -22,52 +20,58 @@ const filterSelect = document.querySelector('#catalog-filter');
 const filterForm = document.querySelector('#catalog-filters');
 const count = document.querySelector('#catalog-count');
 const retry = document.querySelector('#catalog-retry');
-const extraSection = document.querySelector('#vessels-canon-list');
 
 let entries = [];
 
 function populateFilterOptions() {
     if (!filterSelect) return;
     if (pageKind === 'character') {
-        const sheetOpt = el('option', 'Characters with Studio Art Bible sheets');
-        sheetOpt.value = '__model_sheets__';
+        const sheetOpt = el('option', 'Characters with Studio Model Sheets');
+        sheetOpt.value = '__custom_sheets__';
         const soloOpt = el('option', 'Characters with dedicated solo portraits');
         soloOpt.value = '__solo_portrait__';
         const newOpt = el('option', 'New Horizons & Expanded Crew');
         newOpt.value = '__new_horizons__';
         filterSelect.append(sheetOpt, soloOpt, newOpt);
-        for (const [id, book] of Object.entries(BOOKS)) {
-            const opt = el('option', book.title);
-            opt.value = id;
-            filterSelect.append(opt);
-        }
-    } else if (pageKind === 'wonders') {
-        const commOpt = el('option', 'Communities, Crews & Traditions');
-        commOpt.value = '__section_community__';
-        const wonderOpt = el('option', 'Living Flora, Moons & Celestial Wonders');
-        wonderOpt.value = '__section_wonder__';
-        filterSelect.append(commOpt, wonderOpt);
-        for (const [id, book] of Object.entries(BOOKS)) {
-            const opt = el('option', book.title);
-            opt.value = id;
-            filterSelect.append(opt);
-        }
+    } else if (pageKind === 'place') {
+        const placeOpt = el('option', 'Places, Sanctuaries & Stations');
+        placeOpt.value = '__kind_place__';
+        const groupOpt = el('option', 'Communities, Crews & Traditions');
+        groupOpt.value = '__kind_group__';
+        filterSelect.append(placeOpt, groupOpt);
+    } else if (pageKind === 'cosmos') {
+        const planetOpt = el('option', 'Planets & Moons');
+        planetOpt.value = '__kind_planet__';
+        const phenOpt = el('option', 'Stars, Belts & Galactic Phenomena');
+        phenOpt.value = '__kind_phenomenon__';
+        filterSelect.append(planetOpt, phenOpt);
+    }
+    for (const [id, book] of Object.entries(BOOKS)) {
+        const opt = el('option', book.title);
+        opt.value = id;
+        filterSelect.append(opt);
     }
 }
 
 function matchesPage(entry) {
-    const section = getEntrySection(entry);
-    if (pageKind === 'character') return section === 'character';
-    if (pageKind === 'vessel') return section === 'vessel';
-    if (pageKind === 'wonders') return section === 'community' || section === 'wonder';
-    return true;
+    return getEntrySection(entry) === pageKind;
 }
 
 function ctaLabel(entry) {
     const section = getEntrySection(entry);
     if (section === 'vessel') return 'Inspect ' + entry.name + ' →';
-    if (section === 'community' || section === 'wonder') return 'Explore ' + entry.name + ' →';
+    if (section === 'plant') return 'Study ' + entry.name + ' →';
+    if (section === 'place') return 'Visit ' + entry.name + ' →';
+    if (section === 'cosmos') return 'Chart ' + entry.name + ' →';
     return 'Meet ' + entry.name + ' →';
+}
+
+function nounLabel(visible) {
+    if (pageKind === 'vessel') return visible === 1 ? 'vessel & starship profile' : 'vessels & starships';
+    if (pageKind === 'plant') return visible === 1 ? 'living plant & flora profile' : 'living plants & flora';
+    if (pageKind === 'place') return visible === 1 ? 'place or community profile' : 'places, sanctuaries & communities';
+    if (pageKind === 'cosmos') return visible === 1 ? 'planet or cosmic profile' : 'planets, moons & galactic wonders';
+    return visible === 1 ? 'character profile' : 'character profiles';
 }
 
 function renderCards() {
@@ -78,18 +82,21 @@ function renderCards() {
     let visible = 0;
 
     for (const entry of entries) {
-        const section = getEntrySection(entry);
         let matchesFilter = true;
-        if (filterVal === '__model_sheets__') {
-            matchesFilter = hasProductionSpec(entry);
+        if (filterVal === '__custom_sheets__') {
+            matchesFilter = hasCustomModelSheets(entry);
         } else if (filterVal === '__solo_portrait__') {
             matchesFilter = Boolean(entry.image && entry.image.startsWith('assets/characters/') && !entry.portraitNeedsSolo);
         } else if (filterVal === '__new_horizons__') {
             matchesFilter = Boolean(entry.newHorizons || (entry.storyIds || []).includes('newHorizons') || !(entry.storyIds && entry.storyIds.length));
-        } else if (filterVal === '__section_community__') {
-            matchesFilter = section === 'community';
-        } else if (filterVal === '__section_wonder__') {
-            matchesFilter = section === 'wonder';
+        } else if (filterVal === '__kind_place__') {
+            matchesFilter = entry.kind === 'place';
+        } else if (filterVal === '__kind_group__') {
+            matchesFilter = entry.kind === 'group';
+        } else if (filterVal === '__kind_planet__') {
+            matchesFilter = entry.kind === 'planet' || /moon/i.test(entry.name);
+        } else if (filterVal === '__kind_phenomenon__') {
+            matchesFilter = entry.kind === 'phenomenon' || (entry.kind === 'cosmos' && !/moon/i.test(entry.name));
         } else if (filterVal) {
             matchesFilter = (entry.storyIds || []).includes(filterVal);
         }
@@ -114,8 +121,7 @@ function renderCards() {
         mediaWrap.append(createEntryImage(entry, 'character-card-image'));
 
         if (entry.portraitFocusNote) {
-            const focusTag = el('span', entry.portraitFocusNote, 'character-focus-pill');
-            mediaWrap.append(focusTag);
+            mediaWrap.append(el('span', entry.portraitFocusNote, 'character-focus-pill'));
         }
         card.append(mediaWrap);
 
@@ -129,12 +135,11 @@ function renderCards() {
         footerRow.className = 'character-card-footer';
         footerRow.append(el('span', ctaLabel(entry), 'character-card-cta'));
 
-        if (hasModelSheets(entry)) {
+        if (hasCustomModelSheets(entry)) {
             footerRow.append(el('span', '✦ ' + entry.production.sheets.length + ' Studio Sheets', 'character-sheet-badge'));
-        } else if (hasProductionSpec(entry)) {
-            footerRow.append(el('span', '✦ Art Spec', 'character-sheet-badge'));
-        } else if (pageKind === 'wonders') {
-            footerRow.append(el('span', SECTION_META[section].singular, 'character-sheet-badge'));
+        } else if (hasModelSheets(entry)) {
+            const plateCount = entry.production.sheets.length;
+            footerRow.append(el('span', '✦ Art Spec · ' + plateCount + (plateCount === 1 ? ' Plate' : ' Plates'), 'character-sheet-badge'));
         }
 
         copy.append(footerRow);
@@ -145,40 +150,10 @@ function renderCards() {
 
     grid.replaceChildren(fragment);
     if (count) {
-        const noun = pageKind === 'vessel'
-            ? (visible === 1 ? 'featured vessel' : 'featured vessels')
-            : pageKind === 'wonders'
-                ? (visible === 1 ? 'living wonder or community' : 'living wonders & communities')
-                : (visible === 1 ? 'character profile' : 'character profiles');
+        const noun = nounLabel(visible);
         count.textContent = visible === entries.length
-            ? visible + ' ' + noun
+            ? visible + ' ' + noun + ' — each with deep-dive lore, color palette & art plates'
             : 'Showing ' + visible + ' of ' + entries.length + ' ' + noun;
-    }
-}
-
-async function renderExtraVesselsLore() {
-    if (!extraSection) return;
-    try {
-        const lore = await loadLore();
-        const vesselLore = (lore.worldsAndVessels || []).filter(function isShip(item) {
-            return /ship|vessel|harbor|cruiser|shuttle/i.test((item.category || '') + ' ' + (item.name || ''));
-        });
-        if (!vesselLore.length) return;
-        const gridEl = document.createElement('div');
-        gridEl.className = 'lore-cards-grid';
-        for (const item of vesselLore) {
-            const card = document.createElement('article');
-            card.className = 'lore-info-card';
-            card.append(
-                el('p', item.category, 'character-eyebrow'),
-                el('h3', item.name),
-                el('p', item.summary)
-            );
-            gridEl.append(card);
-        }
-        extraSection.replaceChildren(gridEl);
-    } catch {
-        // Non-fatal optional enrichment.
     }
 }
 
@@ -190,7 +165,6 @@ async function boot() {
         const all = await loadCatalog();
         entries = all.filter(matchesPage);
         renderCards();
-        await renderExtraVesselsLore();
     } catch {
         if (count) count.textContent = 'This guide could not open right now. Please try again.';
         if (retry) retry.hidden = false;

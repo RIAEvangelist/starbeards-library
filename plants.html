@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="rgb(6, 14, 43)">
+    <meta name="description" content="Explore the living plants, singing flowers, bubble trees, cacti, and mechanical ferns of Starbeard’s Library.">
+    <title>Plants &amp; Flora | Starbeard’s Field Guide</title>
+    <link rel="icon" href="./assets/cover.png" type="image/png">
+    <link rel="stylesheet" href="./node_modules/arcane-os/runtime/arcane/css/theme.css">
+    <link rel="stylesheet" href="./node_modules/arcane-os/runtime/arcane/css/primitives.css">
+    <link rel="stylesheet" href="./styles.css">
+    <script type="module" src="./modules/page-directory.js"></script>
+</head>
+<body class="is-characters" data-catalog-page="plant">
+    <main class="character-view" id="character-view">
+        <header class="character-bar">
+            <a class="character-library-link" href="./index.html">← <span>Library</span></a>
+            <nav class="character-bar-nav" aria-label="Starbeard’s Field Guide navigation">
+                <a class="character-nav-pill" href="./characters.html">Characters</a>
+                <a class="character-nav-pill" href="./vessels.html">Ships &amp; Vessels</a>
+                <a class="character-nav-pill is-current" href="./plants.html" aria-current="page">Plants &amp; Flora</a>
+                <a class="character-nav-pill" href="./places.html">Places</a>
+                <a class="character-nav-pill" href="./cosmos.html">Planets &amp; Cosmos</a>
+                <a class="character-nav-pill" href="./lore.html">Lore</a>
+                <a class="character-nav-pill" href="./art-bible.html">Art Bible</a>
+                <button class="character-theme-toggle" type="button" data-theme-toggle aria-label="Switch color theme">☀ Daylight sky</button>
+            </nav>
+        </header>
+        <div class="character-scroll" id="character-scroll">
+            <section class="character-directory" aria-labelledby="plants-title">
+                <header class="lore-hero">
+                    <p class="character-eyebrow">Botanical wonders, singing blossoms &amp; floating forests</p>
+                    <h1 id="plants-title" tabindex="-1">Plants &amp; Cosmic Flora</h1>
+                    <p class="lore-dek">Bubble trees, humming seeds, bell flowers, chiming sugar groves, singing cacti, vine-door blossoms, and mechanical ferns—each with its own deep dive, color palette, and book art reference.</p>
+                </header>
+                <form class="character-filters" id="catalog-filters" role="search">
+                    <label>Search plants &amp; flora<input id="catalog-search" type="search" placeholder="A flower, tree, seed, cactus, or fern…" autocomplete="off"></label>
+                    <label><span id="catalog-filter-label">In this story</span><select id="catalog-filter" aria-labelledby="catalog-filter-label"><option value="">All stories</option></select></label>
+                    <button type="reset">Show all</button>
+                </form>
+                <p class="character-count" id="catalog-count" role="status" aria-live="polite">Opening botanical field guide…</p>
+                <button class="character-retry" id="catalog-retry" type="button" hidden>Try opening again</button>
+                <div class="character-grid" id="catalog-grid"></div>
+            </section>
+        </div>
+    </main>
+    <p class="site-copyright"><small>© 2021</small></p>
+</body>
+</html>
