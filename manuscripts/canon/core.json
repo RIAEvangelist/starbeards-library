@@ -2293,5 +2293,109 @@
       ]
     },
     "section": "character"
+  },
+  {
+    "id": "master-mapper-geo",
+    "name": "Master Mapper Geo",
+    "aliases": [
+      "Geo",
+      "The Northern Cartographer",
+      "Master Mapper"
+    ],
+    "kind": "person",
+    "section": "character",
+    "role": "Chief Cartographer of the Northern Pine Harbors & strategic wayfinder",
+    "summary": "A calm, silver-haired master mapmaker and steady diplomat from the northern canal-and-maple valleys—famous for drawing clear rescue charts through any storm, cheering friends on with \"Progress!\", and hoisting young Otto up to inspect maple-sugar shelves and star-maps.",
+    "appearance": "A warm, grounded older wayfinder with light skin, expressive crinkly hazel-green eyes, neatly tousled silver-gray hair, and a tidy trimmed silver-gray mustache with a clean-shaven chin. Wears a practical dark-navy (or off-duty burgundy) expedition shirt beneath a star-charted leather cartographer vest, sturdy blue denim, black belt, brass map dividers, and dark sunglasses pushed casually atop his head.",
+    "image": "",
+    "imageAlt": "Master Mapper Geo — Studio Model Sheets & Storybook Portrait queued.",
+    "imagePosition": "50% 35%",
+    "portraitNeedsSolo": true,
+    "portraitFocusNote": "New Studio Model Sheets queued",
+    "storyIds": [
+      "newHorizons"
+    ],
+    "newHorizons": true,
+    "established": [
+      "Introduced in New Horizons as the veteran Chief Cartographer and strategic connector who charts safe routes, builds storm-proof rescue maps, and links Starbeard’s crew with wise allies across distant harbors.",
+      "Known for calm diplomacy when tensions run high, sharp structural feedback (\"Attention was paid... in full. Progress!\"), and warm northern breakfasts inside timber maple-sugar houses."
+    ],
+    "backstory": [
+      "Long before joining the New Horizons alliance, Master Mapper Geo earned quiet renown as the mapmaker who kept rescue charts alive through the darkest pier-side storms—proving that clear maps, steady intellect, and compassionate teamwork can guide anyone safely home.",
+      "Between charting constellations and rallying Starbeard to stay connected with friends, Geo always checks ahead to find dinner stops with \"interesting veggies\" for the whole crew and gladly scoops young Otto onto his hip so the little explorer never misses a single detail on the map table."
+    ],
+    "relationships": [
+      {
+        "name": "Starbeard",
+        "detail": "Close strategic ally and friend whom Geo gently nudges to speak up, stay connected, and keep moving forward (\"You can do it!\")."
+      },
+      {
+        "name": "Starblaze (Blaze)",
+        "detail": "Trusted co-navigator and partner in building honest logs and clear mission charts."
+      },
+      {
+        "name": "Otto",
+        "detail": "Enthusiastic young sidekick who loves riding on Geo’s hip inside warm maple-sugar lodges and tracing compass trails."
+      },
+      {
+        "name": "Uncle Tio",
+        "detail": "Fellow big-hearted collaborator uniting wisdom, strategy, and hospitality."
+      },
+      {
+        "name": "E",
+        "detail": "Science-wizard teammate on midweek star-charting sessions."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "newHorizons",
+        "location": "New Horizons canon & Northern Pine Harbors alliance"
+      }
+    ],
+    "notes": [
+      "Keep his likeness grounded, gentle, and authentic: silver-gray tousled hair, neat trimmed gray mustache with clean-shaven chin (no full beard), warm crinkly eyes, and unassuming practical attire.",
+      "Full 3-piece Studio Art Bible (Pencil Turnaround, Watercolor/Ink Rough Study, Polished Maple-Sugar & Star-Map Portrait) queued for the next image generation window."
+    ],
+    "production": {
+      "summary": "Keep Master Mapper Geo calm, approachable, and unmistakably authentic—swept silver-gray hair, tidy trimmed silver mustache, clean-shaven chin, kind perceptive eyes, dark-navy expedition shirt beneath a warm cartographer vest, rolled star-maps, brass compass dividers, and golden northern maple-sugar lodge warmth.",
+      "palette": [
+        {
+          "name": "Northern Harbor Navy",
+          "hex": "#1F2D4A",
+          "usage": "Signature dark-navy expedition shirt & deep twilight trim"
+        },
+        {
+          "name": "Silver Cartographer Hair",
+          "hex": "#D9DCE2",
+          "usage": "Tousled silver-gray hair & neat trimmed mustache"
+        },
+        {
+          "name": "Maple Sugarhouse Amber",
+          "hex": "#C87A2B",
+          "usage": "Timber lodge shelves, brass dividers & warm maple lantern glow"
+        },
+        {
+          "name": "Champlain Slate Denim",
+          "hex": "#445E80",
+          "usage": "Rugged everyday denim & waxed canvas map-tube straps"
+        },
+        {
+          "name": "Wayfinder Burgundy",
+          "hex": "#7D2F3B",
+          "usage": "Alternate off-duty mountain lodge shirt & compass-rose accents"
+        },
+        {
+          "name": "Atlas Parchment Cream",
+          "hex": "#F3E7CC",
+          "usage": "Unrolled topographic star-charts & illuminated rescue routes"
+        }
+      ],
+      "guardrails": [
+        "Always keep Master Mapper Geo clean-shaven on the chin and cheeks with a neat trimmed silver-gray mustache—distinct from Starbeard’s, Black Beard’s, and Larry’s full beards.",
+        "Keep his hair medium-short, slightly tousled silver-gray reaching around the tops of his ears, with optional dark sunglasses pushed atop his head.",
+        "Include subtle cartography motifs (brass dividers, rolled relief maps, warm northern pine & maple-lodge woodwork) without overly ornate fantasy armor."
+      ],
+      "sheets": []
+    }
   }
 ]

@@ -49,7 +49,7 @@
       "era": "New Horizons",
       "title": "The Expanded Crew & Herbie the AI Shuttle",
       "storyId": "",
-      "summary": "As the shared library grows into new stories, Starblaze (Blaze) steps out from behind the communicator alongside Herbie—a cheerful, self-piloting AI transport shuttle—joined by young explorers Otto and Hana, Noodle the giant goofy Great Dane who believes she is a lap dog, warm-hearted Uncle Tio (“Un Gran Abrazo!”), science-wizard E, steady Deacon, and Winged-Heart Sanctuary founders Warden Valen and Clara Quill."
+      "summary": "As the shared library grows into new stories, Starblaze (Blaze) steps out from behind the communicator alongside Herbie—a cheerful, self-piloting AI transport shuttle—joined by young explorers Otto and Hana, Noodle the giant goofy Great Dane who believes she is a lap dog, warm-hearted Uncle Tio (“Un Gran Abrazo!”), science-wizard E, steady Deacon, Chief Cartographer Master Mapper Geo, and Winged-Heart Sanctuary founders Warden Valen and Clara Quill."
     }
   ],
   "worldsAndVessels": [
@@ -139,6 +139,10 @@
     {
       "title": "Warden Valen, Clara Quill & the Winged-Heart Emblem",
       "rule": "Warden Valen wears a quilted midnight-slate vest over rolled sky-blue sleeves; Clara Quill wears vibrant royal cobalt-blue embroidered with constellations and tiny musical notes. Both wear the symbolic winged silver heart-flame clasp/brooch cleanly without lettering."
+    },
+    {
+      "title": "Master Mapper Geo’s Distinct Look",
+      "rule": "Master Mapper Geo keeps medium-short tousled silver-gray hair, warm crinkly eyes, a neat trimmed silver mustache, and a clean-shaven chin/jaw (never a full beard), wearing practical dark-navy or burgundy shirts, blue denim, brass map dividers, and rolled relief star-charts."
     }
   ]
 }
