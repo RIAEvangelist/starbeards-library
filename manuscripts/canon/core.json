@@ -1173,7 +1173,7 @@
     "kind": "person",
     "role": "Curious young explorer & dinosaur-constellation spotter",
     "summary": "A bright-eyed little adventurer with a fearless giggle, pockets full of moon-pebbles, and an uncanny talent for spotting dinosaurs in every star cluster.",
-    "appearance": "A joyful young boy with short sandy-gold hair and a lively cowlick, rosy freckled cheeks, a cozy ochre-and-cream striped sweater beneath teal star-quilted overalls, a navy-and-gold star-patched explorer vest, a starry little backpack, and sturdy brown lace-up adventure boots.",
+    "appearance": "A joyful young boy with his signature warm chestnut-brown mohawk haircut—closely buzzed sides around his temples and ears with a neat center mohawk strip running from a soft front peak over the top and tapering cleanly at the crown (people across every starport always compliment him on it!)—bright sparkling eyes, rosy freckled cheeks, a cozy ochre-and-cream striped sweater beneath teal star-quilted overalls, a navy-and-gold star-patched explorer vest, a starry little backpack, and sturdy brown lace-up adventure boots.",
     "image": "assets/characters/otto.png",
     "imageAlt": "Otto smiles brightly in his striped sweater, star-quilted teal overalls, and starry explorer vest surrounded by glowing stars.",
     "imagePosition": "50% 35%",
@@ -1212,7 +1212,7 @@
       "New Horizons studio lore: Otto keeps his own name as a joyful storybook explorer."
     ],
     "production": {
-      "summary": "Keep Otto's proportions lively, toddler-to-young-child agile, and brimming with curiosity—sandy cowlick, striped knit sleeves, and star-quilted teal overalls.",
+      "summary": "Keep Otto's proportions lively, agile, and brimming with curiosity—unmistakable warm chestnut-brown mohawk with closely buzzed sides, striped knit sleeves, and star-quilted teal overalls.",
       "palette": [
         {
           "name": "Explorer Teal Denim",
@@ -1225,9 +1225,9 @@
           "usage": "Striped cozy knit sweater"
         },
         {
-          "name": "Sandy Cowlick Gold",
-          "hex": "#B78346",
-          "usage": "Short tousled hair"
+          "name": "Mohawk Chestnut",
+          "hex": "#5C3D28",
+          "usage": "Signature center mohawk strip (contrasted with lighter closely buzzed sides)"
         },
         {
           "name": "Midnight Star Vest",
@@ -1269,7 +1269,8 @@
         }
       ],
       "guardrails": [
-        "Maintain Otto's youthful proportions, playful cowlick, bright freckles, and open joyous energy.",
+        "ALWAYS draw Otto with his signature warm chestnut-brown mohawk—closely buzzed/faded sides above both ears and temples, with a neat medium-short center strip tapering cleanly down the upper back crown (slightly fluffy/spiky when tousled).",
+        "Maintain Otto's youthful proportions, bright smiling eyes, rosy freckles, and open joyous energy.",
         "Striped ochre-and-cream sleeves peek out beneath his star-quilted teal overalls and optional star-patched vest."
       ]
     },
