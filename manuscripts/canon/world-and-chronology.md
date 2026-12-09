@@ -13,7 +13,7 @@ This editorial guide joins the ten existing stories without inventing a calendar
 | The Runaway Cup | Young Captain Star Beard is on his first voyage. He meets Pigeon, helps rescue the newly awakened cup, hears it choose Pip as its name and invites Pigeon aboard. Pip stays with Mira. | Runaway Cup, pages 1–24 |
 | A long time later | Uni's missing purple sock brings Starbeard and Pigeon together in the courtyard. Pigeon notices the sock attached to the captain's cape. | Runaway Cup framing; Sock Caper, reader pages 9–12 |
 
-The Juliet shelf orders Planets, Doughnut and Starwater. The Starbeard-and-Uni shelf orders Moonlit, Sock Caper and Pluto. These reading orders do not establish exact elapsed years or a single dated itinerary for every voyage. The Lantern Islands are a proposed next destination at Runaway Cup's ending; that voyage is not narrated here.
+The Juliet shelf orders Planets, Doughnut, Starwater, and When Star First Appeared. The Starbeard-and-Uni shelf orders Moonlit, Sock Caper and Pluto. These reading orders do not establish exact elapsed years or a single dated itinerary for every voyage. The Lantern Islands are a proposed next destination at Runaway Cup's ending; that voyage is not narrated here.
 
 ## Places and vessels
 
@@ -30,6 +30,7 @@ The Juliet shelf orders Planets, Doughnut and Starwater. The Starbeard-and-Uni s
 | Bellflower Gate / Bellhouse | The contested route and its control station. Civilian passages, engineering work and allied decisions remain essential to the victory. |
 | Luma / Prism Galaxy | Starling Academy's moon and galaxy. Luma is distinct from Luma Bloom; Lumi names a people. Crystal Cave holds the ancient crystal climbed during the rescue. |
 | Pluto and the later route | Frozen treasure caverns lead into the Festival of Light, Zogo's asteroid station, the Celestial Isles and the Luminous Labyrinth. The cosmic elder appears in a shared dream. |
+| Star’s Distant Homeworld | A far-away bioluminescent twin-moon forest world where Star’s small species evolved their forgetting pheromone as prey camouflage against ferocious predators. |
 | Cosmic Wanderer | Moonlit's named ship. |
 | Starlight Wanderer | Sock Caper's named ship. |
 | Other craft | Planets' blanket rocket, the patchwork star-sloop, Starwater's craft and the young captain's unnamed secondhand blue-and-brass ship keep their source identities. No shared hull, renaming or replacement history is established. |
@@ -44,7 +45,7 @@ Pip has turquoise porcelain, gold circuitry, one handle, two brass feet and no a
 
 The three Melodians retain their existing round, furry, antennaed design. **New editorial continuity:** the golden individual is the eldest; the blue and lavender individuals receive separate backstories. Prose establishes the eldest and trio, while the color-to-role assignment is newly adopted here. Later fairy-like art does not replace this cast. The First Flower keeps its inner petal and gives the missing note in response to the crew's freely offered song.
 
-Sensei, the Lumi elder and the cosmic elder remain three separate figures. Pluto's little companion is an unnamed tiny animal; its illustrated teal fur does not establish a species or connect it to Pip. Captain Marr is the adult fieldmouse captain of Teacup; Lantern's young paper-bird passenger is a separate individual. Similar unnamed captains, keepers and neighbors remain distinct or explicitly unresolved when the text gives no link.
+Sensei, the Lumi elder and the cosmic elder remain three separate figures. Pluto's little companion is officially named **Star** (introduced in detail in *When Star First Appeared*): a tiny fluffy blue-teal traveler whose species emits an invisible forgetting pheromone—evolved on his distant homeworld to confuse predators—that only takes effect when breathed in through an unobstructed nose. Stuffy colds let Juliet and Starbeard remember him over hot cocoa, pretzel rods, and warm porridge, while clear-nosed unicorns like Uni still forget him easily; once recovered they forget him again, leading seamlessly into *Pluto*'s recurring gag, yet Star keeps visiting and bringing quiet comfort whenever they are sick. Captain Marr is the adult fieldmouse captain of Teacup; Lantern's young paper-bird passenger is a separate individual. Similar unnamed captains, keepers and neighbors remain distinct or explicitly unresolved when the text gives no link.
 
 ## Magic, technology and story limits
 

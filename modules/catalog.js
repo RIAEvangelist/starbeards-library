@@ -18,6 +18,9 @@ export const BOOKS = {
     starwater: {
         title: 'Starbeard and the Starwater'
     },
+    whenStarAppeared: {
+        title: 'When Star First Appeared'
+    },
     admiralPigeonOne: {
         title: 'The Little Pigeon in the Great Stone Wall'
     },
@@ -30,8 +33,17 @@ export const BOOKS = {
     prismGalaxy: {
         title: 'The Runaway Cup'
     },
+    voyageToYoseMight: {
+        title: 'Captain Black Beard and the Voyage to Yose Might'
+    },
+    rabbitWar2025: {
+        title: 'The Rabbit War of 2025'
+    },
     blackbeardGoldenWhale: {
-        title: 'Capt. Blackbeard & the Golden Whale'
+        title: 'Capt. Blackbeard: Voyage to Yose Might (Comic Issue One)'
+    },
+    starbeardPirateTreasure: {
+        title: 'Starbeard’s Buried Pirate Treasure'
     }
 };
 

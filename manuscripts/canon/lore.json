@@ -1,7 +1,7 @@
 {
   "title": "Canonical Lore & Studio Art Bible",
   "eyebrow": "Starbeard’s Library · World, Chronology & Character Consistency",
-  "dek": "The shared guide to eleven published voyages and the new adventures ahead—chronology, worlds, vessels, continuity guardrails, and studio model sheets built to keep every character true across future books.",
+  "dek": "The shared guide to our published voyages and the New Horizons adventures ahead—chronology, worlds, vessels, continuity guardrails, and studio model sheets built to keep every character true across future books.",
   "timeline": [
     {
       "era": "Origins · Book One",
@@ -29,9 +29,9 @@
     },
     {
       "era": "Juliet’s Grand Adventures",
-      "title": "Little Planets, Doughnut Rings & Starwater",
-      "storyId": "planets",
-      "summary": "Juliet, Starbeard, and Uni chart starry bedtime voyages across Tumble-Turn, Luma Bloom, Naptune, Rosegold Ring, and the moon-sand starwater plains—turning red capes into sails, rescuing baby pearl-bubbles and golden moons, and listening closely to humming seeds and singing cacti."
+      "title": "Little Planets, Doughnut Rings, Starwater & When Star First Appeared",
+      "storyId": "whenStarAppeared",
+      "summary": "Juliet, Starbeard, and Uni chart starry bedtime voyages across Tumble-Turn, Luma Bloom, Naptune, Rosegold Ring, and the moon-sand starwater plains—and during a shared stuffy-nosed cold, Juliet and Starbeard finally block Star’s ancient forgetting pheromone long enough to befriend the tiny blue-teal visitor over hot cocoa, pretzel rods, and warm porridge."
     },
     {
       "era": "Starbeard & Uni",
@@ -40,10 +40,22 @@
       "summary": "Long after The Runaway Cup, the crew restores the Melodians’ missing note on the Moonlit Blossom Planet, reunites with Admiral Pigeon (and hears Starblaze over the communicator) during The Great Galactic Sock Caper, and journeys beyond Pluto to meet the Sensei, the Lumi, Zogo, Estrella, the Cosmic Elder—and the loyal little blue companion JuJu finally named Star."
     },
     {
-      "era": "Other Stories · Energy Pirate Chronicles",
-      "title": "Capt. Blackbeard & the Golden Whale (Issue One)",
-      "storyId": "blackbeardGoldenWhale",
-      "summary": "In the years after the Zero Raids, Captain Black Beard sails The Blue Pearl from the Oregon Coast through glowing Supercharger Galleons to snowy Yose Might and Utah’s mural ports—sharing holo-calls, Thanksgiving Plumbing War memories of Wizard Larry, a steaming roof-kettle of tea, and the legendary Golden Whale chase with Starbeard."
+      "era": "Captain Black Beard’s Chronicles",
+      "title": "Captain Black Beard and the Voyage to Yose Might",
+      "storyId": "voyageToYoseMight",
+      "summary": "In the years after the Zero Raids, Captain Black Beard sails The Blue Pearl from the Oregon Coast through glowing Supercharger Galleons to snowy Yose Might and Utah’s mural ports—sharing holo-calls, Thanksgiving Plumbing War memories of Wizard Larry, a steaming roof-kettle of tea, and a playful 'Golden Whale' gag with Starbeard."
+    },
+    {
+      "era": "Other Stories · The Wizard Nexus",
+      "title": "The Rabbit War of 2025 (By Roshi & Hana)",
+      "storyId": "rabbitWar2025",
+      "summary": "When giant iron-helmeted worms burst into the carrot fields, rabbit blacksmith and inventor Camo is drafted into Unit K alongside Bunker, Sergeant Smirk, and Boomstick aboard the armored Hop-Vee—racing into the northwest tunnels to uncover Gilliam’s stolen blueprints, the 2026 Tomato Nuke, the sorrowful Worm King of the other string, and a swirling emerald Temporal Surge."
+    },
+    {
+      "era": "New Horizons · Book One",
+      "title": "Starbeard’s Buried Pirate Treasure",
+      "storyId": "starbeardPirateTreasure",
+      "summary": "Following rhyming clues from 'The Treasure Trail' across a sunlit park lake, stone bird, pavement-cracking root, boulders, climbing tree, and roaring 'steel buffalo' cars, Juliet and Starbeard dig past beachgoers’ vanished footprints—assisted by Starbeard’s secret midnight shovel dig—to uncover a carved dragonfly chest filled with gold foil coins, rescue a beach fishhook, splash after deep-sea isopods, sing beside a wharf piano, and tie Juliet’s windblown curls with the hair-tie from Starbeard’s own braid."
     },
     {
       "era": "New Horizons",
@@ -94,9 +106,24 @@
       "summary": "Captain Black Beard’s coastal harbor kingdom of Caramel Cove, snow-wrapped geyser sanctuary Yose Might, and the glowing Supercharger Galleons connected by his metallic-blue falcon-wing cruiser The Blue Pearl."
     },
     {
+      "name": "Star’s Distant Homeworld",
+      "category": "Worlds",
+      "summary": "A bioluminescent twin-moon world far, far away across the galaxy filled with glowing turquoise star-ferns and towering nocturnal predators—where Star’s small prey species evolved their gentle forgetting pheromone to stay safe in plain sight."
+    },
+    {
       "name": "The Winged-Heart Sanctuary",
       "category": "Sanctuary & Cove",
       "summary": "A peaceful twilight horse-meadow, wooden sailboat cove, and open-air lantern pavilion kept by Warden Valen and Clara Quill—where Young Warriors and weary travelers practice calm breathwork, ride gentle star-dappled horses, paint swirling music-ribbons, and share Rise & Reclaim story circles."
+    },
+    {
+      "name": "Bodhi Manda Zen Center",
+      "category": "Zen Mountain Sanctuary",
+      "summary": "Starbeard’s beloved mountain Zen sanctuary where his old teacher Hosen keeps the quiet temple, steaming canyon hot springs, wooden footbridge, and vast stargazing sky—visited by Starbeard, Starblaze, Otto, and Noodle amidst wild mountain hailstorms, blazing rainbows, and deep cosmos viewing."
+    },
+    {
+      "name": "Coastal Harbor Trail & the Dragonfly Chest",
+      "category": "Coastal Quest & Artifact",
+      "summary": "A sunlit coastal park-to-wharf trail linking a wooden lookout bridge, turtle pond, motionless stone bird, pavement-cracking oak root, boulder map lookout, climbing tree, windswept cypress dunes holding the buried carved dragonfly chest, surf-splashing isopod waves, sea-lion docks, and an outdoor waterfront piano."
     }
   ],
   "guardrails": [
@@ -109,8 +136,8 @@
       "rule": "Pip is a small turquoise porcelain cup with gold circuit filigree, ONE golden handle, TWO articulated brass legs/feet, an expressive face, and NO arms. Blue magic forms bounce rings, bubbles, and narrow light beams."
     },
     {
-      "title": "Star’s Canonical Name",
-      "rule": "The small, fluffy blue-teal creature with pointed ears, huge dark eyes, and a pale muzzle from The Treasure of Pluto and the Luminous Labyrinth is officially named Star (named by JuJu so nobody ever forgets Star again). Keep Star distinct from Pip and Admiral Pigeon."
+      "title": "Star’s Canonical Name & Forgetting Pheromone",
+      "rule": "The small, fluffy blue-teal creature with pointed ears, huge dark eyes, and a pale muzzle is officially named Star. His species emits a gentle, nearly invisible forgetting pheromone evolved as prey camouflage against ferocious predators on his distant home world. It only works when breathed in through the nose—so stuffy colds let Juliet and Starbeard remember him, while clear-nosed unicorns like Uni still forget him easily. Keep Star distinct from Pip and Admiral Pigeon."
     },
     {
       "title": "Starbeard & Juliet Across Modes",
@@ -143,6 +170,14 @@
     {
       "title": "Master Mapper Geo’s Distinct Look",
       "rule": "Master Mapper Geo keeps medium-short tousled silver-gray hair, warm crinkly eyes, a neat trimmed silver mustache, and a clean-shaven chin/jaw (never a full beard), wearing practical dark-navy or burgundy shirts, blue denim, brass map dividers, and rolled relief star-charts."
+    },
+    {
+      "title": "Otto’s Quiet Voice, Trains & Cosmic Mudra Zazen",
+      "rule": "Otto does not talk much at all—avoid writing chatty dialogue for him. Around trains he lights up and excitedly says 'Train!', wanting to board every train without waiting or stepping off, and transitions can spark legendary tantrums. Taught Zazen by Starbeard, Otto calms big feelings with his Cosmic Mudra (left fingers resting over right, thumb tips gently touching in an oval) both seated in Zazen and while walking calmly through busy toy aisles—sometimes flopping dramatically onto his bottom, drawing in a HUGE breath through his nose, exhaling through his mouth, and settling right away."
+    },
+    {
+      "title": "Hosen & Bodhi Manda Zen Center",
+      "rule": "Keep the real names of Starbeard’s old Zen teacher Hosen and the Bodhi Manda Zen Center unchanged across canon and storybooks—honoring the peaceful mountain temple, wooden footbridge, steaming hot springs, star-filled cosmic skies, sudden hailstorms, and radiant rainbows."
     }
   ]
 }

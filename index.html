@@ -345,8 +345,8 @@
     <link rel="icon" href="./assets/cover.png" type="image/png">
     <link rel="stylesheet" href="./node_modules/arcane-os/runtime/arcane/css/theme.css">
     <link rel="stylesheet" href="./node_modules/arcane-os/runtime/arcane/css/primitives.css">
-    <link rel="stylesheet" href="./styles.css">
-    <script type="module" src="./app.js"></script>
+    <link rel="stylesheet" href="./styles.css?v=5">
+    <script type="module" src="./app.js?v=5"></script>
 </head>
 <body>
     <main class="library-view" id="library-view">
@@ -385,7 +385,7 @@
                 <section class="bookshelf library-collection library-collection-juliet" aria-labelledby="juliet-adventures-title">
                     <div class="shelf-heading">
                         <div>
-                            <p class="shelf-kicker">Collection one · 3 books</p>
+                            <p class="shelf-kicker">Collection one · 4 books</p>
                             <h2 id="juliet-adventures-title">Juliet’s Grand Adventures</h2>
                         </div>
                         <p class="shelf-hint">Juliet leads a gentle bedtime crew through bright planets, curious clues, and brave rescues.</p>
@@ -440,6 +440,23 @@
                                     <p>A patient treasure hunt uncovers a bottle of gentle light and a reminder that the finest treasures help us feel our best.</p>
                                 </div>
                                 <button class="shelf-read-button" type="button" data-open-book="starwater">Read this book</button>
+                            </div>
+                        </article>
+
+                        <article class="book-card book-card-when-star-appeared">
+                            <button class="book-jacket" type="button" data-open-book="whenStarAppeared" aria-label="Open When Star First Appeared">
+                                <img src="./assets/when-star-first-appeared/cover.png" alt="Juliet, Starbeard, and Uni gather warmly around a lantern-lit table of hot cocoa, pretzel rods, and porridge as tiny blue-teal Star smiles happily from the center.">
+                                <span class="book-jacket-shade" aria-hidden="true"></span>
+                                <span class="book-volume">Volume four</span>
+                                <span class="book-open-prompt">Open book <span aria-hidden="true">→</span></span>
+                            </button>
+                            <div class="book-details">
+                                <div>
+                                    <p class="book-tag book-tag-new">Fourth voyage · 10 pages</p>
+                                    <h3>When Star First Appeared</h3>
+                                    <p>When a stuffy cold blocks an ancient forgetting scent, Juliet and Starbeard finally remember their tiny blue-teal friend over hot cocoa, pretzel rods, and warm porridge.</p>
+                                </div>
+                                <button class="shelf-read-button" type="button" data-open-book="whenStarAppeared">Read this book</button>
                             </div>
                         </article>
                     </div>
@@ -510,13 +527,13 @@
                     <div class="shelf-plank" aria-hidden="true"></div>
                 </section>
 
-                <section class="bookshelf library-collection library-collection-other" aria-labelledby="other-stories-title">
+                <section class="bookshelf library-collection library-collection-admiral-pigeon" aria-labelledby="admiral-pigeon-title">
                     <div class="shelf-heading">
                         <div>
-                            <p class="shelf-kicker">Collection three · 5 books</p>
-                            <h2 id="other-stories-title">Other Stories</h2>
+                            <p class="shelf-kicker">Collection three · 4 books</p>
+                            <h2 id="admiral-pigeon-title">Admiral Pigeon’s Chronicles</h2>
                         </div>
-                        <p class="shelf-hint">Discover how old friends first met, and follow new adventures beyond the familiar stars.</p>
+                        <p class="shelf-hint">Follow a little gray pigeon from his stone-wall cavern home to the Galactic Pigean Space Corps—and the day he first met Captain Star Beard.</p>
                     </div>
 
                     <div class="book-grid">
@@ -584,20 +601,94 @@
                                 <button class="shelf-read-button" type="button" data-open-book="prismGalaxy">Read this book</button>
                             </div>
                         </article>
-                        <article class="book-card book-card-blackbeard">
-                            <button class="book-jacket" type="button" data-open-book="blackbeardGoldenWhale" aria-label="Open Capt. Blackbeard & the Golden Whale">
-                                <img src="./assets/blackbeard-golden-whale/jacket.png" alt="Capt. Blackbeard and Starbeard sail aboard the electric blue cruiser The Blue Pearl as the gleaming Golden Whale leaps over cosmic waves." loading="lazy">
+                    </div>
+                    <div class="shelf-plank" aria-hidden="true"></div>
+                </section>
+
+                <section class="bookshelf library-collection library-collection-blackbeard" aria-labelledby="blackbeard-chronicles-title">
+                    <div class="shelf-heading">
+                        <div>
+                            <p class="shelf-kicker">Collection four · 1 book</p>
+                            <h2 id="blackbeard-chronicles-title">Captain Black Beard’s Chronicles</h2>
+                        </div>
+                        <p class="shelf-hint">Energy-pirate voyages aboard The Blue Pearl—linking misty Caramel Cove, glowing Charging Harbors, snowy summits, and a steaming kettle of tea.</p>
+                    </div>
+
+                    <div class="book-grid">
+                        <article class="book-card book-card-voyage-yose-might">
+                            <button class="book-jacket" type="button" data-open-book="voyageToYoseMight" aria-label="Open Captain Black Beard and the Voyage to Yose Might">
+                                <img src="./assets/voyage-to-yose-might/cover.png" alt="Captain Black Beard grins warmly with a steaming brass tea mug beside The Blue Pearl on a starlit coastal overlook facing snowy Yose Might peaks." loading="lazy">
                                 <span class="book-jacket-shade" aria-hidden="true"></span>
-                                <span class="book-volume">Capt. Blackbeard Chronicles · Issue One</span>
-                                <span class="book-open-prompt">Open comic <span aria-hidden="true">→</span></span>
+                                <span class="book-volume">Capt. Blackbeard Chronicles · Book One</span>
+                                <span class="book-open-prompt">Open book <span aria-hidden="true">→</span></span>
                             </button>
                             <div class="book-details">
                                 <div>
-                                    <p class="book-tag book-tag-new">Illustrated Comic · 9 pages + cover</p>
-                                    <h3>Capt. Blackbeard &amp; the Golden Whale</h3>
-                                    <p>From Caramel Cove to snow-wrapped Yose Might and the Utah Charging Galleons—Capt. Blackbeard sails The Blue Pearl with Starbeard on holo-call in pursuit of rare badges, a well-earned kettle of tea, and the legendary Golden Whale.</p>
+                                    <p class="book-tag book-tag-new">Illustrated Storybook · 8 pages</p>
+                                    <h3>Captain Black Beard and the Voyage to Yose Might</h3>
+                                    <p>From misty Caramel Cove to snow-wrapped Yose Might and Utah’s red-rock harbors, Captain Black Beard sails The Blue Pearl with Starbeard on holo-call to earn a rare badge—and brew a well-earned kettle of tea.</p>
                                 </div>
-                                <button class="shelf-read-button" type="button" data-open-book="blackbeardGoldenWhale">Read this comic</button>
+                                <button class="shelf-read-button" type="button" data-open-book="voyageToYoseMight">Read this book</button>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="shelf-plank" aria-hidden="true"></div>
+                </section>
+
+                <section class="bookshelf library-collection library-collection-new-horizons" aria-labelledby="new-horizons-title">
+                    <div class="shelf-heading">
+                        <div>
+                            <p class="shelf-kicker">Collection five · 1 book</p>
+                            <h2 id="new-horizons-title">New Horizons · Starbeard &amp; Friends</h2>
+                        </div>
+                        <p class="shelf-hint">Real coastal treasure hunts, Zen mountain rainstorms, gentle trains, and brand-new journeys beside the people we love.</p>
+                    </div>
+
+                    <div class="book-grid">
+                        <article class="book-card book-card-pirate-treasure">
+                            <button class="book-jacket" type="button" data-open-book="starbeardPirateTreasure" aria-label="Open Starbeard’s Buried Pirate Treasure">
+                                <img src="./assets/starbeard-buried-pirate-treasure/cover.png" alt="Beneath a twilight-to-starlight coastal sky beside a crooked pine tree and rolling blue waves, Starbeard and Juliet kneel together over a glowing parchment treasure map and a carved wooden dragonfly chest tucked into golden dune sand." loading="lazy">
+                                <span class="book-jacket-shade" aria-hidden="true"></span>
+                                <span class="book-volume">New Horizons · Book One</span>
+                                <span class="book-open-prompt">Open book <span aria-hidden="true">→</span></span>
+                            </button>
+                            <div class="book-details">
+                                <div>
+                                    <p class="book-tag book-tag-new">Illustrated Storybook · 20 pages</p>
+                                    <h3>Starbeard’s Buried Pirate Treasure</h3>
+                                    <p>With two candy canes and a rhyming scroll, Juliet and Starbeard trace stone birds, climbing trees, and roaring steel buffalo across a two-day coastal hunt—digging through vanished footprints, midnight breezes, ocean surf, and wharf songs to unlock a carved dragonfly chest.</p>
+                                </div>
+                                <button class="shelf-read-button" type="button" data-open-book="starbeardPirateTreasure">Read this book</button>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="shelf-plank" aria-hidden="true"></div>
+                </section>
+
+                <section class="bookshelf library-collection library-collection-other" aria-labelledby="other-stories-title">
+                    <div class="shelf-heading">
+                        <div>
+                            <p class="shelf-kicker">Collection six · 1 book</p>
+                            <h2 id="other-stories-title">Other Stories</h2>
+                        </div>
+                        <p class="shelf-hint">Unlikely heroes, backyard inventions, and wild tales from across The Wizard Nexus.</p>
+                    </div>
+
+                    <div class="book-grid">
+                        <article class="book-card book-card-rabbit-war">
+                            <button class="book-jacket" type="button" data-open-book="rabbitWar2025" aria-label="Open The Rabbit War of 2025">
+                                <img src="./assets/rabbit-war-2025/cover.png" alt="Unit K—Camo, Bunker, Sergeant Smirk, and Boomstick aboard the armored Hop-Vee—stand ready beneath a swirling emerald-and-starlight clockwork sky." loading="lazy">
+                                <span class="book-jacket-shade" aria-hidden="true"></span>
+                                <span class="book-volume">By Roshi &amp; Hana · Book One</span>
+                                <span class="book-open-prompt">Open book <span aria-hidden="true">→</span></span>
+                            </button>
+                            <div class="book-details">
+                                <div>
+                                    <p class="book-tag book-tag-new">Illustrated Storybook · 10 pages</p>
+                                    <h3>The Rabbit War of 2025</h3>
+                                    <p>When giant helmeted worms invade the carrot fields, inventor rabbit Camo is drafted into Unit K—rolling out in the Hop-Vee toward a time-twisting secret deep beneath the garden.</p>
+                                </div>
+                                <button class="shelf-read-button" type="button" data-open-book="rabbitWar2025">Read this book</button>
                             </div>
                         </article>
                     </div>
@@ -1604,6 +1695,133 @@
                 <p class="spoken-line" data-narrate>Above them, the stars blinked goodnight as if they agreed.</p>
                 <button class="again-button" type="button" data-story-action="again">
                     Find it again
+                    <span aria-hidden="true">↺</span>
+                </button>
+            </div>
+        </section>
+    </template>
+
+    <template id="book-when-star-appeared-template">
+        <section class="story-page cover-page is-current" data-page-label="Cover" aria-labelledby="when-star-cover-title">
+            <img class="page-art" src="./assets/when-star-first-appeared/cover.png" alt="Juliet, Starbeard, and Uni gather warmly around a lantern-lit table of hot cocoa, pretzel rods, and porridge as tiny blue-teal Star smiles happily from the center.">
+            <div class="art-shade art-shade-left" aria-hidden="true"></div>
+            <div class="page-copy cover-copy">
+                <p class="eyebrow" data-narrate>A cozy sick-day friendship tale</p>
+                <h2 class="cover-title" id="when-star-cover-title" data-narrate>When Star<br>First Appeared</h2>
+                <p class="dek" data-narrate>When a sniffly cold plugs up Juliet and Starbeard’s noses, they finally remember the tiny blue-teal creature who has been quietly keeping them company all along.</p>
+                <button class="begin-button" type="button" data-story-action="begin">
+                    Meet a quiet friend
+                    <span aria-hidden="true">→</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="A tiny shadow" aria-labelledby="when-star-page-2-title">
+            <img class="page-art" src="./assets/when-star-first-appeared/page-02-unseen-visitor.png" alt="Tiny blue-teal Star waves shyly from a cozy starship armchair as delicate shimmering mist drifts around him, unnoticed by Juliet, Starbeard, and Uni.">
+            <div class="art-shade art-shade-right" aria-hidden="true"></div>
+            <div class="page-copy story-copy story-copy-right">
+                <p class="page-kicker" data-narrate>Long before anyone knew his name…</p>
+                <h2 id="when-star-page-2-title" data-narrate>A little blue traveler had been visiting for ages.</h2>
+                <p data-narrate>Long before Pluto, long before cosmic cafés, a tiny fluffy blue-teal creature already knew the warmest cushions aboard Starbeard’s ship. He had pointed ears, huge dark eyes, and a gentle smile that loved watching kind travelers pack their star charts.</p>
+                <p data-narrate>Whenever Juliet glanced over, she would gasp in delight. Whenever Starbeard looked down, he would chuckle and wave. Yet the very moment they took a breath and turned back around, they would blink—and forget he had ever been there at all.</p>
+                <p class="spoken-line" data-narrate>“Funny,” Juliet would murmur. “I could have sworn someone tiny was just here.”</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="Star’s homeworld" aria-labelledby="when-star-page-3-title">
+            <img class="page-art" src="./assets/when-star-first-appeared/page-03-homeworld-predators.png" alt="On a glowing alien world beneath twin moons, a tiny blue-teal creature hides peacefully in blue star-ferns while a huge ferocious predator sniffs shimmering mist, blinks in confusion, and wanders past.">
+            <div class="art-shade art-shade-left" aria-hidden="true"></div>
+            <div class="page-copy story-copy story-copy-left">
+                <p class="page-kicker" data-narrate>A clever gift from long ago</p>
+                <h2 id="when-star-page-3-title" data-narrate>On his distant planet, being forgotten meant staying safe.</h2>
+                <p data-narrate>It was not a trick, and it was not a magic spell. Long ago on his home world, far, far away across the galaxy, his species were small, gentle prey on a wild planet prowled by ferocious predators.</p>
+                <p data-narrate>To stay safe, their fluffy coats gave off a special, almost invisible pheromone. Whenever a fierce hunter sniffed the air, that quiet scent made it forget the little blue creature was even there—so the giant beast simply blinked in bewilderment and lumbered away.</p>
+                <p class="story-lesson" data-narrate>There was only one catch: to be made to forget, you had to breathe that special pheromone in through your nose.</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="A sniffly day" aria-labelledby="when-star-page-4-title">
+            <img class="page-art" src="./assets/when-star-first-appeared/page-04-stuffy-noses.png" alt="Starbeard and Juliet sit bundled under starry quilts with rosy stuffy noses and tissues while healthy snowy-white Uni stands cheerfully beside them and tiny blue-teal Star peeks from behind a pillow.">
+            <div class="art-shade art-shade-right" aria-hidden="true"></div>
+            <div class="page-copy story-copy story-copy-right">
+                <p class="page-kicker" data-narrate>One chilly, starry afternoon</p>
+                <h2 id="when-star-page-4-title" data-narrate>Both Starbeard and Juliet caught a very stuffy cold.</h2>
+                <p data-narrate>One chilly afternoon between voyages, a grand, grumbly cold drifted through the cabin. Both Starbeard and Juliet caught it at the very same time. They piled every starry quilt onto the couch and traded magnificent sniffles and sneezes.</p>
+                <p data-narrate>Uni trotted cheerfully around them with her golden horn shining, completely unaffected—because ordinary colds do not bother unicorns at all. Behind a velvet cushion, the tiny blue-teal creature peeked out to check on his favorite crew, bracing himself to be forgotten in five seconds.</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="First true hello" aria-labelledby="when-star-page-5-title">
+            <img class="page-art" src="./assets/when-star-first-appeared/page-05-first-remembered.png" alt="Juliet and Starbeard lean in with joyful smiles as tiny blue-teal Star beams happily on a quilted cushion between them, while shimmering scent wisps bounce harmlessly past their stuffy noses.">
+            <div class="art-shade art-shade-left" aria-hidden="true"></div>
+            <div class="page-copy story-copy story-copy-left">
+                <p class="page-kicker" data-narrate>Blocked by a stuffy nose</p>
+                <h2 id="when-star-page-5-title" data-narrate>For the very first time, they didn’t forget.</h2>
+                <p data-narrate>Five seconds passed. Then ten. Then a whole bright minute. Juliet’s brown eyes grew round above her quilt. “Wait,” she said in a funny, stuffed-up voice. “You’re still here—and I still remember you!”</p>
+                <p data-narrate>Starbeard pushed his glasses up his rosy nose and gasped with delight. “Bless my beard! Our stuffy noses won’t let those invisible forgetting pheromones in!”</p>
+                <p class="spoken-line" data-narrate>The little creature’s huge dark eyes sparkled like twin galaxies. Clasping his tiny paws together, he softly told them his name—Star—and nobody forgot a single syllable.</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="Unicorn noses" aria-labelledby="when-star-page-6-title">
+            <img class="page-art" src="./assets/when-star-first-appeared/page-06-uni-forgets.png" alt="Snowy-white Uni tilts her head in comical puzzlement right past tiny blue-teal Star, who gives a sweet sigh while Juliet and Starbeard giggle beneath their starry blankets.">
+            <div class="art-shade art-shade-right" aria-hidden="true"></div>
+            <div class="page-copy story-copy story-copy-right">
+                <p class="page-kicker" data-narrate>Colds don’t bother unicorns</p>
+                <h2 id="when-star-page-6-title" data-narrate>Uni had a much harder time remembering.</h2>
+                <p data-narrate>Uni, however, had a completely clear unicorn nose. “Oh! Hello, tiny blue friend!” she beamed, bowing politely on her snowy hooves. Then she took one happy breath of cabin air, blinked twice, and looked straight past him.</p>
+                <p data-narrate>“Wait… Juliet, why are you talking to a cushion?”</p>
+                <p class="spoken-line" data-narrate>Star lowered his ears with a gentle, familiar sigh as Juliet and Starbeard burst into warm, sniffly giggles—and Uni cheerfully met him all over again three more times before tea.</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="Cozy treats" aria-labelledby="when-star-page-7-title">
+            <img class="page-art" src="./assets/when-star-first-appeared/page-07-cozy-feast.png" alt="Juliet, Starbeard, Uni, and tiny Star gather around a warm table with steaming mugs of hot cocoa, a crock of crunchy pretzel rods, and bowls of warm porridge as Star nibbles a pretzel almost as tall as himself.">
+            <div class="art-shade art-shade-left" aria-hidden="true"></div>
+            <div class="page-copy story-copy story-copy-left">
+                <p class="page-kicker" data-narrate>The finest medicine in the galaxy</p>
+                <h2 id="when-star-page-7-title" data-narrate>They sipped hot cocoa and shared pretzel rods and warm porridge.</h2>
+                <p data-narrate>To help the sick crew get better, they gathered around the cabin table with steaming mugs of rich hot cocoa, a tall crock of crunchy pretzel rods, and bowls of warm, honey-swirled porridge.</p>
+                <p data-narrate>Even Star got a thimble-sized mug of cocoa and a pretzel rod nearly as tall as his ears. Uni warmed every cup with a gentle golden glow from her horn—even when she paused mid-glow to ask, “Wait… who did we pour that adorable tiny fourth mug for?”</p>
+                <p class="story-lesson" data-narrate>Between sips and crunches, everyone felt a little warmer already.</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="Stories of home" aria-labelledby="when-star-page-8-title">
+            <img class="page-art" src="./assets/when-star-first-appeared/page-08-galaxy-stories.png" alt="Tiny blue-teal Star sits on Juliet's star chart gesturing excitedly as a glowing stardust vision of his distant blue-lit homeworld shimmers in the cabin air above Juliet, Starbeard, and Uni.">
+            <div class="art-shade art-shade-right" aria-hidden="true"></div>
+            <div class="page-copy story-copy story-copy-right">
+                <p class="page-kicker" data-narrate>Far, far away in the stars</p>
+                <h2 id="when-star-page-8-title" data-narrate>Star told them all about his home world.</h2>
+                <p data-narrate>As cocoa steam curled toward the ceiling, Star perched on Juliet’s open star chart and told them all about his home world, far, far away in the galaxy—its glowing blue star-ferns, twin silver moons, and the fierce beasts his little people outsmarted simply by drifting out of memory.</p>
+                <p data-narrate>He told them how curious he had been to find gentle worlds where nobody had to hide, and how happy he felt aboard their cozy ship. Juliet drew a glowing little circle on her chart for Star’s distant home.</p>
+                <p class="spoken-line" data-narrate>“Now you’re part of our crew forever,” she promised softly.</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="All better" aria-labelledby="when-star-page-9-title">
+            <img class="page-art" src="./assets/when-star-first-appeared/page-09-cold-clears.png" alt="Recovered and bright-eyed in the morning sunlight, Juliet, Starbeard, and Uni look curiously at a tiny fourth cocoa mug on the shelf while blue-teal Star watches them tenderly from a throw cushion.">
+            <div class="art-shade art-shade-left" aria-hidden="true"></div>
+            <div class="page-copy story-copy story-copy-left">
+                <p class="page-kicker" data-narrate>Two bright mornings later</p>
+                <h2 id="when-star-page-9-title" data-narrate>Once their noses cleared, they forgot him again.</h2>
+                <p data-narrate>Hot cocoa, pretzel rods, warm porridge, and plenty of rest worked their quiet magic. Two mornings later, Juliet and Starbeard woke up completely better, threw open the curtains, and took a deep, clear breath of crisp morning air.</p>
+                <p data-narrate>Gently and silently, Star’s natural pheromone drifted back in. Juliet picked up a tiny fourth mug in gentle puzzlement, and Starbeard smiled into his beard, unsure why his heart felt so unexpectedly warm.</p>
+                <p class="spoken-line" data-narrate>On the armchair cushion, Star gave a soft, bittersweet sigh—and tucked their bright afternoon safely into his own memory, where it would never fade.</p>
+            </div>
+        </section>
+
+        <section class="story-page ending-page" data-page-label="A quiet friend" aria-labelledby="when-star-page-10-title">
+            <img class="page-art" src="./assets/when-star-first-appeared/page-10-cozy-comfort.png" alt="In a peaceful lantern-lit cabin at night, Juliet and Starbeard rest snugly under their starry quilt beside Uni while tiny blue-teal Star gently tucks the blanket around them with a loving smile.">
+            <div class="art-shade art-shade-right" aria-hidden="true"></div>
+            <div class="page-copy story-copy ending-copy story-copy-right">
+                <p class="page-kicker" data-narrate>The gentlest kind of company</p>
+                <h2 id="when-star-page-10-title" data-narrate>Star still visits—and brings comfort whenever they’re sick.</h2>
+                <p data-narrate>Even though they forgot him afterward, Star never stopped coming back to visit. He still rides along on grand voyages, sips sparkling star juice in cosmic cafés, and brightens like a sunrise during every brief, joyful moment when his friends glance down and remember him.</p>
+                <p data-narrate>And secretly, Star loves the days when Juliet or Starbeard catch a cold best of all. He never wishes for them to feel unwell—of course not!—but he loves bringing them gentle comfort, guarding their blankets, and keeping them warm company with hot cocoa, pretzel rods, and porridge while they get better.</p>
+                <p class="story-lesson" data-narrate>Because on sniffly days, his favorite friends remember him best.</p>
+                <button class="again-button" type="button" data-story-action="again">
+                    Read it again
                     <span aria-hidden="true">↺</span>
                 </button>
             </div>
@@ -3787,12 +4005,244 @@
         </section>
     </template>
 
+    <template id="book-voyage-to-yose-might-template">
+        <section class="story-page cover-page is-current" data-page-label="Cover" aria-labelledby="yose-might-cover-title">
+            <img class="page-art" src="./assets/voyage-to-yose-might/cover.png" alt="Captain Black Beard grins warmly with a steaming brass tea mug beside The Blue Pearl on a starlit coastal overlook facing snowy Yose Might peaks.">
+            <div class="art-shade art-shade-left" aria-hidden="true"></div>
+            <div class="page-copy cover-copy moonlit-cover-copy">
+                <p class="eyebrow" data-narrate>An energy-pirate storybook adventure</p>
+                <h2 class="cover-title" id="yose-might-cover-title" data-narrate>Captain Black Beard and the<br>Voyage to Yose Might</h2>
+                <p class="dek" data-narrate>From misty Caramel Cove to snowy mountain passes, Captain Black Beard sails The Blue Pearl with Starbeard on holo-call to earn a rare badge—and brew the finest kettle of tea in the snow.</p>
+                <button class="begin-button" type="button" data-story-action="begin">
+                    Set sail into the story
+                    <span aria-hidden="true">→</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="The absurd plan" aria-labelledby="yose-might-page-2-title">
+            <img class="page-art" src="./assets/voyage-to-yose-might/page-02-absurd-plan.png" alt="On a misty Oregon Coast pier beside a glowing workshop with an electric dirtbike and orange tabby cat, Captain Black Beard straps his pirate trunk atop The Blue Pearl.">
+            <div class="art-shade art-shade-right" aria-hidden="true"></div>
+            <div class="page-copy story-copy story-copy-right">
+                <p class="page-kicker" data-narrate>Caramel Cove &amp; the Oregon Coast</p>
+                <h2 id="yose-might-page-2-title" data-narrate>“This is an absurd plan,” he grinned.</h2>
+                <p data-narrate>After helping a friend tune a trusty electric bike in a rainy coastal workshop, Captain Black Beard spotted a legendary race for energy pirates: the rare Yose Might Completion Badge, all the way across the mountains before Tuesday morning.</p>
+                <p data-narrate>He checked the starry map, checked the clock, and strapped his brass-bound wooden pirate trunk atop The Blue Pearl while the workshop cat blinked from a crate.</p>
+                <p class="spoken-line" data-narrate>It was completely ridiculous. He went anyway.</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="The Wizard of Plumbing" aria-labelledby="yose-might-page-3-title">
+            <img class="page-art" src="./assets/voyage-to-yose-might/page-03-plumbing-wars.png" alt="At a twilight Charging Harbor, Captain Black Beard laughs at a cyan hologram of Starbeard celebrating with a pipe wrench while a warm memory shows Wizard Larry and two barracks cats over pipe blueprints.">
+            <div class="art-shade art-shade-left" aria-hidden="true"></div>
+            <div class="page-copy story-copy story-copy-left">
+                <p class="page-kicker" data-narrate>A holo-call from a brother</p>
+                <h2 id="yose-might-page-3-title" data-narrate>“The Thanksgiving Plumbing Wars are won!”</h2>
+                <p data-narrate>At the first glowing Charging Harbor, Starbeard hailed him by hologram, beaming with triumph over a wild household pipe battle. Black Beard burst out laughing, remembering their old mentor Larry, the Great Wizard of Plumbing.</p>
+                <p data-narrate>Back in the Starship Barracks, Larry had waved his rune-etched wrench over curled blueprints while a sleepy white cat snoozed and an orange tabby swatted copper pipe elbows right off the table.</p>
+                <p class="spoken-line" data-narrate>“Larry would have had words,” Black Beard chuckled. “Elbows everywhere!”</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="The Supercharger Galleon" aria-labelledby="yose-might-page-4-title">
+            <img class="page-art" src="./assets/voyage-to-yose-might/page-04-supercharger-galleon.png" alt="Under starry solar sails and warm brass lanterns at a timber Supercharger Galleon, The Blue Pearl charges quietly while Captain Black Beard sleeps cozily inside.">
+            <div class="art-shade art-shade-right" aria-hidden="true"></div>
+            <div class="page-copy story-copy story-copy-right">
+                <p class="page-kicker" data-narrate>Rest before the climb</p>
+                <h2 id="yose-might-page-4-title" data-narrate>Even the boldest captain needs sleep.</h2>
+                <p data-narrate>Through tall redwoods, wide desert valleys, and quiet starlit highways, The Blue Pearl glided silently onward. When midnight arrived beneath the glowing solar sails of a grand Supercharger Galleon, Starbeard sent a simple wish across the stars: Drive safe, brother.</p>
+                <p data-narrate>Black Beard plugged in his cruiser, tucked into his cozy berth, and let the race wait until dawn.</p>
+                <p class="story-lesson" data-narrate>Wise explorers rest when they are tired, so every morning begins clear and strong.</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="Dawn over the Snake River" aria-labelledby="yose-might-page-5-title">
+            <img class="page-art" src="./assets/voyage-to-yose-might/page-05-dawn-murals.png" alt="At dawn overlooking a winding river valley and distant wind turbines, Captain Black Beard holds his brass tea mug and snaps a photo beside The Blue Pearl and a colorful brick town mural.">
+            <div class="art-shade art-shade-left" aria-hidden="true"></div>
+            <div class="page-copy story-copy story-copy-left">
+                <p class="page-kicker" data-narrate>Ports, rivers, and murals</p>
+                <h2 id="yose-might-page-5-title" data-narrate>Every stop held a picture worth keeping.</h2>
+                <p data-narrate>At five in the morning, the captain rolled onward past the shining Snake River, tall white wind turbines spinning against snowy peaks, and bright small-town murals waiting like painted postcards along the road.</p>
+                <p data-narrate>“Don’t forget photos!” Starbeard reminded him over the communicator as Black Beard paused beside a waterfall mural in Idaho Falls.</p>
+                <p class="spoken-line" data-narrate>“Not a chance,” Black Beard smiled, adding another port to the Captain’s Log.</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="Tea in the Yose Might snow" aria-labelledby="yose-might-page-6-title">
+            <img class="page-art" src="./assets/voyage-to-yose-might/page-06-yose-might-tea.png" alt="In a snow-blanketed pine valley charging harbor, The Blue Pearl lifts its falcon-wing door to shelter a steaming glass kettle on the snowy roof while Captain Black Beard toasts Starbeard's cyan hologram.">
+            <div class="art-shade art-shade-right" aria-hidden="true"></div>
+            <div class="page-copy story-copy story-copy-right">
+                <p class="page-kicker" data-narrate>Thirty miles of sudden snow</p>
+                <h2 id="yose-might-page-6-title" data-narrate>A well-earned kettle of tea.</h2>
+                <p data-narrate>Soft snow tumbled over the final thirty miles, dressing every evergreen pine in silver. Right at two thirteen in the afternoon, the rare Yose Might badge chimed bright on his logbook!</p>
+                <p data-narrate>Black Beard lifted The Blue Pearl’s falcon-wing door like a shelter wing over a glowing glass kettle steaming right on the snowy roof, raising his brass mug as Starbeard cheered through the hologram.</p>
+                <p class="spoken-line" data-narrate>“Time to celebrate properly,” Black Beard laughed. “A well-earned kettle of tea!”</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="Red rocks and a good laugh" aria-labelledby="yose-might-page-7-title">
+            <img class="page-art" src="./assets/voyage-to-yose-might/page-07-red-rocks-laugh.png" alt="At a twilight Utah red-rock Charging Galleon, Captain Black Beard throws his head back laughing with his brass tea mug beside The Blue Pearl while Starbeard chuckles in a cyan hologram beside a playful golden musical spark.">
+            <div class="art-shade art-shade-left" aria-hidden="true"></div>
+            <div class="page-copy story-copy story-copy-left story-copy-compact">
+                <p class="page-kicker" data-narrate>Utah’s red-rock harbors</p>
+                <h2 id="yose-might-page-7-title" data-narrate>“Just the right edge of foolish.”</h2>
+                <p data-narrate>Without winter tires, the captain wisely turned south toward sun-warmed canyons and Utah’s mural towns—logging Nephi, Parowan, Panguitch, and Bryce Canyon along the way.</p>
+                <p data-narrate>When Black Beard vowed to beat a legendary seventy-one-mural record, Starbeard grinned, “Then I’ll be your chronicler—call me Starbeard!” and sent a surprise comedy song marked Do Not Play Until Parked that caught Black Beard mid-sip.</p>
+                <p class="spoken-line" data-narrate>“You didn’t warn me about taking a sip of tea first!”</p>
+            </div>
+        </section>
+
+        <section class="story-page ending-page" data-page-label="Homeward harbor" aria-labelledby="yose-might-page-8-title">
+            <img class="page-art" src="./assets/voyage-to-yose-might/page-08-ending.png" alt="On a peaceful lantern-lit coastal pier at blue hour, Captain Black Beard smiles beside The Blue Pearl and a sleeping orange tabby cat, holding a steaming brass mug while waving goodnight to Starbeard on hologram.">
+            <div class="art-shade art-shade-right" aria-hidden="true"></div>
+            <div class="page-copy story-copy ending-copy story-copy-right">
+                <p class="page-kicker" data-narrate>Thirty-eight harbors · More adventures to come</p>
+                <h2 id="yose-might-page-8-title" data-narrate>The best voyages are shared with friends.</h2>
+                <p data-narrate>Thirty-eight glowing Charging Harbors later, Captain Black Beard looked out over the calm blue-hour water beside The Blue Pearl. His Captain’s Log was full of snowy summits, canyon murals, and miles of clean electric road—every mile brighter because a brother had cheered him on from afar.</p>
+                <p class="story-lesson" data-narrate>Take care of your friends, pack a proper kettle of tea, and never pass up an adventure on just the right edge of foolish.</p>
+                <p class="spoken-line" data-narrate>“Good,” smiled Captain Black Beard as the harbor stars blinked on. “We’re just getting started.”</p>
+                <button class="again-button" type="button" data-story-action="again">
+                    Sail the voyage again
+                    <span aria-hidden="true">↺</span>
+                </button>
+            </div>
+        </section>
+    </template>
+
+    <template id="book-rabbit-war-2025-template">
+        <section class="story-page cover-page is-current" data-page-label="Cover" aria-labelledby="rabbit-war-cover-title">
+            <img class="page-art" src="./assets/rabbit-war-2025/cover.png" alt="Unit K—Camo, Bunker, Sergeant Smirk, and Boomstick aboard the armored Hop-Vee—stand ready beneath a swirling emerald-and-starlight clockwork sky.">
+            <div class="art-shade art-shade-left" aria-hidden="true"></div>
+            <div class="page-copy cover-copy doughnut-cover-copy">
+                <p class="eyebrow" data-narrate>By Roshi &amp; Hana · Part of The Wizard Nexus</p>
+                <h2 class="cover-title" id="rabbit-war-cover-title" data-narrate>The Rabbit War<br>of 2025</h2>
+                <p class="dek" data-narrate>An inventor, an unlikely squad, and a garden worth fighting for—where small ideas and loyal friends stand up to a mystery from tomorrow.</p>
+                <button class="begin-button" type="button" data-story-action="begin">
+                    Enter the garden
+                    <span aria-hidden="true">→</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="The garden falls" aria-labelledby="rabbit-war-page-2-title">
+            <img class="page-art" src="./assets/rabbit-war-2025/page-02-forge-and-worms.png" alt="Inside his cozy lantern-lit forge, Camo pauses with a bubbling violet basil flask as giant iron-helmeted garden worms erupt into the carrot fields outside.">
+            <div class="art-shade art-shade-right" aria-hidden="true"></div>
+            <div class="page-copy story-copy story-copy-right">
+                <p class="page-kicker" data-narrate>Chapter one · Camo’s forge</p>
+                <h2 id="rabbit-war-page-2-title" data-narrate>Camo was supposed to be inventing.</h2>
+                <p data-narrate>Camo was a gray-furred rabbit with bright amber eyes, brass goggles, and a workshop full of delightfully questionable experiments. Ever since an accidental sword swing sliced the mayor’s top hat in two, he had stuck to root chemistry—like boom-boom basil.</p>
+                <p data-narrate>Then the ground shook. Giant iron-helmeted worms burst straight through the carrot rows outside his forge!</p>
+                <p class="spoken-line" data-narrate>The experiment could wait. The carrots could not.</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="Gills and gear" aria-labelledby="rabbit-war-page-3-title">
+            <img class="page-art" src="./assets/rabbit-war-2025/page-03-gilliam-and-gear.png" alt="Inside his forge, Camo steps into his clanking Automatic Clothes Wearer Mk. II and paints spinach stripes on his cheeks while blue-scaled Gilliam splashes away with a sack of blueprints.">
+            <div class="art-shade art-shade-left" aria-hidden="true"></div>
+            <div class="page-copy story-copy story-copy-left">
+                <p class="page-kicker" data-narrate>Chapter two · Drafted</p>
+                <h2 id="rabbit-war-page-3-title" data-narrate>“Let’s take back the carrots.”</h2>
+                <p data-narrate>Before Camo could even put down his spatula, gruff General Whiskers drafted him on the spot. Worse yet, back in his forge he caught Gilliam—a slippery blue-scaled self-proclaimed amphibious opportunist—stuffing glowing orange blueprints into a sack before splashing out into the rain.</p>
+                <p data-narrate>Camo stepped into his clanking Automatic Clothes Wearer Mark Two. Mechanical arms clicked his harness shut, he brushed green spinach stripes across his cheeks, and he strapped on his trusty Carrot-15.</p>
+                <p class="spoken-line" data-narrate>“I’ll be back,” Camo told his empty forge. “Unless I’m not.”</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="Meet Unit K" aria-labelledby="rabbit-war-page-4-title">
+            <img class="page-art" src="./assets/rabbit-war-2025/page-04-unit-k-camp-crunch.png" alt="Beneath the lanterns and carrot banners of Camp Crunch, General Whiskers hands Camo the Temporal Surge tunnel map while Bunker and Sergeant Smirk welcome him to Unit K.">
+            <div class="art-shade art-shade-right" aria-hidden="true"></div>
+            <div class="page-copy story-copy story-copy-right">
+                <p class="page-kicker" data-narrate>Chapter three · Camp Crunch</p>
+                <h2 id="rabbit-war-page-4-title" data-narrate>Four personalities. One wild squad.</h2>
+                <p data-narrate>At Camp Crunch, General Whiskers introduced Camo to Unit K: stocky, grizzled Bunker chewing a carrot toothpick beside his giant purple M240 BeetRoot, and ivory-furred Sergeant Smirk, whose dry wit was nearly as sharp as her aim.</p>
+                <p data-narrate>After one hilariously nervous moment that Camo quickly called “tactical stress release,” the whole squad burst out laughing. “He’s green,” Bunker grinned. “But I like him.”</p>
+                <p class="spoken-line" data-narrate>Then the General unrolled their map—pointing straight to a swirling mystery called the Temporal Surge.</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="Roll out the Hop-Vee" aria-labelledby="rabbit-war-page-5-title">
+            <img class="page-art" src="./assets/rabbit-war-2025/page-05-hop-vee-and-boomstick.png" alt="Olive-brown cane-toad gunner Boomstick grins in goggles from the turret of the armored Hop-Vee as Camo, Bunker, and Sergeant Smirk gear up to roll out.">
+            <div class="art-shade art-shade-left" aria-hidden="true"></div>
+            <div class="page-copy story-copy story-copy-left">
+                <p class="page-kicker" data-narrate>Chapter four · Tactical toads</p>
+                <h2 id="rabbit-war-page-5-title" data-narrate>Every good squad needs a Hop-Vee.</h2>
+                <p data-narrate>Waiting in the lantern-lit motor pool stood Unit K’s pride and joy: the armored Hop-Vee, painted with a bright carrot emblem and crowned by its most enthusiastic crew member—Boomstick, a goggle-wearing cane-toad turret gunner armed with six nimble tongue-tips and stinky fly bombs.</p>
+                <p data-narrate>With Sergeant Smirk’s double-barrel lettuce launcher stowed, Bunker’s BeetRoot humming, and Camo’s goggles gleaming, the headlights flared bright against the night.</p>
+                <p class="spoken-line" data-narrate>“Lock, load, and hop!” called Boomstick from the turret.</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="Into the Burrow Maw" aria-labelledby="rabbit-war-page-6-title">
+            <img class="page-art" src="./assets/rabbit-war-2025/page-06-burrow-maw.png" alt="Deep inside glowing emerald subterranean tunnels filled with roots and drifting golden pocket-watches, Unit K advances cautiously ahead of the Hop-Vee's headlights.">
+            <div class="art-shade art-shade-right" aria-hidden="true"></div>
+            <div class="page-copy story-copy story-copy-right">
+                <p class="page-kicker" data-narrate>Chapter five · Northwest tunnels</p>
+                <h2 id="rabbit-war-page-6-title" data-narrate>Where clocks forgot which way to tick.</h2>
+                <p data-narrate>Deep beneath the garden, the northwest tunnels grew unnaturally quiet. Emerald moss glowed along twisting roots, Camo’s goggles flickered with strange green static, and tiny pocket-watches seemed to spin backward in midair.</p>
+                <p data-narrate>Even the squad’s radio whispered echoes of voices that hadn’t spoken yet. Beyond the next bend, a deep crimson glow pulsed against the cavern walls.</p>
+                <p class="spoken-line" data-narrate>“Smells like temporal trouble,” Bunker muttered, gripping his BeetRoot tighter.</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="The Tomato Nuke" aria-labelledby="rabbit-war-page-7-title">
+            <img class="page-art" src="./assets/rabbit-war-2025/page-07-tomato-nuke.png" alt="Inside a vast underground cavern, Unit K stares up in awe at the towering crimson Tomato Nuke wrapped in emerald vines, glowing cylinders, and shimmering future visions of Gilliam and spinning clocks.">
+            <div class="art-shade art-shade-left" aria-hidden="true"></div>
+            <div class="page-copy story-copy story-copy-left story-copy-compact">
+                <p class="page-kicker" data-narrate>Chapter six · Ghosts of 2026</p>
+                <h2 id="rabbit-war-page-7-title" data-narrate>Tomorrow’s mistake, hidden in today.</h2>
+                <p data-narrate>Towering inside the cathedral-like cavern loomed the legendary Tomato Nuke—giant glowing crimson machinery wrapped in emerald vines and tilted antique clocks. “This is 2026 tech,” Bunker whispered. “We’re still in 2025.”</p>
+                <p data-narrate>Shimmering green visions flickered through the air like ghosts of a future already broken: Gilliam handing rabbit blueprints to careless labs, tangled experiments, and mutated worms burrowing backward through time.</p>
+                <p class="story-lesson" data-narrate>Big inventions carry big responsibilities—and the garden remembers every choice we make.</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="Thirteen seconds" aria-labelledby="rabbit-war-page-8-title">
+            <img class="page-art" src="./assets/rabbit-war-2025/page-08-thirteen-seconds.png" alt="Camo clutches a glowing orange data core as Bunker, Sergeant Smirk, and Boomstick sprint out of the collapsing glowing tunnel into a valley where the sun rises from the wrong horizon.">
+            <div class="art-shade art-shade-right" aria-hidden="true"></div>
+            <div class="page-copy story-copy story-copy-right">
+                <p class="page-kicker" data-narrate>Countdown · Zero zero thirteen</p>
+                <h2 id="rabbit-war-page-8-title" data-narrate>“Out! Now!”</h2>
+                <p data-narrate>Suddenly the cavern hummed with a roaring countdown. Bunker seized Camo’s shoulder to pull him clear, while Camo lunged for one precious glowing orange data core pulsing beside the console.</p>
+                <p data-narrate>With a thunderous VWHOOOM, the chamber folded inward behind their heels! Unit K tumbled safely out into the open air—only to freeze in surprise. Camp Crunch lay silent and empty, and the golden sun was rising from the wrong direction.</p>
+                <p class="spoken-line" data-narrate>They had jumped straight across time.</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="The Worm King" aria-labelledby="rabbit-war-page-9-title">
+            <img class="page-art" src="./assets/rabbit-war-2025/page-09-worm-king.png" alt="Amid twilight mist in silent Camp Crunch, Unit K stands bravely before the colossal crowned Worm King wearing tattered carrot banners and old brass rabbit medals.">
+            <div class="art-shade art-shade-left" aria-hidden="true"></div>
+            <div class="page-copy story-copy story-copy-left">
+                <p class="page-kicker" data-narrate>Chapter seven · The other string</p>
+                <h2 id="rabbit-war-page-9-title" data-narrate>“You’re from the other string.”</h2>
+                <p data-narrate>Out of the silver mist rose the colossal Worm King—wearing a weathered iron crown, tattered carrot banners, and gleaming old rabbit medals. Unit K stepped into a brave defensive line, yet the giant did not attack.</p>
+                <p data-narrate>“You’re from the other string,” the Worm King rumbled softly. “The branch that refused to listen.” Camo stared in wonder at the familiar medals. “You… used to be one of us?”</p>
+                <p class="spoken-line" data-narrate>“I still am,” the Worm King answered, showing them the cost of a timeline nobody saved in time.</p>
+            </div>
+        </section>
+
+        <section class="story-page ending-page" data-page-label="The clock ticked down" aria-labelledby="rabbit-war-page-10-title">
+            <img class="page-art" src="./assets/rabbit-war-2025/page-10-temporal-surge.png" alt="Standing shoulder to shoulder on a ridge, Camo holds the glowing data core beside Bunker, Sergeant Smirk, and Boomstick facing a magnificent swirling emerald Temporal Surge surrounded by floating golden clocks.">
+            <div class="art-shade art-shade-right" aria-hidden="true"></div>
+            <div class="page-copy story-copy ending-copy story-copy-right">
+                <p class="page-kicker" data-narrate>Last surge · To be continued</p>
+                <h2 id="rabbit-war-page-10-title" data-narrate>“Then let’s make it count.”</h2>
+                <p data-narrate>Ahead of Unit K, a dazzling emerald Temporal Surge spiraled open among floating golden clock faces—one last shimmering doorway back to undo this broken future. Camo held the glowing data core steady while his green scarf snapped in the wind.</p>
+                <p class="story-lesson" data-narrate>Small things—and brave friends standing side by side—can change the whole world.</p>
+                <p class="spoken-line" data-narrate>No words. Just breath. Just resolve. And the clock ticked down.</p>
+                <button class="again-button" type="button" data-story-action="again">
+                    Read Issue One again
+                    <span aria-hidden="true">↺</span>
+                </button>
+            </div>
+        </section>
+    </template>
+
     <template id="book-blackbeard-golden-whale-template">
-        <section class="story-page comic-page cover-page" data-page-label="Cover" aria-labelledby="blackbeard-cover-title">
-            <img class="comic-art" src="./assets/blackbeard-golden-whale/cover.png" alt="Comic cover: Call Me Starbeard — Capt. Blackbeard & the Golden Whale. Capt. Blackbeard grips a harpoon aboard The Blue Pearl beside Starbeard writing in a glowing compass logbook while the Golden Whale leaps over swirling waves.">
+        <section class="story-page comic-page cover-page" data-page-label="Cover · Voyage to Yose Might" aria-labelledby="blackbeard-cover-title">
+            <img class="comic-art" src="./assets/blackbeard-golden-whale/yose-might-cover.png" alt="Comic cover: Capt. Blackbeard Issue 01 — The Tesla Pirate Ship Challenge: Voyage to Yose Might. Capt. Blackbeard holds his radio above The Blue Pearl speeding down a rain-slicked pine road as Starbeard celebrates winning the Thanksgiving Plumbing Wars on remote transmission beneath snowy mountains, a Buffabeast, a Meest, and an erupting geyser.">
             <div class="sr-only">
-                <h2 id="blackbeard-cover-title" data-narrate>Capt. Blackbeard and the Golden Whale — Issue One</h2>
-                <p data-narrate>Call me Starbeard. Capt. Blackbeard and Starbeard sail aboard The Blue Pearl in pursuit of rare charging badges, a steaming kettle of tea, and the legendary Golden Whale.</p>
+                <h2 id="blackbeard-cover-title" data-narrate>Capt. Blackbeard — Issue One: Voyage to Yose Might</h2>
+                <p data-narrate>The Tesla Pirate Ship Challenge. Captain Blackbeard sails The Blue Pearl from Caramel Cove and the Oregon Coast toward snow-wrapped Yose Might and the Utah Charging Galleons while Starbeard cheers the victory of the Thanksgiving Plumbing Wars over remote transmission.</p>
             </div>
         </section>
 
@@ -3885,6 +4335,261 @@
             <div class="comic-end-actions">
                 <button class="again-button" type="button" data-story-action="again">
                     Read Issue One again
+                    <span aria-hidden="true">↺</span>
+                </button>
+            </div>
+        </section>
+    </template>
+
+    <template id="book-starbeard-pirate-treasure-template">
+        <section class="story-page cover-page is-current" data-page-label="Cover" aria-labelledby="pirate-treasure-cover-title">
+            <img class="page-art" src="./assets/starbeard-buried-pirate-treasure/cover.png" alt="Beneath a twilight-to-starlight coastal sky beside a crooked pine tree and rolling blue waves, Starbeard and Juliet kneel together over a glowing parchment treasure map and a carved wooden dragonfly chest tucked into golden dune sand.">
+            <div class="art-shade art-shade-left" aria-hidden="true"></div>
+            <div class="page-copy cover-copy moonlit-cover-copy">
+                <p class="eyebrow" data-narrate>A two-day coastal treasure hunt</p>
+                <h2 class="cover-title" id="pirate-treasure-cover-title" data-narrate>Starbeard’s Buried<br>Pirate Treasure</h2>
+                <p class="dek" data-narrate>When footprints wipe away the hidden X, two determined explorers follow rhyming clues, midnight lantern light, and coastal wonders across two bright days to uncover a carved dragonfly chest—and an even sweeter secret at journey’s end.</p>
+                <button class="begin-button" type="button" data-story-action="begin">
+                    Follow the trail
+                    <span aria-hidden="true">→</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="Two candy canes" aria-labelledby="pirate-treasure-page-2-title">
+            <img class="page-art" src="./assets/starbeard-buried-pirate-treasure/page-02-candy-canes.png" alt="At a sunny park gate beneath leafy green trees, Juliet hugs Starbeard warmly and holds out two red-and-white striped candy canes while Starbeard smiles with a rolled parchment treasure map and rhyming scroll.">
+            <div class="art-shade art-shade-left" aria-hidden="true"></div>
+            <div class="page-copy story-copy moonlit-story-copy story-copy-left">
+                <p class="page-kicker" data-narrate>Day One · A sweet beginning</p>
+                <h2 id="pirate-treasure-page-2-title" data-narrate>“I brought two candy canes—one is for you!”</h2>
+                <p data-narrate>The moment Juliet spotted Starbeard waiting by the park bench beneath the dappled trees, she sprinted straight into his arms for a giant explorer hug.</p>
+                <p data-narrate>Then, with eyes sparkling like pirate doubloons, she pulled two red-and-white striped candy canes from her pack and held one proudly high. “I have two candy canes,” Juliet beamed. “One is for you!”</p>
+                <p data-narrate>Starbeard chuckled into his copper beard and tucked the peppermint treasure safely aside. “Thank you, First Mate! Before we nibble a single stripe, we have a real pirate quest to follow.” Out from his coat pocket came a weathered parchment map—and a scroll titled <em>The Treasure Trail</em>.</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="The playground bridge" aria-labelledby="pirate-treasure-page-3-title">
+            <img class="page-art" src="./assets/starbeard-buried-pirate-treasure/page-03-playground-bridge.png" alt="High on a wooden playground lookout bridge among tall green trees, Starbeard reads aloud from a parchment scroll as Juliet peers across a shimmering sunlit lake filled with gliding and paddling ducks.">
+            <div class="art-shade art-shade-right" aria-hidden="true"></div>
+            <div class="page-copy story-copy moonlit-story-copy story-copy-right">
+                <p class="page-kicker" data-narrate>Clue One · The Treasure Trail</p>
+                <h2 id="pirate-treasure-page-3-title" data-narrate>“Begin upon the playground height, where all the world lies spread in sight.”</h2>
+                <p data-narrate>Starbeard cleared his throat like a proper sea captain and read the first verse aloud: “Begin upon the playground height, where all the world lies spread in sight. A mountain tall, a lofty crown—from there ye gaze on all around.”</p>
+                <p data-narrate>Up the wooden steps they climbed, boots clattering across the swaying playground bridge. Far below shimmered a wide green lake where ducks flapped, glided, and paddled like tiny feather-captains in their boats.</p>
+                <p class="spoken-line" data-narrate>“Look how far we can see!” Juliet cheered. “But though the view is grand and wide,” Starbeard grinned, reading on, “no treasure there itself doth hide. Set forth and leave that lookout home!”</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="The lake turtle" aria-labelledby="pirate-treasure-page-4-title">
+            <img class="page-art" src="./assets/starbeard-buried-pirate-treasure/page-04-lake-turtle.png" alt="Along a grassy lakeside path near red park fence bars and cruising geese, Juliet points excitedly with Starbeard crouching beside her as a small green pond turtle slides smoothly off a sunlit bank into rippling blue water.">
+            <div class="art-shade art-shade-left" aria-hidden="true"></div>
+            <div class="page-copy story-copy moonlit-story-copy story-copy-left">
+                <p class="page-kicker" data-narrate>Clue Two · Where geese are fed</p>
+                <h2 id="pirate-treasure-page-4-title" data-narrate>A shy green turtle slid straight into the shining water.</h2>
+                <p data-narrate>Following the trail down past red crossing bars where honking geese patrolled the grass, Juliet suddenly froze mid-step and pointed straight toward the sunlit shore.</p>
+                <p class="spoken-line" data-narrate>“Look, Starbeard! A real turtle!”</p>
+                <p data-narrate>Starbeard knelt quietly beside her just in time to see a small mossy-shelled turtle blink once in the afternoon sun—and go <span class="story-sound">plip-splash!</span> sliding gently down the bank and disappearing into cool blue ripples.</p>
+                <p class="spoken-line" data-narrate>“Good eyes, First Mate,” Starbeard smiled as concentric circles danced across the lake. “Even pirates stop to say hello to the neighbors.”</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="The stone bird" aria-labelledby="pirate-treasure-page-5-title">
+            <img class="page-art" src="./assets/starbeard-buried-pirate-treasure/page-05-stone-bird.png" alt="Beside a sunlit park trail curving around the lake, Juliet laughs beside a weathered stone bird statue on a carved pedestal as Starbeard kneels to read a bronze trail plaque aloud.">
+            <div class="art-shade art-shade-right" aria-hidden="true"></div>
+            <div class="page-copy story-copy moonlit-story-copy story-copy-right">
+                <p class="page-kicker" data-narrate>Clue Three · A motionless sentinel</p>
+                <h2 id="pirate-treasure-page-5-title" data-narrate>They found a bird that does not peck, nor sing, nor bend.</h2>
+                <p data-narrate>Round the bend of the whispering shore, Starbeard unfolded the next stanza of <em>The Treasure Trail</em>: “Then wander onward, round the end, to find a bird that does not bend. It does not peck, it does not sing, nor fold a feather, wing to wing.”</p>
+                <p data-narrate>Juliet darted ahead and let out a gasp of triumph beside a weathered stone bird perched silently above a trail plaque.</p>
+                <p class="spoken-line" data-narrate>“That’s it!” she laughed, tapping the crinkled map. “Your map looks awfully old, Starbeard—maybe because Starbeard himself is that old!” Starbeard pushed up his glasses in mock astonishment while the stone sentinel kept quiet watch.</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="The patient root" aria-labelledby="pirate-treasure-page-6-title">
+            <img class="page-art" src="./assets/starbeard-buried-pirate-treasure/page-06-tree-root.png" alt="Along a winding paved footpath bordered by lush green clover, Starbeard and Juliet kneel beside a mighty golden-brown tree root swelling up through cracked dark asphalt in warm afternoon light.">
+            <div class="art-shade art-shade-left" aria-hidden="true"></div>
+            <div class="page-copy story-copy moonlit-story-copy story-copy-left">
+                <p class="page-kicker" data-narrate>Clue Four · Through clover green</p>
+                <h2 id="pirate-treasure-page-6-title" data-narrate>“It moves so slow—one little bit at a time.”</h2>
+                <p data-narrate>Through patches of clover green nibbled short by busy geese, the winding path led beneath tall sheltering oaks. Suddenly Juliet’s boot tapped against a thick, gnarled tree root that had pushed straight upward, cracking right through the heavy dark asphalt.</p>
+                <p data-narrate>Starbeard knelt beside the lifted pavement and rested one hand gently on the ancient bark.</p>
+                <p class="story-lesson" data-narrate>“See how strong a quiet root can be?” he asked softly. “Because it moves so slow, it never has to rush. It just pushes one tiny bit, and then another little bit—until even solid stone makes room for it.”</p>
+                <p data-narrate>Juliet traced the warm bark ridge with her finger, tucking that quiet secret right next to her map.</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="Giant boulders" aria-labelledby="pirate-treasure-page-7-title">
+            <img class="page-art" src="./assets/starbeard-buried-pirate-treasure/page-07-giant-boulders.png" alt="Atop giant sun-warmed coastal boulders on a grassy park rise, Juliet smooths out a crinkled illustrated pirate treasure map while Starbeard leans in beside her, tracing the winding red trail with one finger.">
+            <div class="art-shade art-shade-right" aria-hidden="true"></div>
+            <div class="page-copy story-copy moonlit-story-copy story-copy-right">
+                <p class="page-kicker" data-narrate>Clue Five · Charting the route</p>
+                <h2 id="pirate-treasure-page-7-title" data-narrate>Two explorers spread their pirate map across giant boulders.</h2>
+                <p data-narrate>Beyond the clover rose a cluster of enormous sun-warmed boulders, smooth and gray as slumbering whales. Up scrambled Juliet to claim the tallest lookout stone, spreading the crinkled pirate map flat across its warm crest.</p>
+                <p data-narrate>“Where are we on the map now, Navigator?” Starbeard asked, climbing up beside her.</p>
+                <p data-narrate>Juliet squinted down at the tiny painted bridge, the curving blue lake, and the winding red ink trail. “Right… here!” she declared, planting her finger squarely between the boulders and the distant coastal pines.</p>
+                <p data-narrate>The ocean breeze carried the faintest taste of salt. They were getting closer.</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="The climbing tree" aria-labelledby="pirate-treasure-page-8-title">
+            <img class="page-art" src="./assets/starbeard-buried-pirate-treasure/page-08-climbing-tree.png" alt="Under sweeping boughs of a low, sturdy coastal tree dappled in sunlight, Juliet perches happily among thick gnarled branches in her crimson cape while Starbeard reaches up grinning to spot her safely.">
+            <div class="art-shade art-shade-left" aria-hidden="true"></div>
+            <div class="page-copy story-copy moonlit-story-copy story-copy-left">
+                <p class="page-kicker" data-narrate>Clue Six · Low and stout</p>
+                <h2 id="pirate-treasure-page-8-title" data-narrate>“Look next for trees both low and stout, the kind a child might climb about.”</h2>
+                <p data-narrate>The next verse pointed straight toward a sprawling coastal tree with wide, twisting boughs sweeping close to the grass: “Look next for trees both low and stout, the kind a child might climb about. Could treasure there be tucked away? Perhaps… but still, don’t stop your day.”</p>
+                <p data-narrate>Before Starbeard finished the rhyme, Juliet had hoisted herself joyfully onto a sturdy low limb, red cape billowing like a pirate pennant as she squealed with delight!</p>
+                <p data-narrate>Starbeard reached up laughing to lift her safely down—pausing only to remind her gently not to tug leaves from the branches so the climbing tree stayed healthy for every traveler after them.</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="Steel buffalo" aria-labelledby="pirate-treasure-page-9-title">
+            <img class="page-art" src="./assets/starbeard-buried-pirate-treasure/page-09-steel-buffalo.png" alt="On a grassy slope overlooking a sunlit coastal road, Starbeard crouches playfully in explorer stance beside Juliet, who giggles behind her hands as sleek shiny cars glide past like silver and crimson steel buffalo.">
+            <div class="art-shade art-shade-right" aria-hidden="true"></div>
+            <div class="page-copy story-copy moonlit-story-copy story-copy-right">
+                <p class="page-kicker" data-narrate>Clue Seven · Across the trail</p>
+                <h2 id="pirate-treasure-page-9-title" data-narrate>“For metal buffalo may appear—and if they stampede, steer clear!”</h2>
+                <p data-narrate>At the far edge of the meadow, the low hum of a wide coastal road swelled like distant thunder. Starbeard dropped dramatically onto one knee in the grass, squinting over his glasses with utmost solemnity.</p>
+                <p class="spoken-line" data-narrate>“Listen close, First Mate,” he whispered, holding up the parchment. “‘For metal buffalo may appear, and if they stampede, steer clear, my dear!’”</p>
+                <p data-narrate>He pointed straight at a parade of gleaming cars zooming past—and Juliet burst into bright, bubbling giggles at the idea of shiny horned steel buffalo rumbling down the trail!</p>
+                <p data-narrate>Holding hands tightly until every “buffalo” stopped at the crossing light, they marched safely across toward the salty sea wind.</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="The vanished X" aria-labelledby="pirate-treasure-page-10-title">
+            <img class="page-art" src="./assets/starbeard-buried-pirate-treasure/page-10-vanished-x.png" alt="On a sweeping golden-hour sandy beach beneath a windswept coastal cypress tree overlooking rolling surf, crisscrossing footprints cover the sand around shallow empty holes as Starbeard checks his notes beside a disappointed Juliet.">
+            <div class="art-shade art-shade-left" aria-hidden="true"></div>
+            <div class="page-copy story-copy moonlit-story-copy story-copy-left">
+                <p class="page-kicker" data-narrate>Clue Eight · Where shells meet trees</p>
+                <h2 id="pirate-treasure-page-10-title" data-narrate>So many beachgoers had crossed the sand that the hidden X was gone.</h2>
+                <p data-narrate>Soon earth and breeze met shells, glistening bits of sea glass, and a crooked, wind-dancing coastal tree overlooking the blue ocean. “Search nearby, both bold and wise,” Starbeard read, “and when ye find the secret mark, the little X, the pirate’s spark… dig down deep, don’t stop, don’t rest!”</p>
+                <p data-narrate>Only one trouble waited in the warm afternoon sand: dozens of sunlit beachgoers had wandered back and forth all day long. Every neat line, every secret pirate swirl, and the hidden X itself had vanished beneath a tangle of footprints.</p>
+                <p data-narrate>They dug beside the roots. They scooped beside the dune. Up came shells, cool sand, and smooth pebbles—no chest at all.</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="Never give up" aria-labelledby="pirate-treasure-page-11-title">
+            <img class="page-art" src="./assets/starbeard-buried-pirate-treasure/page-11-motorcycle-lesson.png" alt="In warm twilight glow beside the coastal tree, Starbeard kneels on all fours digging in the sand while Juliet climbs piggyback across his shoulders wrapping her arms around his neck, both framed against sunset dunes and a faint sand sighting line.">
+            <div class="art-shade art-shade-right" aria-hidden="true"></div>
+            <div class="page-copy story-copy moonlit-story-copy story-copy-right">
+                <p class="page-kicker" data-narrate>A hard search · Steady heart</p>
+                <h2 id="pirate-treasure-page-11-title" data-narrate>“You know where it is. You are Starbeard!”</h2>
+                <p data-narrate>Disappointed and sandy to her knees, Juliet watched Starbeard drop onto all fours to dig deeper by hand—and climbed straight onto his back! Wrapping her arms snug around his neck, she rested her chin against his shoulder.</p>
+                <p class="spoken-line" data-narrate>“I want Starbeard to tell me!” she sighed, half-pouting and half-smiling. “You know where it is. You are Starbeard!”</p>
+                <p class="story-lesson" data-narrate>Starbeard sat gently beside her in the sunset sand and brushed curls from her forehead. “Remember when you first learned to ride your little motorcycle?” he asked softly. “At first it wobbled, and felt hard, and seemed like it would never click—until you stuck with it and flew.”</p>
+                <p data-narrate>He dragged one boot along a straight sighting line from the crooked tree into the dunes. “We never give up on a treasure.”</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="The midnight dig" aria-labelledby="pirate-treasure-page-12-title">
+            <img class="page-art" src="./assets/starbeard-buried-pirate-treasure/page-12-midnight-dig.png" alt="On a dark starlit beach beside rolling silver-edged waves and a glowing brass lantern on the sand, Starbeard stands in a deep trench holding a yellow-handled shovel in joyful surprise as his blade uncovers the corner of a carved wooden dragonfly chest.">
+            <div class="art-shade art-shade-left" aria-hidden="true"></div>
+            <div class="page-copy story-copy moonlit-story-copy story-copy-left">
+                <p class="page-kicker" data-narrate>Nighttime Interlude · Cold ocean breeze</p>
+                <h2 id="pirate-treasure-page-12-title" data-narrate>In the dark ocean wind, Starbeard dug alone until—CLUNK!</h2>
+                <p data-narrate>Long after twilight faded and a cold midnight breeze whipped off the dark ocean, Starbeard returned to the quiet beach alone—carrying a warm brass lantern and a sturdy yellow-handled shovel.</p>
+                <p data-narrate>Moonlight silvered the crashing surf as he measured every footstep along the sighting line and began to dig. Deeper went the trench. Colder blew the wind. With every empty scoop, a tiny worry tugged at his ribs: <em>Had somebody else found Juliet’s treasure first?</em></p>
+                <p data-narrate>Then—<span class="story-sound">CLUNK!</span> Starbeard froze, breathless, as his yellow-handled shovel hit solid wood deep in the cold sand—leaving two tiny heroic nicks right on the carved lid! Lifting the lantern close, he grinned ear to ear at the <strong>carved wooden dragonfly chest</strong>, smoothed the beach neat for morning, and whispered thanks to the stars.</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="One more clue" aria-labelledby="pirate-treasure-page-13-title">
+            <img class="page-art" src="./assets/starbeard-buried-pirate-treasure/page-13-morning-clue-litter.png" alt="On a bright morning path toward the dunes, Starbeard—wearing a neat copper braid—and Juliet in her crimson cape and twirly plum skirt pause by the grass as Juliet drops a stray red can into a cleanup bag to protect the ocean.">
+            <div class="art-shade art-shade-right" aria-hidden="true"></div>
+            <div class="page-copy story-copy moonlit-story-copy story-copy-right">
+                <p class="page-kicker" data-narrate>Day Two · Morning tide</p>
+                <h2 id="pirate-treasure-page-13-title" data-narrate>“Starbeard gave me one more clue!”</h2>
+                <p data-narrate>Morning arrived crisp and sunlit, and Starbeard greeted Juliet with a secret pirate wink.</p>
+                <p class="spoken-line" data-narrate>“Guess what?” he beamed, hoisting his pack as his copper hair swung in a neat explorer’s braid behind his shoulder. “Starbeard gave me one more clue last night in the starlight!”</p>
+                <p data-narrate>Juliet’s eyes went round as moons. “You found where the X went?!”</p>
+                <p data-narrate>“Come help me finish our dig the proper way,” Starbeard laughed. Along the sunny path toward the beach, they spotted a shiny empty can and wind-blown wrappers—and paused right away to scoop them up into a cleanup bag, keeping the sea turtles and ocean sparkling safe.</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="Meteorites &amp; buffaloes" aria-labelledby="pirate-treasure-page-14-title">
+            <img class="page-art" src="./assets/starbeard-buried-pirate-treasure/page-14-turtle-meteorites.png" alt="At a sunny lakeside boardwalk opening toward coastal sand dunes, Juliet rides happily high on Starbeard’s shoulders waving back at a little green turtle swimming in the shimmering lake while playful daydream clouds above picture glowing meteorites and a wading water-buffalo.">
+            <div class="art-shade art-shade-left" aria-hidden="true"></div>
+            <div class="page-copy story-copy moonlit-story-copy story-copy-left">
+                <p class="page-kicker" data-narrate>Along the water · Curious questions</p>
+                <h2 id="pirate-treasure-page-14-title" data-narrate>They waved to their turtle friend and wondered about meteorites.</h2>
+                <p data-narrate>Passing the lakeside edge, Juliet bounced high on Starbeard’s shoulders and let out a delighted cheer. “Look—there’s our turtle again!”</p>
+                <p data-narrate>Sure enough, the same glossy green shell popped up above the bright water as if wishing the treasure hunters good luck. Safely across the crosswalk toward the warm sand, Juliet gazed up at the wide blue sky and asked whether falling <strong>meteorites</strong> sounded like thunder—and whether <strong>water-buffaloes</strong> liked swimming better than steel ones liked stampeding!</p>
+                <p data-narrate>Between sky rocks and muddy river giants, the short walk felt like crossing half a galaxy together.</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="Treasure uncovered!" aria-labelledby="pirate-treasure-page-15-title">
+            <img class="page-art" src="./assets/starbeard-buried-pirate-treasure/page-15-treasure-found.png" alt="Kneeling in warm morning sand beneath the crooked coastal pine overlooking blue sea, Juliet opens a carved wooden treasure chest decorated with a dragonfly on the lid and two tiny shovel nicks, turning a small metal key as gleaming golden-foil chocolate coins spill warm light.">
+            <div class="art-shade art-shade-right" aria-hidden="true"></div>
+            <div class="page-copy story-copy moonlit-story-copy story-copy-right story-copy-compact">
+                <p class="page-kicker" data-narrate>X marks the spot · At last!</p>
+                <h2 id="pirate-treasure-page-15-title" data-narrate>Inside gleamed golden-foil coins and a dragonfly!</h2>
+                <p data-narrate>Back beneath the crooked coastal tree, they knelt side by side and dug swiftly into the sunlit sand—until Juliet’s fingers brushed smooth carved timber!</p>
+                <p data-narrate>She hauled up the <strong>carved wooden dragonfly treasure chest</strong>, giggling in wonder at the two tiny battle-nicks from Starbeard’s midnight shovel right along its lid. Testing the <strong>little metal key</strong> carefully inside the keyhole, Juliet clicked it open and gasped.</p>
+                <p class="spoken-line" data-narrate>“Gold coins—chocolate gold coins—and a dragonfly!”</p>
+                <p data-narrate>Warm golden light winked off every crinkled foil sphere tucked inside, sweeter than any pirate legend because they had stuck together until the very last scoop.</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="Guardian of the shore" aria-labelledby="pirate-treasure-page-16-title">
+            <img class="page-art" src="./assets/starbeard-buried-pirate-treasure/page-16-fishhook-seagulls.png" alt="Along a bright sandy shoreline dotted with swooping white seagulls, Starbeard carefully holds a shiny rescued fishhook by its eye to drop into a wooden beach bin while Juliet looks on proudly holding her golden treasure pouch and tossing fig snacks to the gulls.">
+            <div class="art-shade art-shade-left" aria-hidden="true"></div>
+            <div class="page-copy story-copy moonlit-story-copy story-copy-left">
+                <p class="page-kicker" data-narrate>Careful eyes · Kind hands</p>
+                <h2 id="pirate-treasure-page-16-title" data-narrate>Juliet rescued a hidden fishhook—and fed the laughing gulls.</h2>
+                <p data-narrate>With their carved chest tucked safely into Starbeard’s pack, they wandered down toward the sparkling tide line, kneeling to toss sweet bits of bread and dried figs to a joyful whirlwind of wheeling seagulls.</p>
+                <p data-narrate>Suddenly Juliet stopped cold beside a drift of white shells. Half-buried in the bright sand glinted a sharp, curved <strong>metal fishhook</strong>—invisible until bare toes stepped close.</p>
+                <p data-narrate>Carefully pinching only the safe blunt end, she held it straight up to Starbeard. “Good eyes, guardian of the shore!” he praised softly. “That could really hurt somebody—or a gull.” They marched it straight to the harbor bin, then toasted their rescue with two big rosy puffs of celebratory bubblegum.</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="Deep-sea isopods" aria-labelledby="pirate-treasure-page-17-title">
+            <img class="page-art" src="./assets/starbeard-buried-pirate-treasure/page-17-isopods-waves.png" alt="In sparkling sunlit ocean foam sweeping across mirror-wet beach sand, barefoot Juliet and Starbeard wade with trousers rolled up to their knees and thighs, laughing happily as cool turquoise waves splash around them while searching for ocean creatures.">
+            <div class="art-shade art-shade-right" aria-hidden="true"></div>
+            <div class="page-copy story-copy moonlit-story-copy story-copy-right">
+                <p class="page-kicker" data-narrate>Barefoot adventure · Cold foamy tide</p>
+                <h2 id="pirate-treasure-page-17-title" data-narrate>They splashed barefoot into the waves hunting deep-sea isopods.</h2>
+                <p data-narrate>Next came the coldest, splashiest mission of the day! Boots and socks went neatly into Starbeard’s pack, Juliet slipped her twirly tutu skirt safely ashore, and both explorers rolled their trousers sky-high.</p>
+                <p class="spoken-line" data-narrate>“Deep-sea isopods live way down in the dark ocean trenches!” Starbeard called out over the roar of white seafoam as cold turquoise water swirled around their shins.</p>
+                <p data-narrate>“Watch out, isopods—here come pirates!” Juliet shrieked with laughter, leaping over curling waves until every inch of her rolled-up pants—and half her sleeves—was gloriously soaked from ankle to hip. Time for dry explorer gear on the sunny wharf!</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="The sea-lion wharf" aria-labelledby="pirate-treasure-page-18-title">
+            <img class="page-art" src="./assets/starbeard-buried-pirate-treasure/page-18-sea-lions.png" alt="Along a sunlit weathered wooden harbor wharf railing, Juliet—cozy and dry in fresh navy sweatpants and an oversized hoodie—rides high piggyback behind Starbeard as they peer down in delight at dozens of golden-brown whiskery sea lions lounging and barking on a floating wooden dock.">
+            <div class="art-shade art-shade-left" aria-hidden="true"></div>
+            <div class="page-copy story-copy moonlit-story-copy story-copy-left">
+                <p class="page-kicker" data-narrate>Warm dry clothes · Harbor chorus</p>
+                <h2 id="pirate-treasure-page-18-title" data-narrate>Dozens of whiskery sea lions barked from the sunlit dock.</h2>
+                <p data-narrate>Wrapped warm and toasty in fresh navy sweatpants and an oversized cozy hoodie—because staying warm and healthy always comes first on any voyage—Juliet climbed high behind Starbeard’s shoulders for a royal harbor tour along the wooden wharf.</p>
+                <p data-narrate>Down below the weathered timber railing, dozens of plump, whiskery golden-brown <strong>sea lions</strong> lay stacked in sunlit puddles like furry loaves of bread—lifting their noses to bark, honk, and splash straight at the sky!</p>
+                <p class="spoken-line" data-narrate>“Are those sea dogs or sea pirates?” Juliet giggled, pointing at a tiny pup resting right beside a snoozing giant. “Both,” Starbeard grinned as the harbor chorus echoed across the blue water.</p>
+            </div>
+        </section>
+
+        <section class="story-page" data-page-label="Wharf serenade" aria-labelledby="pirate-treasure-page-19-title">
+            <img class="page-art" src="./assets/starbeard-buried-pirate-treasure/page-19-wharf-piano.png" alt="On a sunlit harbor promenade where a friendly musician plays an upright wooden piano, Starbeard sits on a stone bench chuckling warmly while Juliet stands right behind him, lovingly cupping his bearded cheeks in both hands as she sings joyfully into the bright coastal air.">
+            <div class="art-shade art-shade-right" aria-hidden="true"></div>
+            <div class="page-copy story-copy moonlit-story-copy story-copy-right">
+                <p class="page-kicker" data-narrate>Music by the sea · Full volume</p>
+                <h2 id="pirate-treasure-page-19-title" data-narrate>Juliet cupped Starbeard’s face and sang as loud as she could.</h2>
+                <p data-narrate>Around the corner of the bustling wharf floated bright, rippling piano chords—someone playing a real upright wooden piano right beneath the coastal breeze!</p>
+                <p data-narrate>Starbeard perched on a warm stone ledge beside the music to lace up his boots. Instantly Juliet stepped beside him, <strong>cupped both bearded cheeks gently in her hands</strong>, and launched into a fearless, soaring song straight toward the clouds.</p>
+                <p class="spoken-line" data-narrate>“Sing as loud as you want, First Mate!” Starbeard laughed as rosy warmth lit his face beneath her hands. Around them, sea gulls wheeled, piano keys danced, and even the salt wind seemed to hum along in harmony.</p>
+            </div>
+        </section>
+
+        <section class="story-page ending-page" data-page-label="The captain’s braid" aria-labelledby="pirate-treasure-page-20-title">
+            <img class="page-art" src="./assets/starbeard-buried-pirate-treasure/page-20-braid-ending.png" alt="On a sunlit golden-hour harbor bench overlooking shimmering pink-and-gold waves, Starbeard leans warmly beside Juliet with his long copper hair loose in the ocean breeze while gently tying her wavy brown hair with a woven hair-tie from his own braid beside the open carved wooden chest filled with golden coins, the tiny brass key, the dragonfly keepsake, and two peppermint candy canes.">
+            <div class="art-shade art-shade-left" aria-hidden="true"></div>
+            <div class="page-copy story-copy moonlit-story-copy ending-copy story-copy-left">
+                <p class="page-kicker" data-narrate>Golden hour · Homeward bound</p>
+                <h2 id="pirate-treasure-page-20-title" data-narrate>He pulled the hair-tie right out of his own braid for hers.</h2>
+                <p data-narrate>As golden sunset honeyed the harbor water, Starbeard and Juliet settled side by side on a quiet lookout bench with their open <strong>carved dragonfly chest</strong>, clinking gleaming chocolate gold coins and pulling out the two peppermint candy canes from the very start of their quest.</p>
+                <p data-narrate>Every time Juliet leaned forward, though, the lively ocean breeze tossed wavy brown curls right across her smiling eyes. Without a single word, Starbeard <strong>slipped the woven hair-tie straight out of his own long copper braid</strong>, and gathered Juliet’s curls into a neat explorer’s ponytail. His long copper hair tumbled free into the sunset wind.</p>
+                <p class="story-lesson" data-narrate>“Best treasure hunt ever,” Juliet whispered—and on the map tucked inside Starbeard’s coat, a brand-new golden circle began to glow.</p>
+                <button class="again-button" type="button" data-story-action="again">
+                    Read it again
                     <span aria-hidden="true">↺</span>
                 </button>
             </div>

@@ -15,6 +15,7 @@ Only completed books are added to the library. Each finished book belongs to one
 - **The Three Little Planets:** an eight-spread journey guided by the magical map hidden in Starbeard’s beard.
 - **Starbeard and the Doughnut Planet Map:** an eight-spread rescue guided by the golden map hidden in Juliet’s marmalade, with Starbeard becoming more space-pirate-like along the way.
 - **Starbeard and the Starwater:** an eight-spread treasure hunt about preparing carefully, digging patiently, sharing clear cosmic water, and carrying kindness home.
+- **When Star First Appeared:** a ten-spread cozy origin tale about how a sniffly cold blocks Star’s ancient forgetting pheromone so Juliet and Starbeard can finally remember their tiny blue-teal friend over hot cocoa, pretzel rods, and warm porridge—while healthy Uni keeps forgetting him all over again.
 
 ### The Adventures of Starbeard and Uni
 

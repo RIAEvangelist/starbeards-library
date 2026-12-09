@@ -34,6 +34,10 @@ const BOOKS = {
         title: 'Starbeard and the Starwater',
         templateId: 'book-starwater-template'
     },
+    whenStarAppeared: {
+        title: 'When Star First Appeared',
+        templateId: 'book-when-star-appeared-template'
+    },
     admiralPigeonOne: {
         title: 'The Little Pigeon in the Great Stone Wall',
         templateId: 'book-admiral-pigeon-1-template'
@@ -50,9 +54,21 @@ const BOOKS = {
         title: 'The Runaway Cup',
         templateId: 'book-prism-galaxy-template'
     },
+    voyageToYoseMight: {
+        title: 'Captain Black Beard and the Voyage to Yose Might',
+        templateId: 'book-voyage-to-yose-might-template'
+    },
+    rabbitWar2025: {
+        title: 'The Rabbit War of 2025',
+        templateId: 'book-rabbit-war-2025-template'
+    },
     blackbeardGoldenWhale: {
-        title: 'Capt. Blackbeard & the Golden Whale',
+        title: 'Capt. Blackbeard: Voyage to Yose Might (Comic Issue One)',
         templateId: 'book-blackbeard-golden-whale-template'
+    },
+    starbeardPirateTreasure: {
+        title: 'Starbeard’s Buried Pirate Treasure',
+        templateId: 'book-starbeard-pirate-treasure-template'
     }
 };
 
@@ -104,6 +120,9 @@ let preferredVoice = null;
 let jujuSpeech = null;
 let lastOpenButton = null;
 let activeCopyDrag = null;
+let activePageSwipe = null;
+let suppressNextTrackClick = false;
+let wheelTurnCooldownUntil = 0;
 
 function moveMusicButton(targetSlot) {
     if (musicButton.parentElement !== targetSlot) {
@@ -733,12 +752,16 @@ function updateReaderState(index) {
     const activeDot = dots[currentPageIndex];
 
     if (activeDot) {
-        activeDot.scrollIntoView(
-            {
-                block: 'nearest',
-                inline: 'nearest'
-            }
-        );
+        const dotLeft = activeDot.offsetLeft;
+        const dotRight = dotLeft + activeDot.offsetWidth;
+        const viewLeft = progressDots.scrollLeft;
+        const viewRight = viewLeft + progressDots.clientWidth;
+
+        if (dotLeft < viewLeft) {
+            progressDots.scrollLeft = dotLeft;
+        } else if (dotRight > viewRight) {
+            progressDots.scrollLeft = dotRight - progressDots.clientWidth;
+        }
     }
 
     const currentLabel = pages[currentPageIndex].dataset.pageLabel
@@ -794,8 +817,6 @@ function openBookById(bookId, sourceButton) {
         return;
     }
 
-    characterDirectory.hide();
-    loreGuide.hide();
     if (window.location.hash !== '#book/' + bookId) {
         window.history.pushState(null, '', '#book/' + bookId);
     }
@@ -824,6 +845,186 @@ function focusLastOpenButton() {
     }
 }
 
+function cancelPageSwipe() {
+    if (!activePageSwipe) {
+        return;
+    }
+
+    const swipe = activePageSwipe;
+    activePageSwipe = null;
+    storyTrack.classList.remove('is-swiping');
+
+    if (
+        swipe.dragging
+        && typeof storyTrack.hasPointerCapture === 'function'
+        && storyTrack.hasPointerCapture(swipe.pointerId)
+    ) {
+        storyTrack.releasePointerCapture(swipe.pointerId);
+    }
+}
+
+function handleTrackPointerDown(event) {
+    if (event.pointerType === 'touch') {
+        return;
+    }
+
+    if (event.pointerType === 'mouse' && event.button !== 0) {
+        return;
+    }
+
+    if (activeCopyDrag || activePageSwipe || pages.length < 2) {
+        return;
+    }
+
+    if (
+        event.target.closest(
+            'button, a, select, input, textarea, .copy-move-tools, .admiral-chapter-text'
+        )
+    ) {
+        return;
+    }
+
+    activePageSwipe = {
+        pointerId: event.pointerId,
+        startX: event.clientX,
+        startY: event.clientY,
+        startScrollLeft: storyTrack.scrollLeft,
+        startIndex: currentPageIndex,
+        startTime: performance.now(),
+        lastDeltaX: 0,
+        dragging: false
+    };
+}
+
+function handleTrackPointerMove(event) {
+    if (!activePageSwipe || event.pointerId !== activePageSwipe.pointerId) {
+        return;
+    }
+
+    const deltaX = event.clientX - activePageSwipe.startX;
+    const deltaY = event.clientY - activePageSwipe.startY;
+
+    if (!activePageSwipe.dragging) {
+        if (Math.hypot(deltaX, deltaY) < 8) {
+            return;
+        }
+
+        if (Math.abs(deltaY) > Math.abs(deltaX) * 1.2) {
+            activePageSwipe = null;
+            return;
+        }
+
+        activePageSwipe.dragging = true;
+        storyTrack.classList.add('is-swiping');
+
+        if (typeof storyTrack.setPointerCapture === 'function') {
+            try {
+                storyTrack.setPointerCapture(event.pointerId);
+            } catch {
+                // Ignore capture errors on synthetic pointers.
+            }
+        }
+
+        window.getSelection?.()?.removeAllRanges?.();
+    }
+
+    activePageSwipe.lastDeltaX = deltaX;
+    storyTrack.scrollLeft = activePageSwipe.startScrollLeft - deltaX;
+    event.preventDefault();
+}
+
+function finishTrackSwipe(event) {
+    if (!activePageSwipe || event.pointerId !== activePageSwipe.pointerId) {
+        return;
+    }
+
+    const swipe = activePageSwipe;
+    activePageSwipe = null;
+    storyTrack.classList.remove('is-swiping');
+
+    if (
+        swipe.dragging
+        && typeof storyTrack.hasPointerCapture === 'function'
+        && storyTrack.hasPointerCapture(event.pointerId)
+    ) {
+        try {
+            storyTrack.releasePointerCapture(event.pointerId);
+        } catch {
+            // Ignore capture release errors.
+        }
+    }
+
+    if (!swipe.dragging) {
+        return;
+    }
+
+    suppressNextTrackClick = true;
+    window.requestAnimationFrame(function clearSuppressedTrackClick() {
+        suppressNextTrackClick = false;
+    });
+
+    const pageWidth = storyTrack.clientWidth || 1;
+    const deltaX = Number.isFinite(event.clientX)
+        ? event.clientX - swipe.startX
+        : swipe.lastDeltaX;
+    const elapsedMs = Math.max(1, performance.now() - swipe.startTime);
+    const velocity = Math.abs(deltaX) / elapsedMs;
+    const distanceThreshold = Math.min(120, pageWidth * 0.14);
+    let targetIndex = Math.round(storyTrack.scrollLeft / pageWidth);
+
+    if (deltaX <= -distanceThreshold || (deltaX <= -28 && velocity >= 0.35)) {
+        targetIndex = Math.min(pages.length - 1, swipe.startIndex + 1);
+    } else if (deltaX >= distanceThreshold || (deltaX >= 28 && velocity >= 0.35)) {
+        targetIndex = Math.max(0, swipe.startIndex - 1);
+    }
+
+    goToPage(targetIndex, true);
+}
+
+function handleTrackPointerCancel(event) {
+    if (!activePageSwipe || event.pointerId !== activePageSwipe.pointerId) {
+        return;
+    }
+
+    const wasDragging = activePageSwipe.dragging;
+    cancelPageSwipe();
+
+    if (wasDragging && storyTrack.clientWidth > 0) {
+        goToPage(Math.round(storyTrack.scrollLeft / storyTrack.clientWidth), true);
+    }
+}
+
+function handleTrackWheel(event) {
+    if (readerView.hidden || pages.length < 2 || event.ctrlKey) {
+        return;
+    }
+
+    if (event.target.closest('.admiral-chapter-text')) {
+        return;
+    }
+
+    const absX = Math.abs(event.deltaX);
+    const absY = Math.abs(event.deltaY);
+
+    if (absY <= absX || absY < 16) {
+        return;
+    }
+
+    const now = performance.now();
+    event.preventDefault();
+
+    if (now < wheelTurnCooldownUntil) {
+        return;
+    }
+
+    wheelTurnCooldownUntil = now + 320;
+    goToPage(currentPageIndex + (event.deltaY > 0 ? 1 : -1), true);
+}
+
+function handleTrackDragStart(event) {
+    event.preventDefault();
+}
+
 function returnToLibrary(updateLocation = true) {
     if (readerView.hidden) {
         return;
@@ -832,6 +1033,7 @@ function returnToLibrary(updateLocation = true) {
     if (updateLocation) window.history.pushState(null, '', '#library');
     stopNarration();
     cancelCopyDrag();
+    cancelPageSwipe();
     moveMusicButton(libraryMusicSlot);
     readerView.hidden = true;
     libraryView.hidden = false;
@@ -869,6 +1071,12 @@ function handleReaderBrandClick() {
 }
 
 function handleStoryActionClick(event) {
+    if (suppressNextTrackClick) {
+        event.preventDefault();
+        event.stopPropagation();
+        return;
+    }
+
     const control = event.target.closest('[data-story-action]');
 
     if (!control) {
@@ -937,6 +1145,10 @@ function handleKeydown(event) {
 
 function syncPageFromScroll() {
     scrollFrame = 0;
+
+    if (activePageSwipe?.dragging) {
+        return;
+    }
 
     const pageWidth = storyTrack.clientWidth;
 
@@ -1175,6 +1387,19 @@ readerBrandButton.addEventListener('click', handleReaderBrandClick);
 readButton.addEventListener('click', handleReadClick);
 progressDots.addEventListener('click', handleProgressClick);
 storyTrack.addEventListener('click', handleStoryActionClick);
+storyTrack.addEventListener('dragstart', handleTrackDragStart);
+storyTrack.addEventListener('pointerdown', handleTrackPointerDown);
+storyTrack.addEventListener('pointermove', handleTrackPointerMove);
+storyTrack.addEventListener('pointerup', finishTrackSwipe);
+storyTrack.addEventListener('pointercancel', handleTrackPointerCancel);
+storyTrack.addEventListener('lostpointercapture', handleTrackPointerCancel);
+storyTrack.addEventListener(
+    'wheel',
+    handleTrackWheel,
+    {
+        passive: false
+    }
+);
 storyTrack.addEventListener(
     'scroll',
     handleTrackScroll,
@@ -1182,6 +1407,11 @@ storyTrack.addEventListener(
         passive: true
     }
 );
+if ('onscrollend' in window) {
+    storyTrack.addEventListener('scrollend', syncPageFromScroll, {
+        passive: true
+    });
+}
 window.addEventListener('keydown', handleKeydown);
 window.addEventListener('resize', handleResize);
 window.addEventListener('pagehide', handlePageHide);

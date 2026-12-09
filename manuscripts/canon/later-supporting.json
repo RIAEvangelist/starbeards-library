@@ -1204,6 +1204,7 @@
     "imageAlt": "The Blue Pearl, a gleaming metallic royal-blue falcon-wing electric pirate cruiser on a lantern-lit starry coastal charging pier with its rear falcon-wing door raised over a steaming glass kettle of tea and Captain Black Beard’s flaming-skull & twin-lightning pirate flag flying high.",
     "imagePosition": "50% 48%",
     "storyIds": [
+      "voyageToYoseMight",
       "blackbeardGoldenWhale"
     ],
     "established": [
@@ -1349,6 +1350,7 @@
     "imageAlt": "Larry, the Great Wizard of Plumbing, smiles warmly in a lantern-lit coastal starship workshop holding his glowing constellation-etched Philosopher’s Wrench beside smooth-curved azure pipe blueprints.",
     "imagePosition": "62% 28%",
     "storyIds": [
+      "voyageToYoseMight",
       "blackbeardGoldenWhale"
     ],
     "established": [
@@ -1376,7 +1378,7 @@
       }
     ],
     "notes": [
-      "Comic flashback lore from Capt. Blackbeard & the Golden Whale, Issue One, enriched with his signature Philosopher's Wrench philosophy.",
+      "Comic flashback lore from Capt. Blackbeard: Voyage to Yose Might, Issue One, enriched with his signature Philosopher's Wrench philosophy.",
       "Dedicated solo Studio Art Bible portrait queued to replace the multi-character barracks panel."
     ],
     "production": {
@@ -1472,11 +1474,12 @@
     "imageAlt": "The gleaming Golden Whale, a magical golden motorcycle-whale hybrid, leaps dramatically through foaming blue ocean spray.",
     "imagePosition": "50% 45%",
     "storyIds": [
+      "voyageToYoseMight",
       "blackbeardGoldenWhale"
     ],
     "established": [
-      "Graces the cover of Capt. Blackbeard & the Golden Whale and appears as a glowing golden hologram on Page 8 and Page 9 when Black Beard resolves to beat the seventy-one-mural record and Starbeard grins, 'Then I'll be your Ishmael. Call me Starbeard.'",
-      "Also lends its name to the 4:19 'Do Not Play Until Parked' audio track that makes Captain Black Beard burst out laughing mid-sip of tea."
+      "Appears as a playful gag on Page 8 of Capt. Blackbeard: Voyage to Yose Might (Issue One) when Black Beard vows to beat Shawn Kitchen's seventy-one-mural Gold Wing record, Starbeard grins 'Then I'll be your Ishmael. Call me Starbeard,' and Starbeard's 4:19 'The Golden Whale — Do Not Play Until Parked' track makes Black Beard burst out laughing mid-sip of tea.",
+      "Also stars on a playful teaser concept cover ('Capt. Blackbeard & the Golden Whale') saved for a future joke story once we learn more about Shawn and his Gold Wing."
     ],
     "backstory": [
       "In energy-pirate lore, sighting the Golden Whale means an ordinary road trip has officially crossed the border into legend—and that a captain's photo log is about to become unforgettable."
@@ -1494,11 +1497,11 @@
     "sources": [
       {
         "storyId": "blackbeardGoldenWhale",
-        "location": "Issue One: Cover & Pages 8–9"
+        "location": "Issue One (Voyage to Yose Might): Page 8 gag & Future Joke-Story Concept Cover"
       }
     ],
     "notes": [
-      "Mythical comic symbol and playful Moby-Dick homage within Capt. Blackbeard & the Golden Whale."
+      "Playful Moby-Dick homage and future joke-story concept inspired by the Page 8 gag in Capt. Blackbeard: Voyage to Yose Might (not yet a full story—planned once we learn more about Shawn and his Gold Wing)."
     ],
     "production": {
       "summary": "Canonical storybook visual spec for The Golden Whale (Mythical winged gold-cruiser leviathan of the mural chase), derived from published book artwork and continuity notes.",
@@ -1531,7 +1534,7 @@
       ],
       "guardrails": [
         "A colossal, shimmering golden hybrid of a touring motorcycle and a breaching whale with sculpted golden tail flukes, bright chrome pipes, and sunlit ocean spray flying off its gleaming flanks.",
-        "Mythical comic symbol and playful Moby-Dick homage within Capt. Blackbeard & the Golden Whale."
+        "Playful Moby-Dick homage and future joke-story concept inspired by the Page 8 gag in Capt. Blackbeard: Voyage to Yose Might."
       ],
       "sheets": [
         {
@@ -1542,11 +1545,11 @@
           "caption": "A colossal, shimmering golden hybrid of a touring motorcycle and a breaching whale with sculpted golden tail flukes, bright chrome pipes, and sunlit ocean spray flying off its gleaming flanks."
         },
         {
-          "stage": "Book Reference Plate",
-          "title": "The Golden Whale Issue One Cover",
+          "stage": "Concept Art",
+          "title": "Future Joke-Story Concept Cover — Capt. Blackbeard & the Golden Whale",
           "src": "assets/blackbeard-golden-whale/cover.png",
-          "alt": "The Golden Whale Issue One Cover",
-          "caption": "The breaching Golden Whale motorcycle-leviathan soaring over Captain Black Beard and Starbeard."
+          "alt": "Playful future joke-story concept cover featuring the breaching Golden Whale motorcycle-leviathan soaring over Captain Black Beard and Starbeard.",
+          "caption": "Playful teaser cover saved for a future joke story once we learn more about Shawn and his Gold Wing."
         }
       ]
     }
@@ -1566,10 +1569,11 @@
     "imageAlt": "Good Kitty, a peaceful snowy-white cat, naps contentedly on the upper bunk of the Starship Barracks.",
     "imagePosition": "50% 45%",
     "storyIds": [
+      "voyageToYoseMight",
       "blackbeardGoldenWhale"
     ],
     "established": [
-      "Appears in the Starship Barracks flashback on Page 3 of Capt. Blackbeard & the Golden Whale, sleeping blissfully on the upper bunk right above Black Beard’s flaming-skull banner while Larry lectures on pipe elbows."
+      "Appears in the Starship Barracks flashback on Page 3 of Capt. Blackbeard: Voyage to Yose Might (Issue One), sleeping blissfully on the upper bunk right above Black Beard’s flaming-skull banner while Larry lectures on pipe elbows."
     ],
     "backstory": [
       "Good Kitty is the calm counterpart to Evil Kitty—convinced that any plumbing emergency looks much more reasonable from a warm folded blanket two shelves above the workbench."
@@ -1662,10 +1666,11 @@
     "imageAlt": "Evil Kitty, a mischievous orange tabby cat, bats a shiny metal pipe fitting across the Starship Barracks blueprint table.",
     "imagePosition": "50% 45%",
     "storyIds": [
+      "voyageToYoseMight",
       "blackbeardGoldenWhale"
     ],
     "established": [
-      "Appears on Page 3 of Capt. Blackbeard & the Golden Whale, leaping across the Starship Barracks table to swat a metal pipe fitting right beside Starbeard’s elbow while Larry unveils the kingdom plumbing blueprints."
+      "Appears on Page 3 of Capt. Blackbeard: Voyage to Yose Might (Issue One), leaping across the Starship Barracks table to swat a metal pipe fitting right beside Starbeard’s elbow while Larry unveils the kingdom plumbing blueprints."
     ],
     "backstory": [
       "Though affectionately nicknamed Evil Kitty by the barracks crew, the orange tabby’s greatest villainy consists entirely of stealing warm wrench spots and rolling brass fittings into hard-to-reach corners."
@@ -1759,6 +1764,7 @@
     "imageAlt": "The Hidden Bigfoot peeks quietly from between misty evergreens right beside The Blue Pearl’s headlights.",
     "imagePosition": "50% 45%",
     "storyIds": [
+      "voyageToYoseMight",
       "blackbeardGoldenWhale"
     ],
     "established": [

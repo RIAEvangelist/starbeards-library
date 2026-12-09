@@ -1074,10 +1074,11 @@
     "imageAlt": "The Blue Pearl charges beneath the glowing solar sails and brass lanterns of a Supercharger Galleon.",
     "imagePosition": "50% 10%",
     "storyIds": [
+      "voyageToYoseMight",
       "blackbeardGoldenWhale"
     ],
     "established": [
-      "In Capt. Blackbeard & the Golden Whale (Issue One), Black Beard sails The Blue Pearl across 38 unique Charging Harbors—from the Oregon Coast and Snake River through Idaho Falls, snowy Yose Might, Utah's mural ports, and Bryce Canyon."
+      "In Capt. Blackbeard: Voyage to Yose Might (Issue One), Black Beard sails The Blue Pearl across 38 unique Charging Harbors—from the Oregon Coast and Snake River through Idaho Falls, snowy Yose Might, Utah's mural ports, and Bryce Canyon."
     ],
     "backstory": [
       "Every Supercharger Galleon blends old-world maritime harbor hospitality with clean electric-cyan starship energy—a place for a tired captain to plug in, brew a kettle of tea, and trade holo-calls with Starbeard."
@@ -1085,7 +1086,7 @@
     "relationships": [
       {
         "name": "Captain Black Beard",
-        "detail": "Charted 38 Charging Harbors on his Golden Whale quest."
+        "detail": "Charted 38 Charging Harbors on his Voyage to Yose Might quest."
       },
       {
         "name": "The Blue Pearl",
@@ -1172,7 +1173,7 @@
         },
         {
           "stage": "Polished Art",
-          "title": "Voyage to Yose Might — Issue One Variant Cover",
+          "title": "Voyage to Yose Might — Issue One Cover",
           "src": "assets/blackbeard-golden-whale/yose-might-cover.png",
           "alt": "Voyage to Yose Might cover showing erupting geysers, giant beasts, and rain-slicked roads.",
           "caption": "Full-color frontier cover showcasing Yose Might’s erupting geyser basin and mountain horizon."
@@ -2415,6 +2416,7 @@
     "imageAlt": "Non-comic cinematic painting of Captain Black Beard and Starbeard sharing pizza at Port Galleon Electric Harbor between The Blue Pearl and BUZZ BUCC.",
     "imagePosition": "50% 45%",
     "storyIds": [
+      "voyageToYoseMight",
       "blackbeardGoldenWhale",
       "newHorizons"
     ],
@@ -2520,10 +2522,11 @@
     "imageAlt": "Death FX, Captain Black Beard’s custom electric motorcycle with twin headlights, orange cables, and hand-drawn flaming-skull lightning plate.",
     "imagePosition": "50% 48%",
     "storyIds": [
+      "voyageToYoseMight",
       "blackbeardGoldenWhale"
     ],
     "established": [
-      "Featured in the workshop on Page 1 of Capt. Blackbeard & the Golden Whale, where Black Beard tunes Death FX for a Caramel Cove supporter in Oregon right before spotting the Yose Might challenge.",
+      "Featured in the workshop on Page 1 of Capt. Blackbeard: Voyage to Yose Might (Issue One), where Black Beard tunes Death FX for a Caramel Cove supporter in Oregon right before spotting the Yose Might challenge.",
       "Source of the flaming-skull and crossed-lightning emblem that flies on The Blue Pearl’s pirate flags."
     ],
     "backstory": [
@@ -2615,6 +2618,7 @@
     "imageAlt": "A massive shaggy Buffabeast and towering antlered Meest stand on snowy pine ridges flanking an erupting Yose Might geyser.",
     "imagePosition": "50% 45%",
     "storyIds": [
+      "voyageToYoseMight",
       "blackbeardGoldenWhale"
     ],
     "established": [
@@ -2698,5 +2702,183 @@
         }
       ]
     }
+  },
+  {
+    "id": "stars-homeworld",
+    "name": "Star’s Distant Homeworld",
+    "aliases": [
+      "The Twin-Moon Fern World"
+    ],
+    "kind": "planet",
+    "section": "cosmos",
+    "role": "Bioluminescent ancestral home of Star’s species far across the galaxy",
+    "summary": "A lush, star-lit alien forest world beneath twin silver moons where glowing turquoise star-ferns shelter tiny blue-teal prey creatures who outsmart ferocious predators with an invisible forgetting pheromone.",
+    "appearance": "Deep twilight woodlands carpeted in glowing blue moss and curling turquoise star-ferns beneath twin luminous moons and swirling teal nebulae.",
+    "image": "assets/when-star-first-appeared/page-03-homeworld-predators.png",
+    "imageAlt": "On Star's distant twin-moon homeworld, tiny blue-teal Star sits safely among glowing turquoise ferns as shimmering scent wisps leave a towering nocturnal predator bewildered.",
+    "imagePosition": "60% 50%",
+    "storyIds": [
+      "whenStarAppeared"
+    ],
+    "established": [
+      "Featured in When Star First Appeared when Star tells Juliet, Starbeard, and Uni about his origins far, far away across the galaxy.",
+      "Long ago, Star’s small species were prey on this wild world and evolved a gentle, invisible forgetting pheromone that caused ferocious prowling predators to sniff the air, blink in confusion, and wander away."
+    ],
+    "backstory": [
+      "Juliet drew an open glowing circle on her star chart to mark the far-away region of the galaxy where Star’s twin-moon forest spins beneath swirling teal clouds."
+    ],
+    "relationships": [
+      {
+        "name": "Star",
+        "detail": "Left this distant twin-moon world curious to find gentle travelers who did not need to be outsmarted."
+      },
+      {
+        "name": "Juliet",
+        "detail": "Marked Star’s distant home on her star chart during their cozy sick-day afternoon."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "whenStarAppeared",
+        "location": "Spreads 3 and 8 (Star’s homeworld & Stories of home)"
+      }
+    ],
+    "notes": [
+      "Keep the predators imposing yet storybook-painterly—never gory—and render the forgetting pheromone as delicate translucent silver-teal shimmer wisps."
+    ],
+    "production": {
+      "summary": "Deep indigo woodland canopy, glowing turquoise star-ferns, twin silver-blue moons, and translucent silver-teal pheromone wisps drifting through twilight air.",
+      "palette": [
+        {
+          "name": "Star-Fern Glow",
+          "hex": "#56E0D0",
+          "usage": "Bioluminescent turquoise fern fronds & moss"
+        },
+        {
+          "name": "Twin Moon Silver",
+          "hex": "#C8E8FA",
+          "usage": "Twin moons & delicate forgetting-pheromone wisps"
+        },
+        {
+          "name": "Canopy Midnight",
+          "hex": "#0E1A36",
+          "usage": "Deep silhouetted alien forest backdrop"
+        },
+        {
+          "name": "Predator Amber",
+          "hex": "#F0A83C",
+          "usage": "Glowing puzzled eyes of the nocturnal lynx-dragon beasts"
+        }
+      ],
+      "guardrails": [
+        "Always show twin moons and glowing blue-teal flora so Star’s homeworld remains visually distinct from Moonlit Blossom Planet and Luma Bloom."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Twin-Moon Fern Forest & Forgetting Defense",
+          "src": "assets/when-star-first-appeared/page-03-homeworld-predators.png",
+          "alt": "Star's bioluminescent alien forest beneath twin moons.",
+          "caption": "Canonical color script for Star's distant homeworld, predators, and silver-teal pheromone wisps."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Stardust Vision of Star’s Ringed Homeworld",
+          "src": "assets/when-star-first-appeared/page-08-galaxy-stories.png",
+          "alt": "Glowing golden-teal stardust projection of Star's home planet above Juliet's star chart.",
+          "caption": "Orbital stardust vision showing the blue-teal world, twin moons, and family of tiny blue creatures."
+        }
+      ]
+    }
+  },
+  {
+    "id": "coastal-harbor-treasure-trail",
+    "name": "Coastal Harbor Trail & the Dragonfly Chest",
+    "aliases": [
+      "The Treasure Trail",
+      "Sunlit Harbor Cove"
+    ],
+    "kind": "place",
+    "role": "Two-day treasure cove & wharf",
+    "summary": "A lakeside-to-oceanfront route of rhyming clues, wind-sculpted coastal cypress dunes, buried dragonfly treasure, isopod surf, and piano serenade by the sea.",
+    "appearance": "Sunlit lakeside walkways, red trail bars, mossy boulders, gnarled climbing limbs, windswept beach dunes beside foaming turquoise swells, weathered wharf docks piled with sea lions, and an outdoor wooden upright piano on cobblestones.",
+    "image": "assets/starbeard-buried-pirate-treasure/page-15-treasure-found.png",
+    "imageAlt": "Beneath the crooked coastal cypress beside blue sea, Juliet turns a small key inside the carved wooden dragonfly treasure chest gleaming with crinkled golden foil chocolate coins.",
+    "imagePosition": "38% 55%",
+    "storyIds": [
+      "starbeardPirateTreasure"
+    ],
+    "established": [
+      "Site of Starbeard and Juliet’s two-day 'Starbeard’s Buried Pirate Treasure' expedition—linking a wooden playground lookout bridge, a shy pond turtle, a motionless stone bird, a pavement-cracking root, map boulders, a low climbing tree, and coastal dunes.",
+      "Beneath the wind-bent cypress tree beside the waves lies the carved wooden dragonfly treasure chest—bearing two tiny hero-nicks from Starbeard’s yellow-handled midnight shovel—and farther along the shoreline stretch the sea-lion wharf and waterfront piano promenade."
+    ],
+    "backstory": [
+      "Even when sunlit beachgoers’ feet accidentally erase a hidden pirate X, a quiet midnight sighting line and a never-give-up spirit restore the magic before morning."
+    ],
+    "relationships": [
+      {
+        "name": "Juliet",
+        "detail": "Brought two peppermint candy canes ('one is for you!'), kept beaches cleaner for wildlife, rescued a hidden fishhook, and unlocked the dragonfly chest."
+      },
+      {
+        "name": "Starbeard",
+        "detail": "Penned the rhyming 'The Treasure Trail' verses, dug through the midnight sea breeze, and loosed his own braid hair-tie to gather Juliet’s curls at sunset."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "starbeardPirateTreasure",
+        "location": "Cover and reader pages 2–20"
+      }
+    ],
+    "notes": [
+      "Keep all landmarks pure, timeless storybook coastal park, dune beach, and wooden harbor wharf—free of real-world street signs, city names, or private identifiers."
+    ],
+    "production": {
+      "summary": "Golden sand and sunlit park sage greens transition into cold starlit indigo midnight surf, returning to crisp turquoise ocean spray, warm chestnut wharf timber, and rose-gold harbor twilight.",
+      "palette": [
+        {
+          "name": "Doubloon Gold",
+          "hex": "#F4C244",
+          "usage": "Foil chocolate coins, lantern light & sunset gleam"
+        },
+        {
+          "name": "Coastal Surf Teal",
+          "hex": "#2A879C",
+          "usage": "Foaming ocean swells & turquoise bay sparkles"
+        },
+        {
+          "name": "Chestnut Driftwood",
+          "hex": "#7D5233",
+          "usage": "Carved dragonfly chest, harbor wharf & piano cabinet"
+        },
+        {
+          "name": "Harbor Dusk Indigo",
+          "hex": "#1B294B",
+          "usage": "Midnight dig waves & twilight sky gradients"
+        }
+      ],
+      "guardrails": [
+        "Show two tiny silver shovel nicks along the front lip of the carved wooden dragonfly chest after the midnight dig.",
+        "Juliet’s layered outfits progress organically from crimson cape + teal shirt + plum twirly skirt into surf-splashed trousers and finally warm dry oversized navy hoodie + sweatpants on the chilly wharf."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Carved Dragonfly Chest & Dune X Marks the Spot",
+          "src": "assets/starbeard-buried-pirate-treasure/page-15-treasure-found.png",
+          "alt": "Juliet unlocking the carved wooden dragonfly chest brimming with golden foil coins in morning dune sand.",
+          "caption": "Canonical look for the carved wooden dragonfly chest, tiny brass key, and crooked coastal pine landmark."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Midnight Shovel Discovery on the Tide Dune",
+          "src": "assets/starbeard-buried-pirate-treasure/page-12-midnight-dig.png",
+          "alt": "Starbeard holding a yellow-handled shovel beside his brass lantern in a deep midnight sand trench.",
+          "caption": "Nighttime lighting script and midnight dig continuity before Day Two."
+        }
+      ]
+    },
+    "section": "place"
   }
 ]

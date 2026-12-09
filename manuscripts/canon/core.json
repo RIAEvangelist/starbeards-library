@@ -14,13 +14,17 @@
       "planets",
       "doughnut",
       "starwater",
-      "moonlit"
+      "whenStarAppeared",
+      "moonlit",
+      "starbeardPirateTreasure"
     ],
     "established": [
       "Juliet loves discovering planets and finding treasure, and most of all she loves traveling with Starbeard and Uni. She is the youngest explorer aboard the Cosmic Wanderer. Her important discoveries often begin with attention: a seed humming beneath a leaf, a missing piece in a song, or a neighbor hidden inside what first looked like a treasure map.",
       "In The Three Little Planets, she turns her red cape into the blanket rocket's sail, swings out to rescue a baby pearl-bubble, and listens closely enough to help the bell flowers of Luma Bloom sing again. She carries Naptune's golden dream seed through drifting clouds while her friends keep the route lit and the rope steady.",
       "A breakfast swirl in her marmalade begins the Doughnut Planet adventure. Juliet matches its map to the constellations, steers through the Sprinkle Belt, and catches a stranded golden moon in her cape. She understands that the map has led them to a neighbor. The moon's gift then opens a route toward further ring worlds.",
-      "Juliet also shares the patient work of uncovering starwater and the three-part song that restores the Moonlit Blossom Planet's lullaby. Her bright voice belongs beside Uni's clear notes and Starbeard's warm bass. She contributes her own observations and choices while remaining part of a crew that looks after one another."
+      "Juliet also shares the patient work of uncovering starwater and the three-part song that restores the Moonlit Blossom Planet's lullaby. Her bright voice belongs beside Uni's clear notes and Starbeard's warm bass. She contributes her own observations and choices while remaining part of a crew that looks after one another.",
+      "In When Star First Appeared, a stuffy cold temporarily blocks Star's forgetting pheromone so Juliet and Starbeard can finally remember their tiny blue-teal visitor, share hot cocoa, pretzel rods, and warm porridge with him, and learn about his far-away home world—even though the spell returns once their noses clear.",
+      "In Starbeard’s Buried Pirate Treasure, Juliet brings two peppermint candy canes ('one is for you!') and follows Starbeard’s rhyming The Treasure Trail map across a playground bridge, a lake turtle, a motionless stone bird, a pavement-cracking tree root, giant boulders, a climbing tree, and roaring 'steel buffalo' cars. When beachgoers’ footprints wipe out the X, she climbs onto Starbeard’s back and hears his gentle reminder never to give up (just like learning her motorcycle)—before returning the next sunlit morning to help protect the coast, uncover the carved wooden dragonfly chest filled with gold foil coins, rescue a buried fishhook, splash after deep-sea isopods, sing loudly by a wharf piano, and tie back her windblown curls with the hair-tie from Starbeard’s own braid."
     ],
     "backstory": [
       "Juliet began keeping star charts by drawing the shapes that interested her through the ship's window. A crooked ring might look like a biscuit; three lights might look like a sleeping bird. When she learned a place's proper name, she wrote it beside her first impression instead of rubbing the impression out. Her charts became useful routes with room left for curiosity.",
@@ -66,8 +70,16 @@
         "location": "Reader pages 2–8"
       },
       {
+        "storyId": "whenStarAppeared",
+        "location": "Cover and reader pages 2–10"
+      },
+      {
         "storyId": "moonlit",
         "location": "Reader pages 3–4, 10–21"
+      },
+      {
+        "storyId": "starbeardPirateTreasure",
+        "location": "Cover and reader pages 2–20"
       }
     ],
     "notes": [
@@ -135,6 +147,13 @@
           "caption": "Canonical scale and outfit harmony for Starbeard and Juliet riding side-by-side in full cosmic gear with their parked electric star-motorcycles beneath a golden crescent moon.",
           "src": "assets/studio/juliet/polished-with-starbeard.png",
           "alt": "Polished storybook illustration of Starbeard and Juliet standing proudly together in cosmic riding jackets beside Starbeard's black-and-white red-rimmed electric cruiser and Juliet's crimson #11 bike."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Two-Day Coastal Treasure Hunt & Cozy Hooded Explorer",
+          "caption": "Juliet’s layered coastal wardrobe across warm afternoons, surf-splashing low tide, and fresh dry navy hoodie & sweatpants on the sea-lion wharf—culminating in Starbeard’s own braid hair-tie gathering her curls.",
+          "src": "assets/starbeard-buried-pirate-treasure/page-15-treasure-found.png",
+          "alt": "Kneeling in warm morning sand beneath the crooked coastal pine overlooking blue sea, Juliet opens the carved wooden dragonfly chest full of gold foil chocolate coins."
         }
       ],
       "guardrails": [
@@ -165,17 +184,22 @@
       "planets",
       "doughnut",
       "starwater",
+      "whenStarAppeared",
       "moonlit",
       "sockCaper",
       "pluto",
       "prismGalaxy",
-      "blackbeardGoldenWhale"
+      "voyageToYoseMight",
+      "blackbeardGoldenWhale",
+      "starbeardPirateTreasure"
     ],
     "established": [
       "On his first voyage as captain, young Star Beard arrives at Starling Academy with a crate of learning crystals, a secondhand ship and considerable confidence in his parking. Admiral Pigeon immediately notices something he has missed: tiny robots crossing the landing pad. Their first rescue together teaches him to slow down, share the route-finding and ask what a frightened new learner actually needs.",
       "That learner becomes Pip. The captain carries the cup down an ancient crystal in his teal scarf, then accepts its help finding the cave exit. Before leaving the academy he makes room aboard his unnamed blue-and-brass ship for the admiral. The Runaway Cup explicitly places this meeting long before their later purple-sock adventure.",
       "In Juliet's adventures, Starbeard has a magical beard-map, a steady rescue rope and an appetite for ridiculous destinations. His captain look develops during the journey to Rosegold Ring: a sash, a transformed long coat, a starry hat and finally golden sparks in his beard. Moonlit calls him Admiral Starbeard and a benevolent pirate captain of the Cosmic Wanderer. He hunts lost treasure, helps people and occasionally eats too many pancakes.",
-      "Other books give that adventurous spirit different settings. Pluto expressly calls him a starship captain rather than a pirate, and he learns from a Sensei to listen before choosing a fight. The Sock Caper lets a hotel laundry adventure become a voyage aboard the Starlight Wanderer. There he reminds a recovering Uni that she can rest and still be an adventurer, before discovering her missing sock clinging to his own cape."
+      "Other books give that adventurous spirit different settings. Pluto expressly calls him a starship captain rather than a pirate, and he learns from a Sensei to listen before choosing a fight. The Sock Caper lets a hotel laundry adventure become a voyage aboard the Starlight Wanderer. There he reminds a recovering Uni that she can rest and still be an adventurer, before discovering her missing sock clinging to his own cape.",
+      "In When Star First Appeared, a shared sniffly cold plugs up both Starbeard's and Juliet's noses, letting them remember Star for a whole cozy afternoon of hot cocoa, pretzel rods, warm porridge, and stories of Star's distant home world before recovery gently restores the forgetting pheromone.",
+      "In Starbeard’s Buried Pirate Treasure, Starbeard crafts the rhyming 'The Treasure Trail' scroll for Juliet, compares sticking with a hard search to learning to ride her motorcycle when footprints erase the hidden X, and returns alone in the cold midnight ocean breeze with a yellow-handled shovel—nicking the lid of the carved dragonfly chest before closing Day Two by gifting Juliet the hair-tie straight out of his own long copper braid."
     ],
     "backstory": [
       "After his earliest journeys, Starbeard began leaving spaces in his plans. A cargo list had room for an unexpected passenger; a route had time for a pause; breakfast had an extra portion. He had discovered that being a captain involved noticing what a confident first plan had failed to include. The spare space gradually became one of his most useful supplies.",
@@ -189,6 +213,10 @@
       {
         "name": "Uni",
         "detail": "His very best friend and an enthusiastic partner in exploration, singing and laundry investigations."
+      },
+      {
+        "name": "Star",
+        "detail": "The gentle blue-teal traveler whose forgetting pheromone is blocked whenever Starbeard has a stuffy cold—turning sick days into cozy afternoons of cocoa, pretzel rods, porridge, and quiet friendship."
       },
       {
         "name": "Admiral Pigeon",
@@ -253,6 +281,10 @@
         "location": "Reader pages 2–8"
       },
       {
+        "storyId": "whenStarAppeared",
+        "location": "Cover and reader pages 2–10"
+      },
+      {
         "storyId": "moonlit",
         "location": "Reader pages 2–3, 14 and 19–21"
       },
@@ -263,6 +295,10 @@
       {
         "storyId": "pluto",
         "location": "Spreads 2–3 and 6–10"
+      },
+      {
+        "storyId": "starbeardPirateTreasure",
+        "location": "Cover and reader pages 2–20"
       }
     ],
     "notes": [
@@ -353,6 +389,13 @@
           "src": "assets/studio/starbeard/inked-page7.png",
           "alt": "Inked linework pass of Starbeard and Captain Black Beard across snowy and mural stops.",
           "caption": "Stage 2 ink pass establishing clean line hierarchy before cyan hologram lighting."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Midnight Shovel & Coastal Braid Continuity",
+          "src": "assets/starbeard-buried-pirate-treasure/page-12-midnight-dig.png",
+          "alt": "By lantern light on a starlit midnight beach, Starbeard discovers the carved dragonfly chest with his yellow-handled shovel.",
+          "caption": "Captures Starbeard’s midnight lantern dig, his neat copper braid, and the moment he loosens his hair-tie for Juliet at sunset."
         }
       ],
       "guardrails": [
@@ -378,6 +421,7 @@
       "planets",
       "doughnut",
       "starwater",
+      "whenStarAppeared",
       "moonlit",
       "sockCaper",
       "pluto"
@@ -386,7 +430,8 @@
       "Uni is Starbeard's very best friend, a speaking magical unicorn whose golden horn glows near magic. She warms engines, lights uncertain paths and holds a rescue steady. When Tumble-Turn refuses to settle on an up, she anchors the rocket so Juliet can reach the drifting baby pearl-bubble. At Rosegold Ring, her warm beam loosens the raspberry storm around the trapped moon.",
       "Her magic works alongside observation and other people's contributions. On the Moonlit Blossom Planet, the vine door remains shut when she simply shines her horn at it; listening to its musical pattern opens the way. Her soft, clear voice then joins Juliet and Starbeard in the freely offered song that restores the missing note. In Starwater, she spots the buried space-spade before sharing in the careful digging.",
       "Pluto reveals her exuberant side: she checks the snack cabinet twice, bows into a snowdrift and dances so energetically that Lumi ride her mane. She also reveals fuel crystals, touches the Heart of the Isles and discovers the pool's hidden path through the Luminous Labyrinth.",
-      "In the Sock Caper, Uni declares herself completely better before discovering that recovery can still include tired legs and a stuffy nose. Her favorite purple socks have silver stars and golden toes. She rescues somebody else's striped sock, pauses when she needs to, and solves her own sock's disappearance with the admiral's help. A small adventure proves sufficient without requiring her to prove that she is well."
+      "In the Sock Caper, Uni declares herself completely better before discovering that recovery can still include tired legs and a stuffy nose. Her favorite purple socks have silver stars and golden toes. She rescues somebody else's striped sock, pauses when she needs to, and solves her own sock's disappearance with the admiral's help. A small adventure proves sufficient without requiring her to prove that she is well.",
+      "In When Star First Appeared, ordinary colds do not affect unicorns—so Uni's nose stays completely clear even while Juliet and Starbeard have stuffy colds, causing Uni to keep forgetting Star over and over again even as she kindly warms everyone's hot cocoa mugs with her golden horn."
     ],
     "backstory": [
       "Uni practices gentleness as seriously as brightness. A large beam is splendid for showing everyone where to look; a small glow can help one sleepy friend without filling the cabin with light. She likes to try the same simple task at different strengths, then decide which version actually helps. Some practice sessions end with a beautiful tiny sparkle. Others require opening a window.",
@@ -404,6 +449,10 @@
       {
         "name": "Admiral Pigeon",
         "detail": "The courtyard investigator whose patient gaze reveals the missing sock."
+      },
+      {
+        "name": "Star",
+        "detail": "The tiny blue-teal visitor Uni keeps cheerfully meeting all over again, since ordinary colds do not stuff up a unicorn's nose against Star's forgetting pheromone."
       }
     ],
     "sources": [
@@ -422,6 +471,10 @@
       {
         "storyId": "starwater",
         "location": "Reader pages 2–8"
+      },
+      {
+        "storyId": "whenStarAppeared",
+        "location": "Cover and reader pages 2–10"
       },
       {
         "storyId": "sockCaper",
@@ -508,32 +561,38 @@
     "imageAlt": "Star, a tiny blue-teal furry creature with big dark eyes, sips sparkling purple star juice through a straw.",
     "imagePosition": "50% 45%",
     "storyIds": [
+      "whenStarAppeared",
       "pluto"
     ],
     "established": [
-      "The little blue-teal creature accompanies Starbeard and Uni from the asteroid passage onward in The Treasure of Pluto and the Luminous Labyrinth. It clings to the captain's chair, is noticed with surprise, and is forgotten again five minutes later.",
-      "At the cosmic café, Star has a straw and a sparkling drink of its own, sighing when Starbeard and Uni wonder whether someone else came along and brightening as soon as they look down. At home, Star sleeps peacefully on a cushion and opens one hopeful eye when the captain notices it once more.",
-      "In the Pluto book itself, Starbeard and Uni never learn the little creature's name; JuJu officially named this loyal little blue companion Star so nobody will ever forget it again."
+      "In When Star First Appeared, we learn why everyone keeps forgetting Star: his species evolved a special invisible pheromone on their distant home world far, far away in the galaxy. Long ago when they were small prey animals, breathing in that pheromone made ferocious predators forget they were even there and wander harmlessly away.",
+      "Because the pheromone only works when breathed in through the nose, Star first truly became friends with Juliet and Starbeard on a chilly afternoon when both caught a stuffy cold. Their stuffed-up noses blocked the pheromone, letting them remember Star while sipping hot cocoa, eating crunchy pretzel rods and warm porridge, and hearing tales of his far-away planet—even as healthy Uni kept forgetting him over and over because colds do not affect unicorns.",
+      "Once Juliet and Starbeard recovered and took a clear breath, they forgot Star again—just as Starbeard and Uni keep forgetting him five minutes later aboard the starship, at the cosmic café, and at home in The Treasure of Pluto and the Luminous Labyrinth. Still, Star never stops visiting, treasuring every bright moment they see him—and secretly loving sniffly sick days best, when he can bring comfort and cozy company while his friends get better.",
+      "In the Pluto book itself, Starbeard and Uni never learn the little creature's name; JuJu officially named this loyal little blue companion Star so nobody will ever forget him again."
     ],
     "backstory": [
-      "Star learned to explore by noticing where bigger travelers paused. A low shelf offered the best view of a star chart; a warm cushion made an excellent place to listen; the quiet side of a booth always had room for one more glass of sparkling star juice.",
-      "Carrying a private collection of small details from every stop, Star is the gentlest reminder aboard any ship that even the quietest friend belongs right in the middle of the adventure—especially now that JuJu made sure everyone knows Star's name."
+      "Star learned to explore by noticing where bigger travelers paused. A low shelf offered the best view of a star chart; a warm cushion made an excellent place to listen; the quiet side of a booth always had room for one more glass of sparkling star juice or a thimble-sized mug of hot cocoa.",
+      "Carrying a private collection of small details from every stop—and holding onto every warm sick-day memory even when his friends' clear noses make them forget—Star is the gentlest comfort-keeper and quietest friend aboard any ship."
     ],
     "relationships": [
       {
         "name": "Starbeard",
-        "detail": "Its traveling companion, who kept forgetting Star was aboard until looking down with delight."
+        "detail": "His traveling companion, who first truly remembered him during a stuffy-nosed cold over cocoa, pretzel rods, and warm porridge—and keeps rediscovering him with delight on later voyages."
       },
       {
         "name": "Uni",
-        "detail": "Shares the Pluto expedition, the cosmic café booth, and the cozy return home with Star."
+        "detail": "Shares the cabin, the Pluto expedition, and the cosmic café booth with Star, though her clear unicorn nose makes her forget and cheerfully re-meet him more often than anyone else."
       },
       {
         "name": "Juliet",
-        "detail": "Gave the little blue creature its official name, Star, so it would never be forgotten again."
+        "detail": "First truly remembered Star alongside Starbeard during their shared cold, charted his distant home world, and gave him his official name so he would never be forgotten."
       }
     ],
     "sources": [
+      {
+        "storyId": "whenStarAppeared",
+        "location": "manuscripts/when-star-first-appeared.md: Cover and Spreads 2–10; index.html #when-star-cover-title through #when-star-page-10-title; assets/when-star-first-appeared/."
+      },
       {
         "storyId": "pluto",
         "location": "manuscripts/book-3-pluto-labyrinth.md: Spread 2 — The Asteroids, Spread 6 — The Cosmic Café, Spread 9 — Home Base; index.html #pluto-page-2-title, #pluto-page-6-title, #pluto-page-9-title; assets/cosmic-cafe.png and assets/celestial-isles.png."
@@ -541,6 +600,7 @@
     ],
     "notes": [
       "Formerly listed as 'The Mysterious Little Companion' before JuJu officially named the little blue creature Star.",
+      "When Star First Appeared establishes the canonical biology behind the forgetting gag: a natural prey-defense pheromone that only acts when inhaled through an unobstructed nose.",
       "Keep Star distinct from Admiral Pigeon, Pip, and every other named companion."
     ],
     "production": {
@@ -586,11 +646,26 @@
           "caption": "Star brightening up beside a tall glass of sparkling violet star juice with a bendy straw.",
           "src": "assets/characters/star.png",
           "alt": "Polished storybook portrait of Star, a small fluffy blue-teal creature with big dark eyes sipping sparkling purple star juice through a straw."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Forgetting Pheromone — Distant Homeworld Defense",
+          "caption": "Star sitting calmly beneath glowing turquoise star-ferns on his distant homeworld while shimmering silver-teal pheromone wisps leave a towering predator bewildered.",
+          "src": "assets/when-star-first-appeared/page-03-homeworld-predators.png",
+          "alt": "Tiny blue-teal Star nestled in bioluminescent ferns as shimmering scent wisps confuse a giant alien predator beneath twin moons."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "First True Hello — Stuffy-Nose Immunity",
+          "caption": "Star beaming joyfully between Juliet and Starbeard as their stuffy noses block his shimmering silver-blue forgetting pheromone for the very first time.",
+          "src": "assets/when-star-first-appeared/page-05-first-remembered.png",
+          "alt": "Juliet and Starbeard smile warmly at tiny blue-teal Star on a star-embroidered cushion while shimmering pheromone wisps curl harmlessly upward."
         }
       ],
       "guardrails": [
-        "Keep Star small enough to perch comfortably on a starship chair headrest or curl up on a single throw cushion.",
-        "Pointed tufted ears, big glossy dark eyes, pale muzzle, and compact round paws—distinct from Pip and Admiral Pigeon."
+        "Keep Star small enough to perch comfortably on a starship chair headrest, hold a pretzel rod almost as tall as his ears, or curl up on a single throw cushion.",
+        "Pointed tufted ears, big glossy dark eyes, pale muzzle, and compact round paws—distinct from Pip and Admiral Pigeon.",
+        "When depicting Star's forgetting pheromone visually, render it as delicate, translucent silver-teal shimmer wisps—never thick smoke or green fumes—and respect the rule that it only causes forgetfulness when breathed in through an unobstructed nose."
       ]
     },
     "section": "character"
@@ -1208,19 +1283,21 @@
     "name": "Otto",
     "aliases": [],
     "kind": "person",
-    "role": "Curious young explorer & dinosaur-constellation spotter",
-    "summary": "A bright-eyed little adventurer with a fearless giggle, pockets full of moon-pebbles, and an uncanny talent for spotting dinosaurs in every star cluster.",
+    "role": "Curious young explorer, train-spotter & Cosmic Mudra Zazen practitioner",
+    "summary": "A bright-eyed, few-words adventurer with a signature mohawk, a volcanic love for every train that rolls past, and an extraordinary Zazen superpower—calming big feelings with his Cosmic Mudra and one huge breath.",
     "appearance": "A joyful young boy with his signature warm chestnut-brown mohawk haircut—closely buzzed sides around his temples and ears with a neat center mohawk strip running from a soft front peak over the top and tapering cleanly at the crown (people across every starport always compliment him on it!)—bright sparkling eyes, rosy freckled cheeks, a cozy ochre-and-cream striped sweater beneath teal star-quilted overalls, a navy-and-gold star-patched explorer vest, a starry little backpack, and sturdy brown lace-up adventure boots.",
     "image": "assets/characters/otto.png",
     "imageAlt": "Otto grins brightly with his crisp buzzed-sides chestnut-brown mohawk on a lantern-lit starship observation deck beneath glowing dinosaur constellations.",
     "imagePosition": "50% 25%",
     "storyIds": [],
     "established": [
-      "Introduced in New Horizons studio canon keeping his own name, Otto, as one of the youngest explorers joining the expanded crew."
+      "Introduced in New Horizons studio canon keeping his own name, Otto, as one of the youngest explorers joining the expanded crew.",
+      "Otto does not talk much at all—he communicates mostly through bright eyes, expressive movement, and sudden bursts of pure joy. Trains are his greatest thrill: when he spots them, he lights up and repeats 'Train!' excitedly, wanting to climb aboard every single passing train and never wanting to get off or wait for the next one.",
+      "When transitions hit hard—especially stepping off a beloved train—Otto can unleash a truly legendary tantrum. After Starbeard taught him Zazen, however, Otto gained a remarkable inner practice: he calms himself using his Cosmic Mudra while sitting in Zazen or even walking calmly through a bustling toy section. Even when big feelings surge, he will sometimes flop right down onto his bottom with a dramatic thump, fold his hands into his Cosmic Mudra, take a HUGE breath in through his nose and out through his mouth, and begin to feel better almost immediately."
     ],
     "backstory": [
-      "Otto believes every good expedition begins with a sturdy tower of blocks, a pocketful of shiny moon-pebbles, and a very loud countdown before launch. Where older navigators see classical star charts, Otto immediately points out Brontosaurus Nebulae and T-Rex Comets—and somehow his dinosaur landmarks always lead the crew straight to something marvelous.",
-      "He loves running alongside Noodle (who is easily twice his height and delighted to match his bounce), trading sketches with Hana, and asking Starbeard whether the next planet has both snacks and rockets."
+      "Otto is a boy of very few words who notices everything—a gleaming locomotive rumbling down an underground tunnel, a Brontosaurus Nebula hiding in a star chart, or the exact rhythm of a steady breath. Where older navigators rush to fill the air with speeches, Otto points with shining eyes, says 'Train!' when iron wheels sing down the rails, and leads the crew straight to wonder.",
+      "Big feelings still visit Otto like sudden mountain storms, yet his Zazen practice has turned him into one of the bravest little Zen explorers in the cosmos. Whether walking peacefully down a dazzling starport toy aisle with his fingers folded neatly in the Cosmic Mudra, or flopping suddenly onto his bottom to draw in one giant, steady nose-breath and blow the storm right out through his mouth, Otto reminds every grown-up aboard Herbie that stillness is a superpower anyone can carry anywhere."
     ],
     "relationships": [
       {
@@ -1307,6 +1384,8 @@
       ],
       "guardrails": [
         "ALWAYS draw Otto with his signature warm chestnut-brown mohawk—closely buzzed/faded sides above both ears and temples, with a neat medium-short center strip tapering cleanly down the upper back crown (slightly fluffy/spiky when tousled).",
+        "Keep Otto authentically few-words in dialogue: never write long chatty speeches for him—let his bright eyes, gestures, joyful shouts of 'Train!', dramatic big-feeling flops, and peaceful Cosmic Mudra carry his voice.",
+        "When illustrating Otto's Cosmic Mudra (sitting in Zazen or walking calmly through a toy aisle), place his left fingers resting gently atop his right fingers in his lap or in front of his belly, with both thumb tips lightly touching to form a soft oval.",
         "Maintain Otto's youthful proportions, bright smiling eyes, rosy freckles, and open joyous energy.",
         "Striped ochre-and-cream sleeves peek out beneath his star-quilted teal overalls and optional star-patched vest."
       ]
@@ -1916,11 +1995,12 @@
     "imageAlt": "Captain Black Beard grins warmly on a lantern-lit pier at Caramel Cove holding a steaming brass tea mug with The Blue Pearl glowing behind him.",
     "imagePosition": "48% 34%",
     "storyIds": [
+      "voyageToYoseMight",
       "blackbeardGoldenWhale"
     ],
     "newHorizons": true,
     "established": [
-      "In Capt. Blackbeard & the Golden Whale (Issue One), Captain Black Beard rules the coastal harbor kingdom of Caramel Cove in the years after the Zero Raids. While visiting the Oregon Coast to help a supporter of his kingdom, he spots a legendary race for the system's finest energy pirates: the Yose Might Rare Completion Badge.",
+      "In Capt. Blackbeard: Voyage to Yose Might (Issue One), Captain Black Beard rules the coastal harbor kingdom of Caramel Cove in the years after the Zero Raids. While visiting the Oregon Coast to help a supporter of his kingdom, he spots a legendary race for the system's finest energy pirates: the Yose Might Rare Completion Badge.",
       "Declaring the deadline 'an absurd plan,' Black Beard straps his wooden pirate trunk atop his electric-blue cruiser The Blue Pearl and sails anyway—navigating through Weed, Bend, across a dry desert ocean to Ontario, resting at a glowing Supercharger Galleon, and cruising past the Snake River and Idaho Falls while trading holo-calls and brotherhood check-ins with Starbeard.",
       "Arriving through sudden snow to earn the Yose Might Badge at 2:13 P.M., he raises The Blue Pearl's falcon-wing door to brew a celebratory glass kettle of tea right on the snowy roof. Turning south through Utah (logging Nephi, Historic Parowan, Panguitch, Bryce Canyon, and the Las Vegas Strip across 38 unique Charging Harbors for zero dollars spent), he vows to beat the seventy-one-mural record—prompting Starbeard to declare, 'Then I'll be your Ishmael. Call me Starbeard'—and bursts out laughing mid-sip when Starbeard's 'Golden Whale' track catches him off guard."
     ],
@@ -1953,7 +2033,7 @@
     "sources": [
       {
         "storyId": "blackbeardGoldenWhale",
-        "location": "Issue One: Cover & Comic Pages 1–9 (Caramel Cove, Oregon Coast, Supercharger Galleon, Yose Might, Utah Charging Galleon & Las Vegas)"
+        "location": "Issue One (Voyage to Yose Might): Cover, Comic Pages 1–10 & Back Cover (Caramel Cove, Oregon Coast, Supercharger Galleon, Yose Might, Utah Charging Galleon & Las Vegas)"
       }
     ],
     "notes": [
@@ -2017,10 +2097,17 @@
         },
         {
           "stage": "Polished Art",
-          "title": "Issue #1 Cover — Capt. Blackbeard & the Golden Whale",
-          "caption": "Original comic cover showing Captain Black Beard and Starbeard aboard The Blue Pearl beneath the leaping Golden Whale.",
+          "title": "Issue #1 Cover — Capt. Blackbeard: Voyage to Yose Might",
+          "caption": "Official Issue One comic cover featuring Captain Black Beard, Starbeard's Thanksgiving Plumbing Wars transmission, The Blue Pearl, and snowy Yose Might peaks.",
+          "src": "assets/blackbeard-golden-whale/yose-might-cover.png",
+          "alt": "Official Issue One comic cover of Capt. Blackbeard: Voyage to Yose Might with Starbeard and The Blue Pearl."
+        },
+        {
+          "stage": "Concept Art",
+          "title": "Future Joke-Story Concept Cover — Capt. Blackbeard & the Golden Whale",
+          "caption": "Playful teaser cover concept for a future joke story starring Shawn and his Gold Wing—not yet written as a story.",
           "src": "assets/blackbeard-golden-whale/cover.png",
-          "alt": "Original Issue One comic cover of Capt. Blackbeard & the Golden Whale with Starbeard and The Blue Pearl."
+          "alt": "Playful future joke-story concept cover of Capt. Blackbeard & the Golden Whale with Starbeard, The Blue Pearl, and Shawn on a golden motorcycle-whale."
         },
         {
           "stage": "Non-Comic Concept Art",

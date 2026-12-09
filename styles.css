@@ -1278,6 +1278,18 @@ body.is-lore {
     --shelf-accent: var(--gold-bright);
 }
 
+.library-collection-admiral-pigeon {
+    --shelf-accent: rgb(141, 212, 255);
+}
+
+.library-collection-blackbeard {
+    --shelf-accent: rgb(78, 220, 245);
+}
+
+.library-collection-new-horizons {
+    --shelf-accent: rgb(255, 214, 118);
+}
+
 .library-collection-other {
     --shelf-accent: var(--lavender);
 }
@@ -1838,10 +1850,23 @@ body.is-lore {
     overflow-x: auto;
     overflow-y: hidden;
     overscroll-behavior-x: contain;
-    scroll-behavior: smooth;
     scroll-snap-type: x mandatory;
     scrollbar-width: none;
     touch-action: pan-x;
+    cursor: grab;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .story-track {
+        scroll-behavior: smooth;
+    }
+}
+
+.story-track.is-swiping {
+    scroll-behavior: auto;
+    scroll-snap-type: none;
+    cursor: grabbing;
+    user-select: none;
 }
 
 .story-track::-webkit-scrollbar {
@@ -1871,6 +1896,8 @@ body.is-lore {
     object-position: center;
     transform: scale(1.015);
     transition: transform 1.25s cubic-bezier(0.18, 0.72, 0.22, 1);
+    -webkit-user-drag: none;
+    user-select: none;
 }
 
 .story-page.is-current .page-art {
@@ -2535,7 +2562,9 @@ body.is-lore .site-copyright {
     .book-card-doughnut,
     .book-card-moonlit,
     .book-card-sock-caper,
-    .book-card-pluto {
+    .book-card-pluto,
+    .book-card-when-star-appeared,
+    .book-card-pirate-treasure {
         transform: none;
     }
 
@@ -2917,6 +2946,8 @@ body.is-lore .site-copyright {
     border-radius: 12px;
     border: 1px solid rgba(255, 255, 255, 0.16);
     box-shadow: 0 26px 64px rgba(0, 0, 0, 0.65);
+    -webkit-user-drag: none;
+    user-select: none;
 }
 
 .story-page.comic-page .comic-end-actions {
@@ -2934,8 +2965,36 @@ body.is-lore .site-copyright {
     backdrop-filter: blur(8px);
 }
 
+.book-card-voyage-yose-might .book-jacket img {
+    object-position: 74% center;
+}
+
+.book-card-rabbit-war .book-jacket img {
+    object-position: 74% center;
+}
+
 .book-card-blackbeard {
     transform: rotate(-0.3deg);
+}
+
+.book-card-blackbeard .book-jacket img {
+    object-position: 50% 42%;
+}
+
+.book-card-when-star-appeared {
+    transform: rotate(-0.35deg);
+}
+
+.book-card-when-star-appeared .book-jacket img {
+    object-position: 64% 48%;
+}
+
+.book-card-pirate-treasure {
+    transform: rotate(-0.3deg);
+}
+
+.book-card-pirate-treasure .book-jacket img {
+    object-position: 62% 52%;
 }
 
 :is(h1, h2, h3)[tabindex="-1"]:focus,
