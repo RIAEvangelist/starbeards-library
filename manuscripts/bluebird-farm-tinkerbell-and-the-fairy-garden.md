@@ -2,7 +2,7 @@
 
 ## Book Thirteen: Bluebird Farm, Tinkerbell & The Secret Fairy Garden
 
-A medium-long storybook adventure weaving four sunlit ranch days at **Bluebird Farm** into one golden day with **Starbeard** and **Juliet**—greeting **Tinkerbell** the friendly ear-folding farm dog, giggling with boot-nibbling goats and popcorn-eating ducks, walking mini donkeys and gentle horses, sheltering from a sudden rainstorm inside a glass greenhouse glowing with ripe strawberries, sweet honey, golden Inca berries, and a spinning disco ball, chasing speckled chickens (*“I love chickens!”*), soaring on the tire swing after the Popcorn Pirate’s treasure, hosting a tiara tea party and lizard shop, and tiptoeing into Juliet’s whispered **secret Fairy Garden**.
+A medium-long storybook adventure weaving four sunlit ranch days at **Bluebird Farm** into one golden day with **Starbeard** and **Juliet**—greeting **Tinkerbell** (“Tink”), the friendly ear-folding German Shepherd farm dog, giggling with boot-nibbling goats and popcorn-eating ducks, walking mini donkeys and gentle horses, sheltering from a sudden rainstorm inside a glass greenhouse glowing with ripe strawberries, sweet honey, golden Inca berries, and a spinning disco ball, chasing speckled chickens (*“I love chickens!”*), soaring on the tire swing after the Popcorn Pirate’s treasure, hosting a tiara tea party and lizard shop, and tiptoeing into Juliet’s whispered **secret Fairy Garden**.
 
 ### Spread 1 — Cover
 
@@ -11,7 +11,7 @@ A medium-long storybook adventure weaving four sunlit ranch days at **Bluebird F
 - Heading: `Bluebird Farm, Tinkerbell & The Secret Fairy Garden`
 - Artwork: `assets/bluebird-farm-tinkerbell-and-the-fairy-garden/cover.png`
 - Text placement: `left` (`art-shade-left`)
-- Alt text: `On a sun-dappled oak path at Bluebird Farm overlooking a shimmering glass greenhouse, rustic red barn, and mossy oak fairy-garden arch as bright bluebirds flutter overhead, Starbeard kneels smiling beside joyful Juliet in her star-embroidered navy coat and crimson cape while friendly golden-caramel farm dog Tinkerbell leans happily into Juliet’s hug amid a speckled chicken, spotted goat, paddling duck, golden Inca berries, and twinkling fairy-garden gems.`
+- Alt text: `On a sun-dappled oak path at Bluebird Farm overlooking a shimmering glass greenhouse, rustic red barn, and mossy oak fairy-garden arch as bright bluebirds flutter overhead, Starbeard kneels smiling beside joyful Juliet in her star-embroidered navy coat and crimson cape while friendly black-and-tan German Shepherd farm dog Tinkerbell—with tall upright pointed ears and a teal-blue ranch bandana—sits happily beside Juliet amid a speckled chicken, spotted goat, paddling duck, golden Inca berries, and twinkling fairy-garden gems.`
 
 Through sunny pastures, speckled chickens, a rain-kissed greenhouse glowing with golden Inca berries, and a whispered Fairy Garden hidden beneath old oaks, one golden day at Bluebird Farm brims with animal friends and quiet magic.
 
@@ -19,16 +19,16 @@ Through sunny pastures, speckled chickens, a rain-kissed greenhouse glowing with
 
 - Label: `Hello, Tinkerbell`
 - Kicker: `Morning at Bluebird Farm`
-- Heading: `Tinkerbell folded both velvety ears flat to say hello!`
+- Heading: `Tinkerbell folded both tall ears flat to say hello!`
 - Artwork: `assets/bluebird-farm-tinkerbell-and-the-fairy-garden/page-02-tinkerbell-hello.png`
 - Text placement: `right` (`art-shade-right`)
-- Alt text: `Beside a weathered wooden ranch gate topped by two bright bluebirds, Juliet kneels laughing on a sun-dappled gravel lane petting golden-caramel farm dog Tinkerbell, who happily folds her soft velvety drop ears flat back and wags her feathered tail near a colorful braided rope toy while grinning Starbeard crouches beside them.`
+- Alt text: `Beside a weathered wooden ranch gate topped by two bright bluebirds, Juliet kneels laughing on a sun-dappled gravel lane petting black-and-tan German Shepherd farm dog Tinkerbell, who happily folds both tall pointed ears flat back and wags her bushy black-tipped tail near a colorful braided rope toy while grinning Starbeard crouches beside them.`
 
-Past the wide oak gate where two bright bluebirds sang from the fencepost, a warm golden-caramel streak bounded straight down the sunlit lane to sniff their boots—**Tinkerbell**, the friendliest farm dog at Bluebird Farm!
+Past the wide oak gate where two bright bluebirds sang from the fencepost, a friendly black-and-tan streak bounded straight down the sunlit lane to sniff their boots—**Tinkerbell**, the friendliest German Shepherd at Bluebird Farm!
 
-When Juliet knelt to scratch Tinkerbell’s silky crown, both of the dog’s velvety ears folded swiftly flat against her head. “Look, Starbeard! Why does Tinkerbell put her ears down like that when I pet her?” Juliet wondered.
+When Juliet knelt to scratch Tinkerbell’s silky crown, both of the German Shepherd’s tall pointed ears folded swiftly flat against her head. “Look, Starbeard! Why does Tinkerbell put her ears down like that when I pet her?” Juliet wondered.
 
-“To protect her ears so gentle scratches feel extra cozy,” Starbeard chuckled, showing Juliet how to give cheerful sit-and-stay commands before Tinkerbell snatched her braided rope toy—launching a giggly game of tug-of-war: “This is mine, you silly dog!”
+“To protect her ears so gentle scratches feel extra cozy,” Starbeard chuckled, showing Juliet how to give cheerful German sit-and-stay commands before Tinkerbell snatched her braided rope toy—launching a giggly game of tug-of-war: “This is mine, you silly dog!”
 
 ### Spread 3 — Goats, Ducks & Blondie the Bunny
 
@@ -112,7 +112,7 @@ Starbeard chuckled, pulling a rolled parchment note from his star-stitched coat.
 - Heading: `First they soared on the tire swing—then dug up the Popcorn Pirate’s secret booty!`
 - Artwork: `assets/bluebird-farm-tinkerbell-and-the-fairy-garden/page-08-tire-swing-pirate-booty.png`
 - Text placement: `right` (`art-shade-right`)
-- Alt text: `Beneath a leafy sprawling ranch oak, Juliet laughs riding high on a sturdy black tire swing pushed warmly by Starbeard while golden-caramel Tinkerbell bounds playfully alongside two goats chasing scattered popcorn puffs near a freshly unearthed burlap popcorn-treasure pouch and small wooden spade in the clover.`
+- Alt text: `Beneath a leafy sprawling ranch oak, Juliet laughs riding high on a sturdy black tire swing pushed warmly by Starbeard while black-and-tan German Shepherd Tinkerbell bounds playfully alongside two goats chasing scattered popcorn puffs near a freshly unearthed burlap popcorn-treasure pouch and small wooden spade in the clover.`
 
 First, every proper pirate checks the sky from the ranch **tire swing**! Up, up Starbeard pushed Juliet beneath the spreading oak while talking about how rope friction keeps strong knots tight—and **Tinkerbell** and two bouncy goats raced playful rings underneath her boots.
 
@@ -157,7 +157,7 @@ Beneath mossy oak roots stood tiny arched wooden **fairy doors**, toadstool stoo
 - Heading: `“Even Tinkerbell is hunting for a cool fairy gem!”`
 - Artwork: `assets/bluebird-farm-tinkerbell-and-the-fairy-garden/page-11-fairy-gem-trading.png`
 - Text placement: `left` (`art-shade-left`)
-- Alt text: `Beside a flat mossy oak stump inside the sunlit Fairy Garden, Juliet sits laughing as the Fairy Gem Cashier holding up one hooked Lizard finger in playful Rock-Paper-Scissors against Starbeard’s open hand while golden-caramel Tinkerbell rests her chin eagerly atop the stump sniffing colorful fairy gems and smooth stones arranged between them.`
+- Alt text: `Beside a flat mossy oak stump inside the sunlit Fairy Garden, Juliet sits laughing as the Fairy Gem Cashier holding up one hooked Lizard finger in playful Rock-Paper-Scissors against Starbeard’s open hand while black-and-tan German Shepherd Tinkerbell leans eagerly over the mossy stump sniffing colorful fairy gems and smooth stones arranged between them.`
 
 Across a broad mossy tree stump, Juliet opened the Fairy Garden’s tiniest shop as **Fairy Gem Cashier**, letting Starbeard trade cheerful smiles for gleaming stones—until **Tinkerbell** poked her wet nose right between their elbows!
 
@@ -169,12 +169,12 @@ To decide who got first pick next, they played Rock-Paper-Scissors—and after t
 
 - Label: `Golden ranch sunset`
 - Kicker: `Until our next farm day`
-- Heading: `Under a rosy ranch sky, Tinkerbell tucked down her soft ears and one bright bluebird sang goodnight.`
+- Heading: `Under a rosy ranch sky, Tinkerbell tucked down her tall ears and one bright bluebird sang goodnight.`
 - Artwork: `assets/bluebird-farm-tinkerbell-and-the-fairy-garden/page-12-golden-sunset-goodbye.png`
 - Text placement: `right` (`art-shade-right`)
-- Alt text: `In honey-and-rose sunset light along the sunlit Bluebird Farm dirt lane framing the glowing glass greenhouse and oak fairy grove, Juliet hugs golden-caramel Tinkerbell whose velvety ears fold gently flat beneath Juliet’s hand while friendly goats linger peacefully beside the fence, Starbeard smiles warmly beside her, Juliet holds her single chosen fairy gem and golden Inca berry keepsake, and a bright cobalt bluebird glides across rosy twilight clouds.`
+- Alt text: `In honey-and-rose sunset light along the sunlit Bluebird Farm dirt lane framing the glowing glass greenhouse and oak fairy grove, Juliet pets black-and-tan German Shepherd Tinkerbell whose tall pointed ears fold gently flat beneath Juliet’s hand while friendly goats linger peacefully beside the fence, Starbeard smiles warmly beside her, Juliet holds her single chosen fairy gem and golden Inca berry keepsake, and a bright cobalt bluebird glides across rosy twilight clouds.`
 
-As honey-and-rose sunset spilled across **Bluebird Farm**, friendly goats wandered softly along the lane as if hoping their explorers might linger five minutes more—while **Tinkerbell** leaned warmly against Juliet’s knees and folded both velvety ears lovingly flat under one gentle goodnight scratch.
+As honey-and-rose sunset spilled across **Bluebird Farm**, friendly goats wandered softly along the lane as if hoping their explorers might linger five minutes more—while **Tinkerbell** leaned warmly against Juliet’s knees and folded both tall ears lovingly flat under one gentle goodnight scratch.
 
 Tucked safe in one palm glowed Juliet’s single chosen **fairy gem**; nestled in the other waited one sweet **golden Inca berry** for the ride home.
 

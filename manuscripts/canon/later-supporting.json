@@ -2060,23 +2060,24 @@
     "id": "tinkerbell",
     "name": "Tinkerbell",
     "aliases": [
+      "Tink",
       "Tinkerbell the Farm Dog"
     ],
     "kind": "creature",
     "section": "character",
-    "role": "Friendly golden-caramel farm dog of Bluebird Farm",
-    "summary": "A warm-hearted ranch dog who greets visitors at the bluebird gate, folds both velvety drop ears flat to protect them during gentle head scratches, and hunts for shiny fairy gems beside Juliet.",
-    "appearance": "A medium-sized golden-caramel and warm honey-tan shepherd-collie mix dog (completely distinct from Noodle, the giant charcoal-black Great Dane) with a snowy-cream chest bib, soft feathered tail, creamy muzzle highlights, warm amber-brown eyes, soft velvety drop ears that fold flat back when petted, a rustic teal-blue ranch bandana, and a stitched brown leather collar with a blank round brass bell tag.",
+    "role": "Friendly black-and-tan German Shepherd of Bluebird Farm",
+    "summary": "A warm-hearted black-and-tan German Shepherd ranch dog (“Tink”) who greets visitors at the bluebird gate, answers cheerful German sit-and-stay commands, folds both tall pointed ears flat to protect them during gentle head scratches, and hunts for shiny fairy gems beside Juliet.",
+    "appearance": "A friendly, athletic black-and-tan German Shepherd dog (completely distinct from Noodle, the giant sleek charcoal-black floppy-eared Great Dane) with a classic black saddle across her back, rich tan and fawn legs, chest, and cheeks, a dark muzzle mask, warm amber-brown eyes, a bushy black-tipped tail, tall upright pointed German Shepherd ears that fold smoothly flat back when petted, a rustic teal-blue ranch bandana, and a stitched brown leather collar with a blank round brass bell tag.",
     "image": "assets/characters/tinkerbell.png",
-    "imageAlt": "Tinkerbell, the friendly golden-caramel farm dog of Bluebird Farm wearing a teal-blue bandana and brass collar tag, sits smiling beneath sun-dappled oak leaves beside a bluebird feather and smooth pebble.",
+    "imageAlt": "Tinkerbell, the friendly black-and-tan German Shepherd farm dog of Bluebird Farm with tall upright pointed ears, a teal-blue ranch bandana, and a blank brass collar tag, sits smiling beneath sun-dappled oak leaves beside a bluebird feather and smooth pebble.",
     "imagePosition": "50% 34%",
     "storyIds": [
       "bluebirdFarmFairyGarden"
     ],
     "established": [
-      "Lives at sunlit Bluebird Farm beneath the coastal live oaks, bounding down the gravel lane to sniff Starbeard and Juliet’s boots and greet them warmly beside the bluebird ranch gate.",
-      "Whenever Juliet pets her silky crown, Tinkerbell folds both velvety drop ears gently flat against her skull—which Starbeard explains protects her ears so gentle scratches feel extra cozy.",
-      "Loves playing giggly tug-of-war with a colorful braided rope toy, racing playful circles alongside bouncy farm goats beneath the oak tire swing, poking her wet nose onto the mossy Fairy Garden stump while Juliet runs her Fairy Gem Cashier shop ('Look, even Tinkerbell is trying to find a cool gem!'), and folding her soft ears flat one final time in honey-rose sunset light."
+      "Lives at sunlit Bluebird Farm beneath the coastal live oaks, bounding down the gravel lane as a friendly black-and-tan German Shepherd to sniff Starbeard and Juliet’s boots and greet them warmly beside the bluebird ranch gate.",
+      "Whenever Juliet pets her silky crown, Tinkerbell folds both of her tall pointed German Shepherd ears smoothly flat against her skull—which Starbeard explains protects her ears so gentle scratches feel extra cozy—and cheerfully listens to playful German sit-and-stay commands.",
+      "Loves playing giggly tug-of-war with a colorful braided rope toy, racing playful circles alongside bouncy farm goats beneath the oak tire swing, poking her wet nose onto the mossy Fairy Garden stump while Juliet runs her Fairy Gem Cashier shop ('Look, even Tinkerbell is trying to find a cool gem!'), and folding her tall ears flat one final time in honey-rose sunset light."
     ],
     "backstory": [
       "Long before Starbeard and Juliet ever stepped past the timber ranch gate, Tinkerbell knew every clover patch, oak root, and speckled chicken at Bluebird Farm by scent—keeping polite track of stray goats, friendly ducks, and every dropped fairy pebble glistening along the garden moss."
@@ -2084,11 +2085,11 @@
     "relationships": [
       {
         "name": "Juliet",
-        "detail": "Her delighted ranch friend who scratches her head, plays tug-of-war ('This is mine, you silly dog!'), and shares Fairy Gem Cashier games in the Secret Fairy Garden."
+        "detail": "Her delighted ranch friend who scratches her head, tries cheerful German commands, plays tug-of-war ('This is mine, you silly dog!'), and shares Fairy Gem Cashier games in the Secret Fairy Garden."
       },
       {
         "name": "Starbeard",
-        "detail": "Explains why Tinkerbell folds her velvety ears down when petted, teaches playful commands, and laughs when she joins their fairy-gem shop."
+        "detail": "Explains why Tinkerbell folds her tall German Shepherd ears flat when petted, teaches playful German sit-and-stay commands, and laughs when she joins their fairy-gem shop."
       },
       {
         "name": "Bluebird Farm & The Secret Fairy Garden",
@@ -2102,21 +2103,21 @@
       }
     ],
     "notes": [
-      "Keep Tinkerbell visually distinct from Noodle (Starbeard & Starblaze’s giant charcoal-black Great Dane): Tinkerbell is a medium-sized golden-caramel and cream shepherd-collie mix wearing a teal-blue ranch bandana and blank brass collar tag.",
-      "When petted on the crown of her head, depict her soft velvety drop ears folded smoothly flat back with a blissful squinting smile."
+      "Keep Tinkerbell ('Tink') visually distinct from Noodle (Starbeard & Starblaze’s giant sleek charcoal-black floppy-eared Great Dane): Tinkerbell is a classic black-and-tan German Shepherd with a black saddle, tan legs/chest/cheeks, bushy black-tipped tail, tall upright pointed ears, teal-blue ranch bandana, and stitched brown leather collar with a blank brass collar tag.",
+      "Normally draw Tinkerbell’s tall pointed German Shepherd ears upright and alert; when petted on the crown of her head, depict both tall ears folded smoothly flat back with a blissful squinting smile."
     ],
     "production": {
-      "summary": "Canonical 3-piece Studio Art Bible for Tinkerbell: friendly medium-sized golden-caramel and cream shepherd-collie mix with snowy chest bib, feathered tail, velvety drop ears (folding flat back when petted), teal-blue ranch bandana, and stitched brown collar with a blank brass bell tag.",
+      "summary": "Canonical 3-piece Studio Art Bible for Tinkerbell ('Tink'): friendly black-and-tan German Shepherd with classic black saddle, tan/fawn legs, chest, and cheeks, dark muzzle mask, bushy black-tipped tail, tall upright pointed ears (folding smoothly flat back when petted), teal-blue ranch bandana, and stitched brown leather collar with a blank brass bell tag.",
       "palette": [
         {
-          "name": "Caramel Farm Coat",
-          "hex": "#C8833D",
-          "usage": "Warm golden-caramel body, ears & feathered tail"
+          "name": "German Shepherd Saddle Black",
+          "hex": "#232428",
+          "usage": "Classic dark saddle coat, muzzle mask, ear tips & bushy tail stripe"
         },
         {
-          "name": "Chest Bib Cream",
-          "hex": "#F4EBDC",
-          "usage": "Snowy-cream chest ruff, muzzle stripe & paw tips"
+          "name": "Shepherd Tan & Fawn",
+          "hex": "#C98B47",
+          "usage": "Warm tan-gold legs, chest ruff, cheeks & eyebrow spots"
         },
         {
           "name": "Bluebird Bandana Teal",
@@ -2135,36 +2136,36 @@
         }
       ],
       "guardrails": [
-        "Never confuse Tinkerbell’s medium golden-caramel shepherd-collie silhouette with Noodle’s giant charcoal-black Great Dane silhouette.",
-        "Keep her teal-blue ranch bandana and stitched leather collar with a blank round brass tag consistent across spreads, and always preserve natural four-paw dog anatomy."
+        "Never confuse Tinkerbell’s black-and-tan German Shepherd silhouette (plush double coat, tan legs/chest, bushy tail, tall upright pointed ears) with Noodle’s giant sleek charcoal-black Great Dane silhouette (long thin legs, short glossy black coat, floppy ears).",
+        "Keep her teal-blue ranch bandana and stitched brown leather collar with a blank round brass tag consistent across spreads, fold both tall pointed ears smoothly flat back whenever she is being petted, and always preserve natural four-paw dog anatomy."
       ],
       "sheets": [
         {
           "stage": "Pencil Model Sheet",
-          "title": "Tinkerbell — Turnaround, Ear-Fold & Action Pencil Sheet",
+          "title": "Tinkerbell — German Shepherd Turnaround, Ear-Fold & Action Pencil Sheet",
           "src": "assets/studio/tinkerbell/pencil-sheet.png",
-          "alt": "Penciled animator model sheet of Tinkerbell showing front, three-quarter, and side turnarounds, four numbered expressions including flat-folded ears under a petting hand, and poses tugging a braided rope toy and sniffing fairy gems on a mossy stump.",
-          "caption": "Canonical pencil turnaround, ear-folding expression sheet, and tug/gem-sniffing action study for Tinkerbell."
+          "alt": "Penciled animator model sheet of German Shepherd Tinkerbell showing front, three-quarter, and side turnarounds with tall pointed ears, four numbered expressions including both tall ears folded flat back under a petting hand, and poses tugging a braided rope toy and sniffing fairy gems on a mossy stump.",
+          "caption": "Canonical German Shepherd pencil turnaround, ear-folding expression sheet, and tug/gem-sniffing action study for Tinkerbell."
         },
         {
           "stage": "Watercolor Study",
           "title": "Tinkerbell — Sunlight & Chicken-Pasture Color Study",
           "src": "assets/studio/tinkerbell/watercolor-study.png",
-          "alt": "Two-vignette sepia-ink and watercolor study showing Tinkerbell squinting blissfully under an oak sunbeam on the left and bounding across clover toward speckled chickens and golden Inca berries on the right.",
-          "caption": "Loose ink-and-watercolor script aligning golden-caramel fur warmth, teal bandana tones, and Bluebird Farm botanical accents."
+          "alt": "Two-vignette sepia-ink and watercolor study showing black-and-tan German Shepherd Tinkerbell squinting blissfully with tall ears folded flat back under an oak sunbeam on the left and bounding with upright pointed ears across clover toward speckled chickens and golden Inca berries on the right.",
+          "caption": "Loose ink-and-watercolor study aligning Tinkerbell’s black-and-tan German Shepherd coat warmth, teal bandana tones, and Bluebird Farm botanical accents."
         },
         {
           "stage": "Polished Portrait",
-          "title": "Tinkerbell — Canonical Studio Portrait",
+          "title": "Tinkerbell — Canonical German Shepherd Studio Portrait",
           "src": "assets/characters/tinkerbell.png",
-          "alt": "Polished storybook portrait of golden-caramel Tinkerbell in her teal bandana beneath sunlit oak leaves beside a bluebird feather and smooth fairy pebble.",
+          "alt": "Polished storybook portrait of black-and-tan German Shepherd Tinkerbell with tall upright pointed ears and teal bandana beneath sunlit oak leaves beside a bluebird feather and smooth fairy pebble.",
           "caption": "Final polished character reference plate matching assets/characters/tinkerbell.png."
         },
         {
           "stage": "Book Reference Plate",
-          "title": "Folding Her Velvety Ears Flat at the Gate",
+          "title": "Folding Both Tall Ears Flat at the Gate",
           "src": "assets/bluebird-farm-tinkerbell-and-the-fairy-garden/page-02-tinkerbell-hello.png",
-          "alt": "Juliet kneels petting Tinkerbell’s head by the wooden ranch gate as Tinkerbell folds both velvety ears flat back in bliss beside Starbeard and her braided rope toy.",
+          "alt": "Juliet kneels petting German Shepherd Tinkerbell’s head by the wooden ranch gate as Tinkerbell folds both tall pointed ears flat back in bliss beside Starbeard and her braided rope toy.",
           "caption": "In-book action plate showing Tinkerbell’s signature ear-folding greeting beneath Juliet’s hand."
         }
       ]
