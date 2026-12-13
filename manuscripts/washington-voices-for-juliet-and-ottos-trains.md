@@ -80,7 +80,7 @@ Blaze smiled softly through her cat-eye glasses, adjusting her teal scarf. “Fo
 
 Just when floor four felt a mile long, two kind security officers beside a committee doorway noticed the solemn little boy with the proud chestnut mohawk.
 
-One officer crouched right down to Otto’s height and reached into a sparkling jar on the desk. “Looks like an explorer on floor four needs extra peppermint power,” she beamed, handing him a tiny red-and-white candy cane.
+One officer crouched right down to Otto’s height and reached into a sparkling jar on the desk. “Looks like an explorer on floor four needs extra peppermint power,” he beamed, handing him a tiny red-and-white candy cane.
 
 Otto gasped without a single word, holding that miniature striped treasure in both hands as if someone had gifted him a star.
 
@@ -110,7 +110,7 @@ Before they left the marble halls, a cheerful office gifted Blaze a gold-ribbone
 
 Then, following winding stone steps downward, Starbeard spotted a heavy arched door standing slightly ajar. Warm golden light spilled up from a smooth tiled passage stretching quietly underneath the snowy city streets.
 
-Blaze raised an eyebrow behind her cat-eye glasses, and Otto leaned right forward on Starbeard’s hip, blinking down into the glowing hidden hallway.
+Blaze raised an eyebrow behind her cat-eye glasses, and Otto leaned eagerly forward on tiptoe holding Starbeard’s hand, blinking down into the glowing hidden hallway.
 
 ### Spread 9 — Underground Cafés & the Distant Rumble
 

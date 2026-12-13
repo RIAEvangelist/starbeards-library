@@ -10,7 +10,7 @@ A celebratory picture-book voyage chronicling the very first time Starbeard took
 - Eyebrow: `New Horizons · Starbeard & Crew with Hosen`
 - Heading: `Starlight, Hail & Rainbows at Bodhi Manda Zen Center`
 - Artwork: `assets/bodhi-manda-cosmos-hail-and-rainbows/cover.png`
-- Alt text: `Beside red-and-silver shuttle Herbie at the wooden porch of Bodhi Manda Zen Center, Hosen in black Zen robes and Starbeard in a crimson robe and textured hat smile alongside Starblaze, wide-eyed little Otto, and gentle black Great Dane Noodle as dazzling Milky Way stars, shimmering white hail pearls, and a glowing double rainbow arch over the mountain valley.`
+- Alt text: `Beside red-and-silver shuttle Herbie at the wooden porch of Bodhi Manda Zen Center, Abbess Hosen in dark Zen robes and golden brocade rakusu and Starbeard in a crimson robe and textured hat smile alongside Starblaze, wide-eyed little Otto, and gentle black Great Dane Noodle as dazzling Milky Way stars, shimmering white hail pearls, and a glowing double rainbow arch over the mountain valley.`
 
 The very first time Starbeard brought Starblaze, quiet little Otto, and giant Noodle aboard Herbie to Bodhi Manda Zen Center, the mountain sky had surprises waiting—millions of stars, a wild hailstorm of white ice pearls, and rainbows blazing straight over Hosen’s temple roof.
 
@@ -92,9 +92,9 @@ Just behind them followed Starbeard in black robes, guiding giant Noodle smoothl
 - Kicker: `An unhurried greeting`
 - Heading: `Hosen knelt right on the wooden porch to welcome giant Noodle.`
 - Artwork: `assets/bodhi-manda-cosmos-hail-and-rainbows/page-07-hosen-pets-noodle.png`
-- Alt text: `Seated along the weathered wooden porch of Bodhi Manda Zen Center over river-cobble gravel, Hosen—with closely cut silver-white hair, round wire glasses, black Zen robes, and white tabi socks—smiles warmly as she pets giant charcoal-black Great Dane Noodle affectionately under the chin.`
+- Alt text: `Seated along the weathered wooden porch of Bodhi Manda Zen Center over river-cobble gravel, Hosen—a radiant older Zen Abbess with a cleanly shaved head, warm crinkling smiling eyes, dark charcoal-black Zen robes, a golden brocade rakusu fastened with an ivory ring, and white tabi socks—smiles warmly as she pets giant charcoal-black Great Dane Noodle affectionately under the chin.`
 
-Waiting by the long wooden porch beneath heavy cedar rafters was **Hosen**, Starbeard’s old Zen teacher—with softly buzzed silver-white hair, thin round wire-rimmed glasses, flowing black robes, and white split-toe *tabi* resting above the river stones.
+Waiting by the long wooden porch beneath heavy cedar rafters was **Hosen**, Starbeard’s old Zen teacher and Abbess of Bodhi Manda—her shaved head catching the crisp mountain light, her kind eyes crinkling into a radiant smile above flowing charcoal-black robes, a gleaming golden brocade *rakusu* clasped with a smooth ivory ring, and crisp white split-toe *tabi* resting above the river stones.
 
 Before any grand speeches could even begin, Noodle trotted straight up to the edge of the wooden *engawa* and lowered her enormous dark head right into Hosen’s gentle hands.
 
@@ -106,11 +106,11 @@ Before any grand speeches could even begin, Noodle trotted straight up to the ed
 - Kicker: `Old teacher, beaming student`
 - Heading: `Starbeard in crimson and Hosen in black shared a mountain laugh.`
 - Artwork: `assets/bodhi-manda-cosmos-hail-and-rainbows/page-08-crimson-and-black-porch.png`
-- Alt text: `Sitting happily side-by-side on the wooden zendo porch beneath timber rafters, Starbeard in a vibrant crimson Zen robe and textured charcoal hat beams warmly beside Hosen in her black Zen robes and wire glasses, while little Otto sits cozy and quiet between them.`
+- Alt text: `Sitting happily side-by-side on the wooden zendo porch beneath timber rafters, Starbeard in a vibrant crimson Zen robe and textured charcoal hat beams warmly beside Hosen in her dark Zen robes and golden brocade rakusu, with Blaze smiling in black robes and quiet little Otto tucked cozily between them.`
 
 A little while later, sitting side-by-side along the sun-warmed cedar porch boards, Starbeard beamed beside Hosen in a joyful **crimson Zen robe** and his trusty charcoal textured hat, his copper beard catching the crisp mountain afternoon.
 
-Hosen tilted her silver-haired head back with the serene, crinkle-eyed laugh of a teacher who has watched a beloved student grow across many seasons—and now gets to meet the newest little explorers he brought along.
+Hosen tilted her head back with the serene, crinkle-eyed laugh of a teacher who has watched a beloved student grow across many seasons—and now gets to meet Blaze and the newest little explorers he brought along.
 
 Tucked comfortably on the smooth wooden plank between them, quiet little Otto rested his chin on his knees, blinking serenely from crimson sleeve to black sleeve as if listening to old friendship itself.
 
