@@ -2564,7 +2564,21 @@ body.is-lore .site-copyright {
     .book-card-sock-caper,
     .book-card-pluto,
     .book-card-when-star-appeared,
-    .book-card-pirate-treasure {
+    .book-card-pirate-treasure,
+    .book-card-bodhi-manda,
+    .book-card-washington-trains,
+    .book-card-otto-cosmic-mudra,
+    .book-card-herbie-joins,
+    .book-card-southwest-peace-sign,
+    .book-card-redwood-steam-whales,
+    .book-card-east-coast-voyage,
+    .book-card-galveston-escalators,
+    .book-card-white-dragons,
+    .book-card-goslings-slept,
+    .book-card-juliet-seagull,
+    .book-card-bluebird-farm,
+    .book-card-unicorn-crystal,
+    .book-card-little-mycologist {
         transform: none;
     }
 
@@ -2995,6 +3009,156 @@ body.is-lore .site-copyright {
 
 .book-card-pirate-treasure .book-jacket img {
     object-position: 62% 52%;
+}
+
+.book-card-bodhi-manda {
+    transform: rotate(0.24deg);
+}
+
+.book-card-bodhi-manda .book-jacket img {
+    object-position: 62% 46%;
+}
+
+.book-card-washington-trains {
+    transform: rotate(0.28deg);
+}
+
+.book-card-washington-trains .book-jacket img {
+    object-position: 64% 48%;
+}
+
+.book-card-otto-cosmic-mudra {
+    transform: rotate(-0.26deg);
+}
+
+.book-card-otto-cosmic-mudra .book-jacket img {
+    object-position: 66% 48%;
+}
+
+.book-card-herbie-joins {
+    transform: rotate(0.26deg);
+}
+
+.book-card-herbie-joins .book-jacket img {
+    object-position: 68% 48%;
+}
+
+.book-card-southwest-peace-sign {
+    transform: rotate(0.22deg);
+}
+
+.book-card-southwest-peace-sign .book-jacket img {
+    object-position: 66% 50%;
+}
+
+.book-card-redwood-steam-whales {
+    transform: rotate(-0.24deg);
+}
+
+.book-card-redwood-steam-whales .book-jacket img {
+    object-position: 64% 48%;
+}
+
+.book-card-east-coast-voyage {
+    transform: rotate(0.24deg);
+}
+
+.book-card-east-coast-voyage .book-jacket img {
+    object-position: 66% 48%;
+}
+
+.book-card-galveston-escalators {
+    transform: rotate(0.24deg);
+}
+
+.book-card-galveston-escalators .book-jacket img {
+    object-position: 66% 48%;
+}
+
+.book-card-white-dragons {
+    transform: rotate(-0.22deg);
+}
+
+.book-card-white-dragons .book-jacket img {
+    object-position: 64% 48%;
+}
+
+.book-card-goslings-slept {
+    transform: rotate(0.2deg);
+}
+
+.book-card-goslings-slept .book-jacket img {
+    object-position: 70% 50%;
+}
+
+.book-card-juliet-seagull {
+    transform: rotate(-0.22deg);
+}
+
+.book-card-juliet-seagull .book-jacket img {
+    object-position: 64% 48%;
+}
+
+.book-card-bluebird-farm {
+    transform: rotate(0.2deg);
+}
+
+.book-card-bluebird-farm .book-jacket img {
+    object-position: 66% 50%;
+}
+
+.book-card-unicorn-crystal {
+    transform: rotate(0.24deg);
+}
+
+.book-card-unicorn-crystal .book-jacket img {
+    object-position: 66% 48%;
+}
+
+.book-card-little-mycologist {
+    transform: rotate(-0.24deg);
+}
+
+.book-card-little-mycologist .book-jacket img {
+    object-position: 64% 45%;
+}
+
+.story-action-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    margin-top: 16px;
+}
+
+.story-action-row .begin-button,
+.story-action-row .again-button {
+    margin-top: 0;
+}
+
+.song-action-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 18px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 240, 200, 0.38);
+    background: rgba(20, 32, 48, 0.72);
+    color: #fff6e0;
+    font: inherit;
+    font-size: 0.94rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    cursor: pointer;
+    backdrop-filter: blur(8px);
+    transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease;
+}
+
+.song-action-button:hover,
+.song-action-button:focus-visible {
+    background: rgba(34, 54, 78, 0.88);
+    border-color: rgba(255, 224, 150, 0.72);
+    transform: translateY(-1px);
 }
 
 :is(h1, h2, h3)[tabindex="-1"]:focus,

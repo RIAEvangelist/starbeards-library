@@ -1841,5 +1841,333 @@
         }
       ]
     }
+  },
+  {
+    "id": "hosen",
+    "name": "Hosen",
+    "aliases": [
+      "Abbess Hosen",
+      "Hosen Osho"
+    ],
+    "kind": "person",
+    "section": "character",
+    "role": "Abbess of Bodhi Manda Zen Center & Starbeard’s beloved old Zen teacher",
+    "summary": "A radiant, crinkle-eyed mountain Zen teacher whose unhurried warmth welcomes giant Great Danes, quiet toddlers, roaring hailstorms, and boundless starlight with the same open-hearted laugh.",
+    "appearance": "A radiant older Zen Abbess with a completely smooth shaved head (no glasses, no ear gauges), warm sun-creased laugh lines, deeply kind crinkling smiling eyes, flowing deep charcoal-indigo pleated Rinzai koromo Zen robes over a crisp white inner juban collar, a gleaming golden-ochre brocade okesa/rakusu fastened over her left chest with a smooth round ivory ring (kan), crisp white split-toe tabi socks, and tan woven zori sandals.",
+    "image": "assets/characters/hosen.png",
+    "imageAlt": "Hosen, Abbess of Bodhi Manda Zen Center, smiles warmly with crinkling kind eyes, a smooth shaved head, deep charcoal-indigo Zen robes, and a gleaming golden brocade rakusu fastened with a round ivory ring.",
+    "imagePosition": "50% 24%",
+    "storyIds": [
+      "bodhiMandaCosmos"
+    ],
+    "established": [
+      "Starbeard’s cherished old Zen teacher and Abbess of Bodhi Manda Zen Center in Jemez Springs, New Mexico, welcoming Starbeard, Starblaze (Blaze), quiet little Otto, and giant charcoal-black Great Dane Noodle on their very first family visit together.",
+      "Sits right on the weathered cedar engawa porch to scratch Noodle fondly behind her velvety floppy ears, shares an afternoon mountain laugh beside crimson-robed Starbeard and black-robed Blaze, pours steaming valley tea, rings the bronze twilight temple bell, guides stargazing beneath the Milky Way and the 'inside-out snow globe' geothermal hot spring, sits calmly in Zazen with Otto during a roaring mountain hailstorm, and celebrates blazing double rainbows arcing over the temple roof."
+    ],
+    "backstory": [
+      "Through decades of quiet mountain seasons beneath the red Jemez canyon walls, Hosen kept Bodhi Manda’s cedar doors and steaming canyon springs open to travelers seeking stillness—teaching Starbeard long before his voyages across the stars that a steady breath turns even the loudest mountain storm into music."
+    ],
+    "relationships": [
+      {
+        "name": "Starbeard",
+        "detail": "Her longtime student and dear friend who crossed desert highways in Herbie to bring his family under her mountain sky."
+      },
+      {
+        "name": "Noodle",
+        "detail": "Immediately greeted as 'tall princess' on the temple porch, happily leaning half her Great Dane weight into Hosen’s gentle hands."
+      },
+      {
+        "name": "Otto",
+        "detail": "Quiet little explorer who mirrors her gentle walking steps, sits beside her in hailstorm Zazen, and returns her parting palms-together bow."
+      },
+      {
+        "name": "Starblaze (Blaze)",
+        "detail": "Welcomed warmly onto the temple porch over steaming tea, temple bells, and blazing post-storm rainbows."
+      },
+      {
+        "name": "Bodhi Manda Zen Center",
+        "detail": "The peaceful mountain Zen sanctuary in Jemez Springs where Hosen serves as Abbess."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "bodhiMandaCosmos",
+        "location": "Cover and spreads 7–17; manuscripts/bodhi-manda-cosmos-hail-and-rainbows.md"
+      }
+    ],
+    "notes": [
+      "Keep Hosen’s real name and Bodhi Manda Zen Center intact across all canon entries and storybooks.",
+      "Always preserve her true likeness: completely smooth shaved/bald head, NO glasses, NO ear gauges, warm crinkling eyes, deep charcoal-indigo pleated koromo, crisp white inner collar, and gleaming golden brocade rakusu/okesa clasped with a smooth round ivory ring (kan) on her left chest."
+    ],
+    "production": {
+      "summary": "Canonical 3-piece Studio Art Bible for Abbess Hosen: warm, radiant older Zen teacher with a completely smooth shaved head (no glasses, no ear gauges), kind crinkling smiling eyes, deep charcoal-indigo pleated Rinzai koromo robes, crisp white inner juban collar, gleaming golden brocade rakusu with round ivory ring, and white split-toe tabi.",
+      "palette": [
+        {
+          "name": "Koromo Charcoal Indigo",
+          "hex": "#252B3B",
+          "usage": "Deep pleated Rinzai Zen outer robe"
+        },
+        {
+          "name": "Brocade Rakusu Gold",
+          "hex": "#D9AF52",
+          "usage": "Gleaming woven ceremonial rakusu/okesa"
+        },
+        {
+          "name": "Juban Tabi Ivory",
+          "hex": "#F3EFE6",
+          "usage": "Crisp white inner collar, ivory ring (kan) & split-toe tabi socks"
+        },
+        {
+          "name": "Warm Canyon Ochre",
+          "hex": "#C47D4E",
+          "usage": "Sun-warmed skin highlights & Jemez cedar wood glow"
+        },
+        {
+          "name": "Temple Cedar Shadow",
+          "hex": "#4E3626",
+          "usage": "Weathered engawa porch boards & timber rafters"
+        }
+      ],
+      "guardrails": [
+        "ALWAYS draw Hosen with a completely smooth shaved/bald head, NO glasses, and NO ear gauges—never confuse her likeness with Starblaze (who wears glasses and ear studs).",
+        "Always preserve her deep charcoal-indigo pleated Zen robe, crisp white inner juban collar, gleaming golden brocade rakusu fastened on her left chest with a smooth round ivory ring (kan), and white split-toe tabi socks with tan woven zori.",
+        "Keep her expression deeply radiant, unhurried, and warmly crinkle-eyed."
+      ],
+      "sheets": [
+        {
+          "stage": "Pencil Model Sheet",
+          "title": "Hosen — Turnaround & Expression Pencil Study",
+          "src": "assets/studio/hosen/pencil-sheet.png",
+          "alt": "Pencil turnaround and expression sheet of Abbess Hosen showing her smooth shaved head, crinkling kind smiling eyes, pleated Zen koromo robes, golden rakusu with round ivory ring, and gentle gassho bowing gestures.",
+          "caption": "Canonical pencil turnaround, expression, and robe-drape model sheet for Abbess Hosen."
+        },
+        {
+          "stage": "Watercolor Study",
+          "title": "Hosen — Bodhi Manda Porch Color & Lighting Study",
+          "src": "assets/studio/hosen/watercolor-study.png",
+          "alt": "Painterly watercolor color study of Abbess Hosen in charcoal-indigo Zen robes, golden brocade rakusu with ivory ring, and white tabi on Bodhi Manda’s cedar porch overlooking red Jemez cliffs.",
+          "caption": "Color script establishing charcoal-indigo koromo folds, golden brocade rakusu sheen, and sunlit New Mexico canyon warmth."
+        },
+        {
+          "stage": "Polished Portrait",
+          "title": "Hosen — Canonical Studio Portrait",
+          "src": "assets/studio/hosen/polished-portrait.png",
+          "alt": "Polished gouache-and-ink studio portrait of Abbess Hosen smiling warmly beneath Bodhi Manda’s lantern-lit cedar porch.",
+          "caption": "Final polished character reference plate matching assets/characters/hosen.png."
+        }
+      ]
+    }
+  },
+  {
+    "id": "lakeside-goose-family",
+    "name": "Dada Goose, Mother Goose & the Four Golden Goslings",
+    "aliases": [
+      "Dada Goose",
+      "Mother Goose",
+      "The Four Golden Goslings",
+      "The Lakeside Goose Family"
+    ],
+    "kind": "creature",
+    "section": "character",
+    "role": "Wild Canada goose family of the sunlit lakeside park",
+    "summary": "A watchful father Canada goose, a serene mother Canada goose, and four tiny fuzzy golden-yellow goslings who answered gentle boundaries and lakeside Zen with complete wild trust.",
+    "appearance": "Two dignified adult Canada geese with sleek black necks and heads, crisp white chinstrap cheek patches, warm scalloped brown wings, and dark webbed feet, paired with exactly four pinecone-sized fuzzy golden-yellow goslings with tiny dark bills and webbed feet.",
+    "image": "assets/the-day-the-goslings-slept-beside-us/page-13-goslings-fast-asleep.png",
+    "imageAlt": "Four tiny fuzzy golden-yellow goslings curl fast asleep in green clover inches from Juliet’s boots while Mother Goose and Dada Goose keep calm watch facing outward toward the golden lake.",
+    "imagePosition": "52% 68%",
+    "storyIds": [
+      "goslingsSleptBesideUs"
+    ],
+    "established": [
+      "When Starbeard and Juliet first settle on the old lakeside bench, Dada Goose puffs his chest, flares wide brown wings, curves his black neck into a low S-arch, and hisses in unmistakable protective “goose language” to guard Mother Goose and their four fuzzy golden goslings.",
+      "After Starbeard stands tall and answers with calm, polite goose language—and joins Dada Goose in gently shooing three pushy green-headed mallard ducks back toward the lily pads—Mother Goose steps closer across the clover with her four puffballs.",
+      "Following quiet Cosmic Mudra stillness on the bench, both Dada Goose and Mother Goose turn their broad feathered backs cleanly toward Starbeard and Juliet in complete wild trust while all four tiny yellow goslings tuck their bills under downy wings and fall fast asleep inches from Juliet’s still brown boots."
+    ],
+    "backstory": [
+      "Like wild Canada goose parents everywhere, Dada Goose and Mother Goose read posture, patience, and clear boundaries far more closely than words—recognizing fellow gentle guardians when respect replaces haste."
+    ],
+    "relationships": [
+      {
+        "name": "Juliet",
+        "detail": "Sat still as a garden stone sipping her juice box and practicing lakeside Zen so the four golden goslings felt safe enough to fall fast asleep beside her boots."
+      },
+      {
+        "name": "Starbeard",
+        "detail": "Spoke polite “goose language” like one proud father to another and teamed up with Dada Goose to keep crowding mallards peacefully at bay."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "goslingsSleptBesideUs",
+        "location": "Cover and spreads 5–9, 11–14; manuscripts/the-day-the-goslings-slept-beside-us.md"
+      }
+    ],
+    "notes": [
+      "Always keep natural Canada goose anatomy and preserve the exact count of four golden-yellow goslings across every lakeside spread."
+    ],
+    "production": {
+      "summary": "Pair realistic, expressive hand-painted Canada goose plumage (sleek black neck, crisp white chinstrap, warm scalloped brown wing feathers) with four warm sunflower-fluff yellow goslings across sunlit clover and golden-hour water.",
+      "palette": [
+        {
+          "name": "Canada Goose Obsidian",
+          "hex": "#1E2228",
+          "usage": "Sleek black necks, heads & bills"
+        },
+        {
+          "name": "Chinstrap Cream",
+          "hex": "#F5F0E4",
+          "usage": "Crisp white cheek patches & undertail"
+        },
+        {
+          "name": "Wing-Feather Umber",
+          "hex": "#7A5B40",
+          "usage": "Warm scalloped brown backs & flared wings"
+        },
+        {
+          "name": "Gosling Down Gold",
+          "hex": "#E8C55A",
+          "usage": "Four fuzzy golden-yellow goslings"
+        },
+        {
+          "name": "Lakeside Clover",
+          "hex": "#6B9453",
+          "usage": "Soft sunlit clover grass beside the bench"
+        }
+      ],
+      "guardrails": [
+        "Keep strictly natural wild Canada goose anatomy—never dress the geese or add human expressions that break wildlife sincerity.",
+        "Maintain exactly four (4) fuzzy golden-yellow goslings in every family spread so young readers can count them consistently."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Dada Goose Speaking Protective “Goose Language”",
+          "src": "assets/the-day-the-goslings-slept-beside-us/page-06-goose-language.png",
+          "alt": "Dada Goose flares wide brown wings and hisses in a low S-arch while shielding Mother Goose and four golden goslings.",
+          "caption": "Expressive protective posture establishing Dada Goose’s wing spread, S-arched neck, and Mother Goose’s calm vigilance behind him."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Complete Wild Trust — Four Goslings Fast Asleep",
+          "src": "assets/the-day-the-goslings-slept-beside-us/page-13-goslings-fast-asleep.png",
+          "alt": "Four fuzzy golden goslings curled fast asleep in clover beside Juliet’s boots while Mother and Dada Goose face outward toward the golden lake.",
+          "caption": "Climax scale and posture plate showing outward-facing parental trust and all four goslings tucked peacefully asleep."
+        }
+      ]
+    }
+  },
+  {
+    "id": "tinkerbell",
+    "name": "Tinkerbell",
+    "aliases": [
+      "Tinkerbell the Farm Dog"
+    ],
+    "kind": "creature",
+    "section": "character",
+    "role": "Friendly golden-caramel farm dog of Bluebird Farm",
+    "summary": "A warm-hearted ranch dog who greets visitors at the bluebird gate, folds both velvety drop ears flat to protect them during gentle head scratches, and hunts for shiny fairy gems beside Juliet.",
+    "appearance": "A medium-sized golden-caramel and warm honey-tan shepherd-collie mix dog (completely distinct from Noodle, the giant charcoal-black Great Dane) with a snowy-cream chest bib, soft feathered tail, creamy muzzle highlights, warm amber-brown eyes, soft velvety drop ears that fold flat back when petted, a rustic teal-blue ranch bandana, and a stitched brown leather collar with a blank round brass bell tag.",
+    "image": "assets/characters/tinkerbell.png",
+    "imageAlt": "Tinkerbell, the friendly golden-caramel farm dog of Bluebird Farm wearing a teal-blue bandana and brass collar tag, sits smiling beneath sun-dappled oak leaves beside a bluebird feather and smooth pebble.",
+    "imagePosition": "50% 34%",
+    "storyIds": [
+      "bluebirdFarmFairyGarden"
+    ],
+    "established": [
+      "Lives at sunlit Bluebird Farm beneath the coastal live oaks, bounding down the gravel lane to sniff Starbeard and Juliet’s boots and greet them warmly beside the bluebird ranch gate.",
+      "Whenever Juliet pets her silky crown, Tinkerbell folds both velvety drop ears gently flat against her skull—which Starbeard explains protects her ears so gentle scratches feel extra cozy.",
+      "Loves playing giggly tug-of-war with a colorful braided rope toy, racing playful circles alongside bouncy farm goats beneath the oak tire swing, poking her wet nose onto the mossy Fairy Garden stump while Juliet runs her Fairy Gem Cashier shop ('Look, even Tinkerbell is trying to find a cool gem!'), and folding her soft ears flat one final time in honey-rose sunset light."
+    ],
+    "backstory": [
+      "Long before Starbeard and Juliet ever stepped past the timber ranch gate, Tinkerbell knew every clover patch, oak root, and speckled chicken at Bluebird Farm by scent—keeping polite track of stray goats, friendly ducks, and every dropped fairy pebble glistening along the garden moss."
+    ],
+    "relationships": [
+      {
+        "name": "Juliet",
+        "detail": "Her delighted ranch friend who scratches her head, plays tug-of-war ('This is mine, you silly dog!'), and shares Fairy Gem Cashier games in the Secret Fairy Garden."
+      },
+      {
+        "name": "Starbeard",
+        "detail": "Explains why Tinkerbell folds her velvety ears down when petted, teaches playful commands, and laughs when she joins their fairy-gem shop."
+      },
+      {
+        "name": "Bluebird Farm & The Secret Fairy Garden",
+        "detail": "Her sunlit ranch home of oak meadows, glass greenhouses, chickens, goats, and hidden fairy doors."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "bluebirdFarmFairyGarden",
+        "location": "Cover and spreads 2, 8, 11, and 12; manuscripts/bluebird-farm-tinkerbell-and-the-fairy-garden.md"
+      }
+    ],
+    "notes": [
+      "Keep Tinkerbell visually distinct from Noodle (Starbeard & Starblaze’s giant charcoal-black Great Dane): Tinkerbell is a medium-sized golden-caramel and cream shepherd-collie mix wearing a teal-blue ranch bandana and blank brass collar tag.",
+      "When petted on the crown of her head, depict her soft velvety drop ears folded smoothly flat back with a blissful squinting smile."
+    ],
+    "production": {
+      "summary": "Canonical 3-piece Studio Art Bible for Tinkerbell: friendly medium-sized golden-caramel and cream shepherd-collie mix with snowy chest bib, feathered tail, velvety drop ears (folding flat back when petted), teal-blue ranch bandana, and stitched brown collar with a blank brass bell tag.",
+      "palette": [
+        {
+          "name": "Caramel Farm Coat",
+          "hex": "#C8833D",
+          "usage": "Warm golden-caramel body, ears & feathered tail"
+        },
+        {
+          "name": "Chest Bib Cream",
+          "hex": "#F4EBDC",
+          "usage": "Snowy-cream chest ruff, muzzle stripe & paw tips"
+        },
+        {
+          "name": "Bluebird Bandana Teal",
+          "hex": "#3E7E8C",
+          "usage": "Knotted rustic teal ranch bandana around her neck"
+        },
+        {
+          "name": "Collar Bell Brass",
+          "hex": "#D8AD4C",
+          "usage": "Blank round brass collar tag & golden sunbeam highlights"
+        },
+        {
+          "name": "Amber Dog Eye",
+          "hex": "#6E3F1D",
+          "usage": "Warm expressive amber-brown eyes & dark nose"
+        }
+      ],
+      "guardrails": [
+        "Never confuse Tinkerbell’s medium golden-caramel shepherd-collie silhouette with Noodle’s giant charcoal-black Great Dane silhouette.",
+        "Keep her teal-blue ranch bandana and stitched leather collar with a blank round brass tag consistent across spreads, and always preserve natural four-paw dog anatomy."
+      ],
+      "sheets": [
+        {
+          "stage": "Pencil Model Sheet",
+          "title": "Tinkerbell — Turnaround, Ear-Fold & Action Pencil Sheet",
+          "src": "assets/studio/tinkerbell/pencil-sheet.png",
+          "alt": "Penciled animator model sheet of Tinkerbell showing front, three-quarter, and side turnarounds, four numbered expressions including flat-folded ears under a petting hand, and poses tugging a braided rope toy and sniffing fairy gems on a mossy stump.",
+          "caption": "Canonical pencil turnaround, ear-folding expression sheet, and tug/gem-sniffing action study for Tinkerbell."
+        },
+        {
+          "stage": "Watercolor Study",
+          "title": "Tinkerbell — Sunlight & Chicken-Pasture Color Study",
+          "src": "assets/studio/tinkerbell/watercolor-study.png",
+          "alt": "Two-vignette sepia-ink and watercolor study showing Tinkerbell squinting blissfully under an oak sunbeam on the left and bounding across clover toward speckled chickens and golden Inca berries on the right.",
+          "caption": "Loose ink-and-watercolor script aligning golden-caramel fur warmth, teal bandana tones, and Bluebird Farm botanical accents."
+        },
+        {
+          "stage": "Polished Portrait",
+          "title": "Tinkerbell — Canonical Studio Portrait",
+          "src": "assets/characters/tinkerbell.png",
+          "alt": "Polished storybook portrait of golden-caramel Tinkerbell in her teal bandana beneath sunlit oak leaves beside a bluebird feather and smooth fairy pebble.",
+          "caption": "Final polished character reference plate matching assets/characters/tinkerbell.png."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Folding Her Velvety Ears Flat at the Gate",
+          "src": "assets/bluebird-farm-tinkerbell-and-the-fairy-garden/page-02-tinkerbell-hello.png",
+          "alt": "Juliet kneels petting Tinkerbell’s head by the wooden ranch gate as Tinkerbell folds both velvety ears flat back in bliss beside Starbeard and her braided rope toy.",
+          "caption": "In-book action plate showing Tinkerbell’s signature ear-folding greeting beneath Juliet’s hand."
+        }
+      ]
+    }
   }
 ]

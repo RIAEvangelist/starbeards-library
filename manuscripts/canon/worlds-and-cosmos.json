@@ -2880,5 +2880,1208 @@
       ]
     },
     "section": "place"
+  },
+  {
+    "id": "washington-dc-metro",
+    "name": "Washington, DC & the Underground Metro Tunnels",
+    "aliases": [
+      "Pentagon Station",
+      "Washington Metro Vaults",
+      "Senate Marble Halls"
+    ],
+    "kind": "place",
+    "role": "Winter capital avenues, Senate halls & roaring coffered-vault Metro platforms",
+    "summary": "Grand white marble pillars and snow-dusted winter avenues above ground, linked by glowing secret subterranean café tunnels to soaring honeycomb-concrete Metro stations where silver-and-crimson trains sing down the rails.",
+    "appearance": "Sunlit white neoclassical porticos, four-story vaulted marble Senate corridors with ornate brass drinking fountains, warm tiled underground passages glowing with globe lamps and pastry-filled cafés, and monumental amber-lit coffered-concrete Metro stations with hexagonal terracotta floors and sleek silver-and-crimson railcars.",
+    "image": "assets/washington-voices-for-juliet-and-ottos-trains/page-10-metro-platform-train.png",
+    "imageAlt": "Beneath the iconic coffered concrete arches of a glowing Washington Metro station, Otto leaps joyfully on his toes pointing at an incoming silver-and-crimson Metro train while Starbeard and Blaze laugh beside him.",
+    "imagePosition": "55% 48%",
+    "storyIds": [
+      "washingtonTrainsForJuliet"
+    ],
+    "established": [
+      "Setting of Voices for Juliet & Otto’s Great Washington Train Adventure, where Starbeard, Starblaze, and little Otto travel east to deliver heartfelt ribbon-tied letters speaking about how deeply Juliet is loved.",
+      "Includes the winter avenue past the White House gates, four tall marble floors of a Senate building (where friendly security staff gift Otto a tiny peppermint candy cane and Starbeard fills his bottle at a Senate water fountain for 'fishes and Senate water'), winding underground café tunnels, and the echoing coffered-concrete vaults of the Metro—including Pentagon Station."
+    ],
+    "backstory": [
+      "Beneath Washington’s grand marble steps runs a secret underground world warm enough to outwit winter wind—where every curved passage carries the scent of fresh cocoa and the thrilling distant rumble of approaching silver trains."
+    ],
+    "relationships": [
+      {
+        "name": "Otto",
+        "detail": "Quiet across four marble floors until the roaring Metro vaults ignite his joyful shouts of 'TRAIN!'—wanting every single train and learning how safe patience feels even when Pentagon Station echoes."
+      },
+      {
+        "name": "Starbeard",
+        "detail": "Carried heartfelt letters for Juliet across the capital, discovered the secret subterranean tunnels, and knelt right on the Pentagon platform to hold Otto steady through the storm."
+      },
+      {
+        "name": "Starblaze (Blaze)",
+        "detail": "Navigated the winter capital with her brass compass, received a gold-ribboned box of chocolates, and stood like a calm lighthouse beside Starbeard and Otto."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "washingtonTrainsForJuliet",
+        "location": "Cover and reader pages 2–15"
+      }
+    ],
+    "notes": [
+      "Keep all depictions warm, welcoming, and storybook-pure—highlighting marble architecture, glowing subterranean passages, iconic coffered Metro vaults, and heartfelt family love."
+    ],
+    "production": {
+      "summary": "Pair crisp December sky blues and creamy neoclassical marble above ground with warm honey-amber subterranean tiles, terracotta Metro hexagons, coffered concrete vaults, and sleek silver-and-crimson railcars.",
+      "palette": [
+        {
+          "name": "Capital Marble Cream",
+          "hex": "#EAE1CE",
+          "usage": "White House columns, Senate hallways & staircases"
+        },
+        {
+          "name": "Metro Vault Amber",
+          "hex": "#E7B459",
+          "usage": "Coffered-ceiling uplighting, globe lamps & approaching headlights"
+        },
+        {
+          "name": "Railcar Crimson Stripe",
+          "hex": "#B43238",
+          "usage": "Bold Metro train livery, letter ribbons & peppermint candy cane"
+        },
+        {
+          "name": "Winter Twilight Indigo",
+          "hex": "#1B2C58",
+          "usage": "Starry evening skies above glowing monuments"
+        }
+      ],
+      "guardrails": [
+        "Preserve the unmistakable coffered honeycomb concrete vault ceiling, hexagonal terracotta platform tiles, blinking amber edge lights, and silver-and-crimson Metro trains across station scenes.",
+        "Keep signage minimal and text-free inside painted storybook spreads."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Roaring Metro Platform — Coffered Concrete Vault",
+          "src": "assets/washington-voices-for-juliet-and-ottos-trains/page-10-metro-platform-train.png",
+          "alt": "Starbeard, Blaze, and joyfully leaping Otto on the amber-lit Washington Metro platform as a silver-and-crimson train sweeps in.",
+          "caption": "Canonical color and architectural lighting script for Washington’s coffered-concrete Metro stations and silver-and-crimson railcars."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Secret Underground Café Promenade",
+          "src": "assets/washington-voices-for-juliet-and-ottos-trains/page-09-underground-tunnels-cafe.png",
+          "alt": "Starbeard, Blaze, and Otto walking through a glowing arched subterranean tunnel past a warm pastry café window toward a distant train tunnel.",
+          "caption": "Subterranean promenade continuity plate connecting the Senate marble halls to the Metro vaults."
+        }
+      ]
+    },
+    "section": "place"
+  },
+  {
+    "id": "bodhi-manda-zen-center",
+    "name": "Bodhi Manda Zen Center",
+    "aliases": [
+      "Bodhi Manda",
+      "Jemez Springs Zen Sanctuary"
+    ],
+    "kind": "place",
+    "section": "place",
+    "role": "Mountain Zen sanctuary of red canyon cliffs, hot springs, starlight, hail & rainbows",
+    "summary": "Nestled deep inside New Mexico’s red-ochre Jemez Springs canyon beneath golden autumn cottonwoods, Bodhi Manda Zen Center is Hosen’s tranquil cedar-plank temple—famed for its wooden creek footbridge, steaming 'inside-out snow globe' geothermal hot springs, astonishing Milky Way night skies, sudden mountain hailstorms, and blazing double rainbows.",
+    "appearance": "Low-slung weathered cedar-plank Zen temple halls with deep overhanging Douglas-fir rafters, warm glowing shoji paper doors, long wooden engawa porches bordered by smooth river-cobble stones, a rustic plank footbridge over a clear shaded mountain creek, stone-rimmed steaming geothermal hot springs enclosed by timber rails, and a lush green valley meadow ringed by towering red-ochre Jemez canyon walls and golden autumn cottonwoods.",
+    "image": "assets/bodhi-manda-cosmos-hail-and-rainbows/page-16-double-rainbow-valley.png",
+    "imageAlt": "A blazing double rainbow arches over Bodhi Manda Zen Center’s wet cedar temple roof, steaming Jemez canyon ridge, and hail-speckled green meadow as Hosen, Starbeard, Starblaze, Otto, and Noodle celebrate on the wooden porch.",
+    "imagePosition": "52% 46%",
+    "storyIds": [
+      "bodhiMandaCosmos"
+    ],
+    "established": [
+      "Primary setting of Starlight, Hail & Rainbows at Bodhi Manda Zen Center, celebrating the very first time Starbeard brought Starblaze, quiet little Otto, and gentle giant Great Dane Noodle aboard Herbie to visit his old teacher Hosen.",
+      "Features the creekside wooden plank footbridge crossed hand-in-hand in black robes, the sun-warmed cedar engawa porch over river cobbles, the bronze twilight temple bell, a dark-sky stargazing meadow revealing the Milky Way from canyon rim to rim, the steaming geothermal hot spring that melts falling frost into an 'inside-out snow globe,' and a wild sudden hailstorm that blankets the green grass in white ice pearls before bursting into blazing double rainbows."
+    ],
+    "backstory": [
+      "Far from city glare where clear mountain water meets red canyon stone, Bodhi Manda’s quiet cedar roofs invite hurried travelers to slow their footsteps, listen to one ringing bronze bell, and notice how close the entire cosmos becomes when you sit still enough to watch."
+    ],
+    "relationships": [
+      {
+        "name": "Hosen",
+        "detail": "Abbess of Bodhi Manda Zen Center who tends its temple, bell, tea, and warm unhurried welcome."
+      },
+      {
+        "name": "Starbeard",
+        "detail": "Longtime student returning with his family to share his favorite mountain sky and steaming canyon springs."
+      },
+      {
+        "name": "Starblaze (Blaze)",
+        "detail": "Walked Otto hand-in-hand across the wooden footbridge, shared porch tea, and logged counted stars and millions of melted hail pearls."
+      },
+      {
+        "name": "Otto",
+        "detail": "Pointed up at a shooting star whispering 'Star,' marveled at the rising hot-spring mist, and breathed a roaring mountain hailstorm calm in Zazen."
+      },
+      {
+        "name": "Noodle",
+        "detail": "Won Hosen’s heart on the porch steps, eyed mountain biscuits with royal crossed-paw suspicion, and got comically boinked on the nose by a bouncing hailstone."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "bodhiMandaCosmos",
+        "location": "Cover and spreads 5–17; manuscripts/bodhi-manda-cosmos-hail-and-rainbows.md"
+      }
+    ],
+    "notes": [
+      "Keep the real name Bodhi Manda Zen Center intact across canon and storybooks.",
+      "Preserve its authentic New Mexico Jemez Springs geography: red-ochre canyon walls, golden autumn cottonwoods, cedar-plank architecture with shoji screens, river-cobble porch borders, wooden creek footbridge, and stone-rimmed geothermal hot spring."
+    ],
+    "production": {
+      "summary": "Ground Bodhi Manda Zen Center in warm New Mexico mountain realism blended with gouache-and-ink storybook wonder—sun-weathered cedar rafters, glowing shoji screens, red-ochre Jemez cliffs, golden cottonwoods, deep indigo dark-sky cosmos, silver geothermal steam, crisp white hail pearls, and vivid post-storm double rainbows.",
+      "palette": [
+        {
+          "name": "Jemez Canyon Ochre",
+          "hex": "#C86D47",
+          "usage": "Soaring red-rock canyon walls & sunlit mesa cliffs"
+        },
+        {
+          "name": "Zendo Cedar Timber",
+          "hex": "#6E4A2F",
+          "usage": "Overhanging Douglas-fir rafters, engawa porch planks & footbridge"
+        },
+        {
+          "name": "Autumn Cottonwood Gold",
+          "hex": "#E3B24C",
+          "usage": "Creekside trees, glowing paper lanterns & post-storm sunbeams"
+        },
+        {
+          "name": "Dark-Sky Cosmos Indigo",
+          "hex": "#162144",
+          "usage": "Jemez night sky & Milky Way stargazing meadow"
+        },
+        {
+          "name": "Hot-Spring Mist Silver",
+          "hex": "#DCE8F2",
+          "usage": "Geothermal steam ribbons & sparkling white hailstone pearls"
+        }
+      ],
+      "guardrails": [
+        "Keep the architecture unmistakably Bodhi Manda: low-slung natural cedar planks, deep timber eaves, glowing shoji doors, river-cobble border stones, and weathered wooden creek footbridge.",
+        "Show the Jemez Springs valley setting honestly—red-ochre sandstone cliffs and golden cottonwoods ringing a lush green valley floor."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Jemez Canyon Arrival & Valley Overview",
+          "src": "assets/bodhi-manda-cosmos-hail-and-rainbows/page-05-jemez-valley-arrival.png",
+          "alt": "Herbie winds along the Jemez Springs canyon road beneath red-ochre cliffs and golden cottonwoods toward Bodhi Manda Zen Center’s cedar roofs and wooden footbridge.",
+          "caption": "Establishing daylight geography plate showing red Jemez canyon walls, winding mountain creek, golden cottonwoods, and temple rooftops."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Inside-Out Snow Globe Geothermal Hot Spring",
+          "src": "assets/bodhi-manda-cosmos-hail-and-rainbows/page-12-hot-spring-snow-globe.png",
+          "alt": "Beside Bodhi Manda’s stone-rimmed geothermal hot spring under starry skies, warm silver steam melts falling frost crystals into glowing upward droplets as Starbeard, Hosen, Blaze, and Otto watch.",
+          "caption": "Nighttime geothermal hot-spring plate showing stone basin, timber rail fence, rising luminous mist, and crisp mountain stars."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Blazing Double Rainbow Over Hail-White Valley",
+          "src": "assets/bodhi-manda-cosmos-hail-and-rainbows/page-16-double-rainbow-valley.png",
+          "alt": "Post-storm golden sunbeams and a blazing double rainbow arch over Bodhi Manda’s wet cedar roof and hail-speckled green valley lawn as Hosen, Starbeard, Blaze, Otto, and Noodle celebrate.",
+          "caption": "Signature post-hailstorm color script showcasing Bodhi Manda’s wet cedar eaves, river cobbles, sparkling ice pearls, and vivid double rainbow."
+        }
+      ]
+    }
+  },
+  {
+    "id": "galveston-island",
+    "name": "Galveston Island — Seawall, Rainforest & Escalator Atrium",
+    "aliases": [
+      "Galveston Island",
+      "Dolphin Tower",
+      "Rainforest Pavilion"
+    ],
+    "kind": "place",
+    "section": "place",
+    "role": "Palm-lined coastal island conference harbor, indoor rainforest thunder pavilion, mural seawall & thirty-ride hotel atrium",
+    "summary": "A sunlit Gulf island where Starblaze presented her mission with grace while Starbeard and quiet little Otto charmed every exhibition vendor, weathered indoor rainforest thunder like Velcro with one brave Cosmic Mudra breath, collected scallop shells from pier to pier beside bright sea-turtle murals, and rode a gleaming hotel escalator thirty times in a row.",
+    "appearance": "Sun-drenched stone coastal terraces with sculpted dolphins above palm-lined seawall boulevards, a warm wood-and-brass conference auditorium and exhibition hall, a lush indoor Rainforest Café canopy with glowing blue reef aquarium arches, misting waterfalls, and trumpeting stone elephants, weathered wooden fishing piers leading to colorful overwater pavilions beside turquoise sea-turtle murals, and a sunlit limestone-and-glass hotel atrium escalator.",
+    "image": "assets/galveston-island-rainforest-and-thirty-escalators/cover.png",
+    "imageAlt": "Along a lantern-lit Galveston Island seawall boardwalk painted with a turquoise sea-turtle and dolphin mural, Starbeard, Starblaze, and beaming little Otto stand before a lit fishing pier, glowing emerald rainforest pavilion, and golden-lit glass hotel escalator.",
+    "imagePosition": "62% 48%",
+    "storyIds": [
+      "galvestonThirtyEscalators"
+    ],
+    "established": [
+      "Setting of Galveston Island: Rainforest Thunder & Thirty Escalator Rides, where Starblaze calmly shares her mission of early care across an opening-morning screen flicker, exhibition booths, and Ballroom C.",
+      "Features the lively vendor hall where every host comes to recognize quiet Otto, the indoor Rainforest Café pavilion with its aquarium arch, waterfall, stone elephant, and thrilling dimmed thunderstorm, the dawn pier-to-pier seashell beach beside bright seawall ocean murals, and the sunlit hotel atrium escalator ridden thirty times in a row before dusk settles over Dolphin Tower."
+    ],
+    "backstory": [
+      "Where Gulf sea breezes meet indoor rainforest mist and bright seawall art, Galveston Island turns even a busy conference voyage into a playground of seashells, kindness, and steady breathing."
+    ],
+    "relationships": [
+      {
+        "name": "Starblaze (Blaze)",
+        "detail": "Presented her mission of early care across the conference stage, vendor hall, and Ballroom C with steady poise and warmth."
+      },
+      {
+        "name": "Starbeard",
+        "detail": "Explored every pier, mural, indoor jungle thunderstorm, and all thirty escalator rides hand-in-hand with Otto."
+      },
+      {
+        "name": "Otto",
+        "detail": "Charmed every vendor in the hall, held his Cosmic Mudra breath while clinging like Velcro in the rainforest, gathered shells, and rode the hotel escalator thirty times."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "galvestonThirtyEscalators",
+        "location": "Cover and spreads 2–12; manuscripts/galveston-island-rainforest-and-thirty-escalators.md"
+      }
+    ],
+    "notes": [
+      "Keep all scenes warm, joyful, and storybook-pure—highlighting coastal Gulf waves, colorful sea-turtle murals, indoor rainforest wonder, and architectural hotel beauty free of private personal details."
+    ],
+    "production": {
+      "summary": "Blend warm Gulf sunrise peaches and vibrant seawall mural turquoise greens with lush indoor emerald rainforest mist, violet thunderlight, and sunlit cream atrium limestone.",
+      "palette": [
+        {
+          "name": "Gulf Seawall Turquoise",
+          "hex": "#3394A4",
+          "usage": "Rolling island swells & painted sea-turtle murals"
+        },
+        {
+          "name": "Rainforest Canopy Emerald",
+          "hex": "#286948",
+          "usage": "Lush indoor banyan foliage & conservatory glass glow"
+        },
+        {
+          "name": "Thunderstorm Indigo",
+          "hex": "#21264D",
+          "usage": "Dimmed indoor thunderstorm ceiling & twilight Dolphin Tower sky"
+        },
+        {
+          "name": "Atrium Limestone Cream",
+          "hex": "#EBDEC2",
+          "usage": "Sunlit hotel balconies, conference pillars & escalator lobby"
+        },
+        {
+          "name": "Scallop Dawn Pink",
+          "hex": "#E8A2A4",
+          "usage": "Collected coastal shells & island sunrise skies"
+        }
+      ],
+      "guardrails": [
+        "Preserve the pure text-free ocean murals (sea turtles, dolphins, coral fish) and warm sunlit hotel atrium architecture across island scenes."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Galveston Seawall, Rainforest Pavilion & Escalator Atrium",
+          "src": "assets/galveston-island-rainforest-and-thirty-escalators/cover.png",
+          "alt": "Starbeard, Starblaze, and Otto along the lantern-lit Galveston seawall boardwalk with rainforest conservatory and glass escalator behind them.",
+          "caption": "Establishing cover tableau uniting the sea-turtle seawall mural, pier, rainforest pavilion, and hotel atrium escalator."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Bright Seawall Murals & Pier Over the Water",
+          "src": "assets/galveston-island-rainforest-and-thirty-escalators/page-09-seawall-murals.png",
+          "alt": "Starbeard and Otto beside colorful painted sea-turtle and dolphin seawall murals overlooking a long pier to an overwater building.",
+          "caption": "Daylight island palette for Galveston’s concrete seawall murals, palm-lined boulevard, and overwater pier pavilion."
+        }
+      ]
+    }
+  },
+  {
+    "id": "blossom-temple-and-river-stone-labyrinth",
+    "name": "The Blossom Temple & River Stone Labyrinth",
+    "aliases": [
+      "Blossom Temple",
+      "River Stone Labyrinth",
+      "Driftwood Meditation Guardian"
+    ],
+    "kind": "place",
+    "section": "place",
+    "role": "Home-base Texas sanctuary of carved white stone dragons, cherry blossoms & a spiral river labyrinth beside the bridge",
+    "summary": "Across wide Texas skies close to home rise sweeping golden-tiled Blossom Temple roofs dusted in pink cherry blossoms, mossy waterfall koi ponds, and monumental carved white stone dragons welcoming gentle hands—alongside a playful rubber-duck Zamboni, hovering electric air-taxi, gentle therapy horses, sleepy bayou alligator, and a river bluff overlooking a white arched bridge where a towering driftwood meditation guardian watches over the spiral River Stone Labyrinth.",
+    "appearance": "Upturned golden-ochre temple pavilion eaves framed by blooming pink cherry-blossom branches and cream carved balustrade dragons beside stone koi grottos; sunlit Texas live-oak meadows, timber paddocks, and cypress-draped emerald bayous; and a breezy river bluff dotted with stacked stone cairns, smooth concentric sandstone and river-gray labyrinth cobblestones, a monumental cross-legged driftwood sculpture with tall curved ears, and a sweeping white steel-and-concrete arch bridge.",
+    "image": "assets/white-dragons-and-the-river-stone-labyrinth/cover.png",
+    "imageAlt": "Beneath blooming pink cherry blossoms and golden Blossom Temple eaves, little Otto reaches up gently to touch the giant carved white stone dragon beside Starbeard, Starblaze, and Noodle, with a distant white arched river bridge, spiral stone labyrinth, and driftwood guardian.",
+    "imagePosition": "64% 48%",
+    "storyIds": [
+      "whiteDragonsAndLabyrinth"
+    ],
+    "established": [
+      "Primary setting of The White Dragons of the Blossom Temple & The River Stone Labyrinth, celebrating home-base Texas wonders explored aboard Herbie by Starbeard, Starblaze (Blaze), quiet few-words Otto, and Great Dane Noodle.",
+      "Includes the serene Blossom Temple courtyard with golden upturned eaves, blooming cherry blossoms, waterfall koi ponds, and giant carved white stone dragons where Otto reaches gently upward to touch the dragon’s chin.",
+      "Also anchors whimsical Texas stops—a bright-yellow rubber-duck Zamboni, a hovering white six-rotor electric air-taxi, a live-oak paddock with gentle therapy horses, and a sleepy bayou alligator—culminating beside the towering cross-legged driftwood meditation guardian and spiral River Stone Labyrinth overlooking the white arched river bridge."
+    ],
+    "backstory": [
+      "You do not always need a starship warp-lane to discover magic: right along quiet Texas river bluffs, sheltered courtyards, and oak-shaded lanes, timeless stone dragons and sun-bleached driftwood remind travelers how close peace already waits."
+    ],
+    "relationships": [
+      {
+        "name": "Otto",
+        "detail": "Cheered 'Train!' along the morning road, reached softly upward to touch the giant carved white stone dragon, calmed a transition storm with his Cosmic Mudra breath, greeted gentle therapy horses, and walked every spiral curve of the River Stone Labyrinth."
+      },
+      {
+        "name": "Starbeard",
+        "detail": "Guided the home-base wonder journey aboard Herbie and knelt beside Otto at the white stone dragon, driftwood guardian, and labyrinth heart."
+      },
+      {
+        "name": "Starblaze (Blaze)",
+        "detail": "Logged the koi, rubber-duck Zamboni, electric air-taxi, and sleepy bayou alligator, and walked Otto hand-in-hand through the River Stone Labyrinth."
+      },
+      {
+        "name": "Noodle",
+        "detail": "Watched koi politely, perked her ears at the giant rubber-duck Zamboni, bowed nose-to-nose with gentle therapy horses, and sat in regal crossed-paws watch beside the driftwood meditation guardian."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "whiteDragonsAndLabyrinth",
+        "location": "Cover and spreads 2–12; manuscripts/white-dragons-and-the-river-stone-labyrinth.md"
+      }
+    ],
+    "notes": [
+      "Keep all temple courtyards, county arenas, skyport pads, paddocks, bayous, and river bluffs pure, welcoming, and storybook-clean—free of real-world street addresses, commercial branding, or private personal identifiers."
+    ],
+    "production": {
+      "summary": "Pair luminous cherry-blossom pinks, temple roof ochre golds, and carved ivory limestone with warm sunlit Texas live-oak greens, bayou cypress emeralds, weathered driftwood tans, smooth river-stone grays, and rose-indigo twilight river reflections.",
+      "palette": [
+        {
+          "name": "Stone Dragon Ivory",
+          "hex": "#EAE4D6",
+          "usage": "Carved white stone dragon scales, whiskers & temple balustrade steps"
+        },
+        {
+          "name": "Blossom Pavilion Gold",
+          "hex": "#D8A64A",
+          "usage": "Upturned glazed temple roof tiles & hanging lanterns"
+        },
+        {
+          "name": "Cherry Petal Blush",
+          "hex": "#F1B3C4",
+          "usage": "Blooming cherry-blossom canopies & floating pond petals"
+        },
+        {
+          "name": "Driftwood Guardian Tan",
+          "hex": "#A99275",
+          "usage": "Sun-bleached driftwood branches, curved guardian ears & bluff sand"
+        },
+        {
+          "name": "Labyrinth River Slate",
+          "hex": "#7D858E",
+          "usage": "Smooth cobblestone spiral rings, stacked cairns & white steel arch bridge"
+        }
+      ],
+      "guardrails": [
+        "Keep the Blossom Temple architecture serene and clean—upturned golden-ochre roofs, carved white stone dragons with gentle noble expressions, pink cherry blossoms, and mossy koi pond grottos without distracting modern signage.",
+        "Always render the Driftwood Meditation Guardian sitting cross-legged on a river-stone plinth with tall curved driftwood ears and calm folded hands, paired with the concentric spiral River Stone Labyrinth and sweeping white arched river bridge."
+      ],
+      "sheets": [
+        {
+          "stage": "Pencil Sheet",
+          "title": "Blossom Temple, White Stone Dragon, Driftwood Guardian & Labyrinth Study",
+          "src": "assets/studio/blossom-temple-labyrinth/landmark-study.png",
+          "alt": "Four-panel studio architectural and sculptural sheet showing the Blossom Temple golden roofs and koi pond, giant carved white stone dragon balustrade, cross-legged driftwood meditation guardian overlooking the arched bridge, and overhead spiral River Stone Labyrinth.",
+          "caption": "Canonical four-panel architectural and sculptural study aligning temple dragon scale, koi grotto, driftwood guardian anatomy, and overhead river-stone spiral layout."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Reaching Up to the Giant Carved White Stone Dragon",
+          "src": "assets/white-dragons-and-the-river-stone-labyrinth/page-04-white-stone-dragon.png",
+          "alt": "Little Otto reaches gently up beneath pink cherry blossoms to touch the chin of the monumental carved white stone dragon beside kneeling Starbeard, Blaze, and Noodle.",
+          "caption": "Hero close-up scale reference for the white stone dragon balustrade, carved scales, cherry-blossom framing, and Otto’s gentle touch."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Towering Driftwood Meditation Guardian & Arched River Bridge",
+          "src": "assets/white-dragons-and-the-river-stone-labyrinth/page-10-driftwood-guardian.png",
+          "alt": "Starbeard, Blaze, Otto, and Noodle stand among stacked river-stone cairns gazing up at the monumental cross-legged driftwood meditation guardian overlooking the white arched river bridge.",
+          "caption": "Daylight bluff reference establishing driftwood weave texture, stacked stone cairns, and river bridge sightlines."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Walking the Spiral River Stone Labyrinth",
+          "src": "assets/white-dragons-and-the-river-stone-labyrinth/page-11-river-stone-labyrinth.png",
+          "alt": "Starbeard, Otto, and Blaze walk hand-in-hand through the spiral River Stone Labyrinth beside Noodle and the towering driftwood guardian overlooking the white arched bridge.",
+          "caption": "Elevated golden-hour layout showing concentric river cobblestones, center stone, and guardian placement."
+        }
+      ]
+    }
+  },
+  {
+    "id": "route66-southwest-wonders",
+    "name": "Route 66 & Southwest Desert Canyon Lake",
+    "aliases": [
+      "Canyon Travel Center",
+      "Golden Route 66 Tepees",
+      "The Still Canyon Lake"
+    ],
+    "kind": "place",
+    "section": "place",
+    "role": "Historic Mother Road stops, red-rock canyons, sunset blimp skies & the dusk stone peace sign shore",
+    "summary": "Stretching from Baker’s 134-foot desert thermometer and the neon-cyan UFO doorway of Alien Fresh Jerky through adobe Canyon Travel Center arches, golden-lit Route 66 tepees, pine-scented Williams’s twin-smokestack depot, and towering terracotta canyons to a mirror-still dusk canyon lake where Blaze found a delicate white desert wildflower and the crew built a giant stone peace sign on the shore.",
+    "appearance": "Sun-bleached Mojave palms beneath a towering white 134-foot column thermometer; neon-cyan saucer arches and yellow snack shelves; sunlit stone-and-adobe roadside arches; warm amber conical tepees with crossed wooden lodge-poles backed by terracotta canyon bluffs; pine-framed red-brick depot chimneys; layered copper-red sandstone mesas beneath sunset blimp skies; and a glassy blue-indigo canyon lake edged with warm red granite and gray river cobbles.",
+    "image": "assets/southwest-wonders-and-the-stone-peace-sign/page-15-stone-peace-sign.png",
+    "imageAlt": "On the gravelly dusk shore beside a mirror-still desert canyon lake lies a giant stone peace sign while Starbeard, Otto, Blaze holding a white desert wildflower, Hana holding a golden crane, and Noodle smile beneath a distant silvery desert blimp.",
+    "imagePosition": "60% 48%",
+    "storyIds": [
+      "southwestPeaceSign"
+    ],
+    "established": [
+      "Primary journey route of Southwest Wonders: Alien Jerky, Desert Blimps & The Stone Peace Sign aboard Herbie with Starbeard, Starblaze (Blaze), Hana, Otto, and Noodle.",
+      "Links Baker’s World’s Tallest Thermometer, Alien Fresh Jerky, Canyon Travel Center’s charging arches, golden Route 66 tepees, Williams’s twin-smokestack brick train depot and cozy Thanksgiving cabin, red-rock dinosaur formations, a sunset desert blimp sighting, and the mirror-still dusk canyon lake bearing the giant stone peace sign."
+    ],
+    "backstory": [
+      "Along desert roads built of red stone, neon jokes, and miles of open sky, travelers never have to look far for wonder—whether rising fourteen stories above Mojave palms, glowing softly beneath a pointed canvas cone, or resting delicate as a single white wildflower beside still twilight water."
+    ],
+    "relationships": [
+      {
+        "name": "Starbeard",
+        "detail": "Piloted Herbie across the Mother Road, teased picky Noodle with Alien Fresh Jerky, and helped anchor the giant stone peace sign."
+      },
+      {
+        "name": "Starblaze (Blaze)",
+        "detail": "Logged Route 66 milestones, photographed the glowing sunset desert blimp, and cradled the delicate white desert wildflower beside the dusk lake."
+      },
+      {
+        "name": "Hana",
+        "detail": "Sketched the giant thermometer and red mesas, matched golden origami cranes to the glowing tepees, and traced the stone peace sign arc."
+      },
+      {
+        "name": "Otto",
+        "detail": "Calmed a desert departure storm with his bottom-THUMP Cosmic Mudra breath, shouted 'Train!' in Williams, and carried gray cobbles for the peace sign."
+      },
+      {
+        "name": "Noodle",
+        "detail": "Delivered regal crossed-paws skepticism to alien jerky and carried a smooth pebble gently in her mouth to complete the lakeshore circle."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "southwestPeaceSign",
+        "location": "Cover and spreads 2–16; manuscripts/southwest-wonders-and-the-stone-peace-sign.md"
+      }
+    ],
+    "notes": [
+      "Keep all roadside stops, charging plazas, Thanksgiving cabins, and canyon lakeshores joyful, public-safe, and storybook-pure—free of real street addresses or private personal details."
+    ],
+    "production": {
+      "summary": "Transition organically from bright Mojave cobalt daylight and neon cyan UFO interiors to warm amber-gold Route 66 tepees, pine-hearth Thanksgiving warmth, terracotta red-rock canyons, molten apricot blimp sunsets, and tranquil rose-indigo dusk water.",
+      "palette": [
+        {
+          "name": "Mojave Cobalt Sky",
+          "hex": "#3B78B8",
+          "usage": "Daylight desert skies behind Baker’s thermometer & palms"
+        },
+        {
+          "name": "Red-Rock Terracotta",
+          "hex": "#C4633E",
+          "usage": "Layered canyon bluffs, sandstone spires & Route 66 cliffs"
+        },
+        {
+          "name": "Tepee Lantern Gold",
+          "hex": "#F1C46B",
+          "usage": "Glowing golden Route 66 tepees, origami cranes & Thanksgiving pie crust"
+        },
+        {
+          "name": "Apricot Blimp Sunset",
+          "hex": "#F09B64",
+          "usage": "Glowing sunset cloud haze framing the drifting desert blimp"
+        },
+        {
+          "name": "Canyon Lake Dusk",
+          "hex": "#3B4F78",
+          "usage": "Mirror-still twilight water & stone peace sign cobbles"
+        }
+      ],
+      "guardrails": [
+        "Always render the finished Stone Peace Sign accurately as a stone circle enclosing one vertical spine and two downward-angled arms.",
+        "Keep the mysterious desert blimp softly silhouetted/silvery-amber with cruciform tail fins drifting peacefully high above canyon ridges."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Golden Route 66 Tepees & Red Mesa Bluffs",
+          "src": "assets/southwest-wonders-and-the-stone-peace-sign/page-07-golden-route66-tepees.png",
+          "alt": "Starbeard, Blaze, Otto, Hana lifting a golden origami crane, Noodle, and Herbie beside sunlit golden Route 66 tepees and red canyon bluffs.",
+          "caption": "Daylight-gold Mother Road reference aligning tepee cone proportions, red canyon mesas, and Hana’s matching golden paper crane."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Mysterious Glowing Desert Blimp at Sunset",
+          "src": "assets/southwest-wonders-and-the-stone-peace-sign/page-11-desert-blimp-sunset.png",
+          "alt": "The crew looks upward beside Herbie as a mysterious fish-shaped silvery-amber desert blimp drifts through apricot sunset clouds.",
+          "caption": "Sunset color script for the drifting aerostat blimp silhouette and fiery apricot-to-indigo sky transition."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "The Giant Stone Peace Sign at Dusk",
+          "src": "assets/southwest-wonders-and-the-stone-peace-sign/page-15-stone-peace-sign.png",
+          "alt": "The giant stone peace sign beside the calm dusk canyon lake with the crew standing at the water’s edge beneath the distant desert blimp.",
+          "caption": "Climactic dusk reference establishing stone peace-sign geometry, still lake reflection, and the distant twilight blimp."
+        }
+      ]
+    }
+  },
+  {
+    "id": "redwood-coast-monterey-golden-gate",
+    "name": "California Redwood Coast, Monterey Bay & Golden Gate",
+    "aliases": [
+      "Roaring Camp & Bear Mountain",
+      "Monterey Bay",
+      "Woodland Zen Gate",
+      "Golden Gate Bridge"
+    ],
+    "kind": "place",
+    "section": "place",
+    "role": "Cathedral redwood railways, singing-whale bay, sea-lion wharf, hushed woodland Zen gate & twilight bridge strait",
+    "summary": "The sweeping California coastal route traveled aboard Herbie—from puffing Bear Mountain steam engines and forest rail bikes beneath giant redwoods to singing breaching humpback whales in Monterey Bay, barking wharf sea lions, a mossy cedar woodland Zen gate, molten-gold Pacific sunset bluffs, and the glowing Golden Gate Bridge at twilight.",
+    "appearance": "Sun-dappled emerald redwood groves with carved bear signposts, puffing black-and-brass steam trains pulling yellow wooden excursion cars, sunflower-yellow and crimson-canopy rail bikes on mossy tracks, sapphire Monterey Bay waves where giant humpbacks breach amid luminous whalesong ribbons, red-shacked sea-lion docks, moss-draped stone steps leading to a rustic cedar Zen gate beside a clear creek, wildflower Pacific sunset headlands, and the towering vermilion-orange Golden Gate Bridge strung with warm amber twilight lights.",
+    "image": "assets/redwood-steam-trains-rail-bikes-and-whales/cover.png",
+    "imageAlt": "At a twilight coastal overlook beneath towering giant redwoods and the glowing Golden Gate Bridge spanning sapphire water, Starbeard, Starblaze, pointing Otto, and Noodle stand beside Herbie overlooking a puffing steam train and breaching humpback whale.",
+    "imagePosition": "64% 48%",
+    "storyIds": [
+      "redwoodSteamAndWhales"
+    ],
+    "established": [
+      "Setting of Redwood Steam Trains, Rail Bikes & The Singing Whales, chronicling Starbeard, Blaze, Otto, Noodle, and Herbie along California’s redwood forests and Pacific coast.",
+      "Links Roaring Camp’s Bear Mountain steam locomotive and cathedral redwood rail bikes with starry redwood camping, Monterey Bay’s breaching singing whales (who joyfully receive Otto’s tossed black beanie and both brown shoes dropped one at a time while Starbeard and Blaze speak with a marine biologist!), sunlit sea-lion docks, a hushed mossy woodland Zen gate, Pacific sunset bluffs, and the glowing Golden Gate Bridge."
+    ],
+    "backstory": [
+      "Where ancient coastal redwoods meet singing Pacific canyons, every turn of the highway balances joyful noise—steam whistles, sea-lion barks, and ocean breaches—with cedar-quiet creek trails and amber twilight crossings."
+    ],
+    "relationships": [
+      {
+        "name": "Otto",
+        "detail": "Cheered 'Train! Train!' up Bear Mountain, pedaled forest rail bikes, calmed a depot storm with his Cosmic Mudra breath, gifted his black beanie and shoes one by one to Monterey Bay’s whales, and stood peacefully in Cosmic Mudra at the woodland Zen gate."
+      },
+      {
+        "name": "Starbeard",
+        "detail": "Shared steam trains, redwood campfires, whale songs, sea-lion laughs, and a twilight Golden Gate kiss with Blaze while keeping Otto safe and cozy."
+      },
+      {
+        "name": "Starblaze (Blaze)",
+        "detail": "Pedaled Otto down the redwood tracks, bundled up in her golden-mustard shawl on Monterey Bay, and logged every steam whistle, flying hat, and singing whale in her First Mate’s Log."
+      },
+      {
+        "name": "Noodle",
+        "detail": "Rode the redwood excursion train and rail bike deck, eyed camp biscuits skeptically, watched Otto’s splashing shoes in comical disbelief, and sat serene beside the mossy Zen gate."
+      },
+      {
+        "name": "Herbie",
+        "detail": "Served as cozy lantern-lit redwood camp bunk and carried the whole crew from misty redwoods across the glowing Golden Gate Bridge homeward."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "redwoodSteamAndWhales",
+        "location": "Cover and spreads 2–18; manuscripts/redwood-steam-trains-rail-bikes-and-whales.md"
+      }
+    ],
+    "notes": [
+      "Keep all coastal scenes warm, joyful, and storybook-pure—grounding Bear Mountain steam trains, Monterey Bay whales, sea lions, the woodland Zen gate, and Golden Gate twilight in authentic natural wonder."
+    ],
+    "production": {
+      "summary": "Unite deep emerald redwood shade and warm sunlit cedar timber with bright sunflower-yellow rail bikes, sparkling sapphire Monterey Bay waters, glowing golden-cyan whalesong ribbons, mossy Zen creek greens, molten-amber Pacific sunset light, and vermilion-and-amber Golden Gate twilight.",
+      "palette": [
+        {
+          "name": "Cathedral Redwood Bark",
+          "hex": "#6B3E26",
+          "usage": "Towering giant redwood trunks & rustic Bear Mountain timber"
+        },
+        {
+          "name": "Rail-Bike Sunflower",
+          "hex": "#E8B93A",
+          "usage": "Open-air Roaring Camp excursion cars, yellow rail bikes & Otto’s tiny life jacket"
+        },
+        {
+          "name": "Monterey Canyon Sapphire",
+          "hex": "#1B5E86",
+          "usage": "Deep Pacific whale-watching swells & bay twilight water"
+        },
+        {
+          "name": "Whalesong Shimmer Cyan",
+          "hex": "#7AE6E2",
+          "usage": "Translucent ocean spray & luminous whalesong ribbons"
+        },
+        {
+          "name": "Golden Gate Vermilion",
+          "hex": "#C03B2B",
+          "usage": "Iconic twilight bridge towers & warm amber suspension lights"
+        }
+      ],
+      "guardrails": [
+        "Preserve Roaring Camp’s classic black-and-brass steam engine pulling open-air yellow wooden excursion cars and sunflower-yellow/crimson-canopy pedal rail bikes.",
+        "Keep Otto’s whale-boat continuity intact across spreads: black beanie worn on bow, tossed to spouting whales, bare mohawk during breach, and brown shoes dropped one at a time while grown-ups talk with the marine biologist."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Roaring Camp Bear Mountain Steam Locomotive",
+          "src": "assets/redwood-steam-trains-rail-bikes-and-whales/page-04-roaring-camp-steam-train.png",
+          "alt": "A black-and-brass steam locomotive puffs billowing white steam pulling yellow wooden cars through giant redwoods as Otto leaps cheering.",
+          "caption": "Redwood railway establishing plate defining steam-locomotive brass details, yellow open-air cars, and sun-dappled redwood trunks."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Monterey Bay Breaching Singing Whales",
+          "src": "assets/redwood-steam-trains-rail-bikes-and-whales/page-12-singing-whales-breach.png",
+          "alt": "Two colossal humpback whales breach and lift a fluke amid glowing whalesong ribbons as Otto throws his hands skyward in his bright yellow life jacket.",
+          "caption": "Ocean climax reference establishing Monterey Bay swells, humpback anatomy, luminous whalesong ribbons, and Otto’s safety-yellow life jacket."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Glowing Golden Gate Bridge Twilight Overlook",
+          "src": "assets/redwood-steam-trains-rail-bikes-and-whales/page-17-golden-gate-twilight.png",
+          "alt": "Starbeard kisses Blaze on the cheek holding pointing Otto beside Noodle and Herbie overlooking the amber-lit Golden Gate Bridge at twilight.",
+          "caption": "Twilight finale palette pairing vermilion-orange suspension towers, amber cable lights, and deep sapphire bay reflections."
+        }
+      ]
+    }
+  },
+  {
+    "id": "lakeside-goose-sanctuary",
+    "name": "The Lakeside Bench & Goose Sanctuary",
+    "aliases": [
+      "The Old Lakeside Bench",
+      "Sunlit Park Lake",
+      "Goose Sanctuary Shore"
+    ],
+    "kind": "place",
+    "section": "place",
+    "role": "Weathered lakeside bench, clover shore, and coastal live-oak park where wild geese slept in complete trust",
+    "summary": "A peaceful coastal park lake framed by drooping weeping willows, sculpted coastal pines, red metal trail posts, painted crosswalk stripes, oak-shaded picnic tables, lily pads, and one weathered wooden slat bench beside green clover where four golden goslings curled fast asleep.",
+    "appearance": "Shimmering green-blue lake water turning honey-gold and rose-lavender toward dusk, overhanging coastal live oaks and weeping willow fronds, white clover blossoms, floating lily pads, cattail reeds, red metal park posts along sunlit walking paths, and a classic weathered wooden slat park bench.",
+    "image": "assets/the-day-the-goslings-slept-beside-us/cover.png",
+    "imageAlt": "Golden-hour sunlight filters through weeping willows and coastal live oaks beside the shimmering park lake where Starbeard and Juliet sit on the wooden bench above resting Canada geese and four sleeping goslings.",
+    "imagePosition": "65% 50%",
+    "storyIds": [
+      "goslingsSleptBesideUs",
+      "starbeardPirateTreasure"
+    ],
+    "established": [
+      "Connected directly to the sunlit coastal park lake and red-posted pathways from Starbeard’s Buried Pirate Treasure—anchoring Juliet and Starbeard’s local coastal world in warm visual continuity.",
+      "Includes the oak-shaded wooden picnic table where Juliet and Starbeard clicked silver astronaut Space Pens, the clover trailside where Juliet declared “I wanna do Zen!”, the painted crosswalk beneath sculpted coastal pines, the weathered wooden lakeside bench, and the reed-edged shore visited by a pebble-carrying raven, mallard ducks, and the Canada goose family."
+    ],
+    "backstory": [
+      "To hurried passersby it looks like an ordinary neighborhood park bench by the water; to travelers who slow down, respect clear boundaries, and breathe in stillness, it becomes a sanctuary where wild creatures turn their backs in complete trust."
+    ],
+    "relationships": [
+      {
+        "name": "Juliet",
+        "detail": "Practiced real lakeside Cosmic Mudra Zen on the weathered wooden bench and watched four fuzzy goslings sleep inches from her boots."
+      },
+      {
+        "name": "Starbeard",
+        "detail": "Shared Space Pens, teacup bonsai tales, polite goose language, and a twilight shoulder-ride home along its oak-shaded paths."
+      },
+      {
+        "name": "Dada Goose, Mother Goose & the Four Golden Goslings",
+        "detail": "Raised their four golden goslings along the clover shore and chose the sunlit patch right beside Juliet’s bench for an afternoon nap."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "goslingsSleptBesideUs",
+        "location": "Cover and spreads 2–14; manuscripts/the-day-the-goslings-slept-beside-us.md"
+      }
+    ],
+    "notes": [
+      "Keep the coastal live oaks, weeping willows, red metal rail posts, lily pads, and weathered wooden slat bench consistent with the park lake in Starbeard’s Buried Pirate Treasure."
+    ],
+    "production": {
+      "summary": "Hand-painted ink-and-watercolor daylight shifting gracefully from bright morning oak dapples to warm honey golden-hour light and rose-gold lavender twilight with first evening stars.",
+      "palette": [
+        {
+          "name": "Willow Lake Teal",
+          "hex": "#5B9896",
+          "usage": "Calm shimmering park lake water & reflections"
+        },
+        {
+          "name": "Clover Meadow Green",
+          "hex": "#7EA356",
+          "usage": "Sunlit grassy bank & clover blossoms"
+        },
+        {
+          "name": "Weathered Bench Oak",
+          "hex": "#9D7B57",
+          "usage": "Wooden slat lakeside bench & picnic table"
+        },
+        {
+          "name": "Park Post Crimson",
+          "hex": "#A73E3A",
+          "usage": "Signature red metal trail posts along the park path"
+        },
+        {
+          "name": "Honey Twilight Gold",
+          "hex": "#F2C679",
+          "usage": "Late-afternoon sanctuary glow & rose-gold sunset sky"
+        }
+      ],
+      "guardrails": [
+        "Preserve visual continuity with the coastal park lake from Starbeard’s Buried Pirate Treasure (red trail posts, oaks, weeping willows, green-blue lake)."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Golden-Hour Lakeside Bench & Willow Shore",
+          "src": "assets/the-day-the-goslings-slept-beside-us/cover.png",
+          "alt": "Golden-hour park lake with weeping willows, wooden slat bench, Starbeard, Juliet, and sleeping goslings.",
+          "caption": "Primary establishing plate for the Lakeside Bench & Goose Sanctuary in late-afternoon honey light."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Rose-Gold Twilight Walk Along the Lake Path",
+          "src": "assets/the-day-the-goslings-slept-beside-us/page-14-evening-walk-home.png",
+          "alt": "Rose-gold and twilight-lavender lake sky above the oak-shaded path and glowing lakeside bench.",
+          "caption": "Twilight lighting study showing the park’s rose-gold sunset and first evening stars."
+        }
+      ]
+    }
+  },
+  {
+    "id": "cannery-row-vortex-and-monarch-grove",
+    "name": "Cannery Row, the Ocean Vortex & Monarch Grove",
+    "aliases": [
+      "Cannery Row Pirate Cavern",
+      "Bay Aquarium Ocean Vortex",
+      "Monarch Sanctuary & Mossy Stump"
+    ],
+    "kind": "place",
+    "section": "place",
+    "role": "Monterey harbor boardwalk, glowing ocean vortex, soaring climbing hall, Monarch grove, starry trail & popcorn theater",
+    "summary": "A timeless Monterey coastal route linking a lantern-lit talking pirate ride on Cannery Row, the Bay Aquarium’s crawl-in blue ocean spyglass and swirling turquoise ocean vortex, the Canyon Climbing Hall, an orange-winged Monarch Sanctuary beside a mossy mushroom stump, twilight piggyback star-walk bluffs, and the amber-lit Harbor Theater.",
+    "appearance": "Weathered timber Cannery Row galleon archway hung with amber lanterns; phosphorescent emerald pirate sea-caverns; sunlit blue kelp-forest glass and swirling turquoise vortex water; colorful geometric indoor climbing walls; tall sun-dappled Monterey cypress and eucalyptus trees filled with orange Monarch butterflies and pearly-white mossy stump mushrooms; twilight coastal bluffs overlooking dark harbor lights; and plush red-velvet theater chairs.",
+    "image": "assets/little-mycologist-ocean-vortex-and-star-walk/cover.png",
+    "imageAlt": "Beneath a starry Monterey twilight sky overlooking moonlit Pacific waves, Starbeard carries Juliet piggyback past glowing memories of a swirling turquoise ocean vortex, orange Monarch butterflies, and pearly wild mushrooms on a mossy stump.",
+    "imagePosition": "64% 45%",
+    "storyIds": [
+      "littleMycologistStarWalk"
+    ],
+    "established": [
+      "Primary setting of The Little Mycologist, The Ocean Vortex & The Star Walk following Starbeard and brand-new six-year-old Juliet across Monterey’s brightest coastal wonders.",
+      "Unites the Cannery Row talking pirate ride, the Bay Aquarium’s crawl-in blue spyglass and glowing ocean vortex, the Canyon Climbing Hall’s soaring walls, the Monarch butterfly grove and its pearly mossy-stump mushrooms, the twilight Star Walk path where Juliet asked “Did you know the closer you are to a star, the further you are?”, and the Harbor Theater where she declared over popcorn that she wants to grow up to be a mycologist."
+    ],
+    "backstory": [
+      "Along this winding harbor path between sea spray and cypress shade, giant questions sit shoulder to shoulder—from swirling ocean currents to invisible forest mushroom webs and stars that grow larger the longer you wonder at them."
+    ],
+    "relationships": [
+      {
+        "name": "Juliet",
+        "detail": "Sang full-sail through pirate caverns, crawled inside the blue aquarium spyglass, climbed to the top star hold at age six, befriended Monarchs and mossy mushrooms, and chose her future dream as a mycologist."
+      },
+      {
+        "name": "Starbeard",
+        "detail": "Steered the ship-car, held his brass spyglass beside the ocean vortex, anchored her climbing safety rope, carried her piggyback under the evening stars, and celebrated her mycologist dream over warm popcorn."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "littleMycologistStarWalk",
+        "location": "Cover and spreads 2–13; manuscripts/little-mycologist-ocean-vortex-and-star-walk.md"
+      }
+    ],
+    "notes": [
+      "Keep all Monterey harbor, aquarium, climbing hall, butterfly sanctuary, and theater settings joyful, timeless, and strictly storybook-pure—free of street numbers or private real-world identifiers."
+    ],
+    "production": {
+      "summary": "Move organically from amber lantern boardwalks and bioluminescent emerald sea-caverns into luminous Bay Aquarium turquoise, sunlit climbing-hall timber, golden-hour Monarch forest amber, emerald moss mushroom glades, sapphire twilight star-walk skies, and cozy red-velvet popcorn theater warmth.",
+      "palette": [
+        {
+          "name": "Vortex Aqua",
+          "hex": "#2CC5D4",
+          "usage": "Glowing aquarium ocean vortex swirl & bioluminescent water"
+        },
+        {
+          "name": "Monarch Wing Ember",
+          "hex": "#F17F29",
+          "usage": "Fluttering orange Monarch butterflies & amber ship lanterns"
+        },
+        {
+          "name": "Mycelial Pearl",
+          "hex": "#F2EDE0",
+          "usage": "Pearly wild woodland mushrooms & golden mycelial web accents"
+        },
+        {
+          "name": "Star Walk Indigo",
+          "hex": "#16254E",
+          "usage": "Deep twilight coastal bluff sky & moonlit Pacific bay"
+        },
+        {
+          "name": "Theater Velvet Crimson",
+          "hex": "#8B2434",
+          "usage": "Plush cinema curtains, climbing cape & striped popcorn accents"
+        }
+      ],
+      "guardrails": [
+        "Preserve visual consistency of Juliet’s climbing outfit (navy constellation sweater, striped leggings, rainbow climbing shoes, ponytail, safety harness) while Starbeard carries her folded red cape below.",
+        "Keep all journal drawings and popcorn buckets completely text-free in illustrations."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Glowing Aquarium Ocean Vortex & Brass Spyglass",
+          "src": "assets/little-mycologist-ocean-vortex-and-star-walk/page-05-ocean-vortex.png",
+          "alt": "Starbeard holds his brass spyglass beside Juliet dipping her fingers into a luminous swirling turquoise aquarium vortex.",
+          "caption": "Lighting and water-swirl reference establishing the glowing turquoise vortex pool and surrounding coral galleries."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Monarch Butterfly Sanctuary & Mossy Mushroom Stump",
+          "src": "assets/little-mycologist-ocean-vortex-and-star-walk/page-08-monarch-butterflies.png",
+          "alt": "Dozens of orange Monarch butterflies flutter through golden coastal cypress sunbeams around Juliet’s outstretched palm and Starbeard.",
+          "caption": "Golden-hour woodland light script for the Monarch butterfly sanctuary."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Popcorn Daydream — The Little Mycologist",
+          "src": "assets/little-mycologist-ocean-vortex-and-star-walk/page-12-little-mycologist.png",
+          "alt": "Over warm golden popcorn in a lantern-lit café, Juliet beams excitedly beneath a golden glowing daydream of forest mushrooms while Starbeard grins.",
+          "caption": "Warm lantern interior palette pairing buttered popcorn warmth with glowing botanical mushroom daydream wisps."
+        }
+      ]
+    },
+    "section": "place"
+  },
+  {
+    "id": "harbor-masters-cove",
+    "name": "The Harbor Master’s Cove & Wharf Seafood Grotto",
+    "aliases": [
+      "Harbor Master’s Office",
+      "Wharf Seafood Grotto",
+      "Non-Newtonian Sand Shore"
+    ],
+    "kind": "place",
+    "section": "place",
+    "role": "Coastal seagull-rescue cove, non-Newtonian shoreline, Harbor Master station & helicopter-umbrella seafood wharf",
+    "summary": "A sunlit coastal cove where mirror-wet sand stays solid when stomped and turns liquid when standing still, giant nested sand hearts shine beneath wind-swept cypress trees, button-sized sand crabs tickle open palms, barking wharf sea lions share floating docks below the chart-lined Harbor Master’s Office, and a warm wooden Wharf Seafood Grotto spins with bright pink and green paper cocktail umbrellas.",
+    "appearance": "Sunlit golden beach meeting curling turquoise surf beside coastal cypress bluffs, giant heart-within-a-heart sand carvings, weathered cedar wharf pilings above floating sea-lion docks, a warm timber-and-glass Harbor Master’s Office lined with brass bells and nautical knot/lighthouse/gull wall placards, and a lantern-lit Wharf Seafood Grotto overlooking twilight sailboat masts.",
+    "image": "assets/juliet-saves-the-seagull-and-harbor-master-umbrellas/page-07-harbor-masters-office.png",
+    "imageAlt": "Inside the sunlit timber Harbor Master’s Office overlooking sailboat masts, Juliet and Starbeard chat warmly across the counter with the smiling Harbor Master attendant holding a sheet of nautical stickers.",
+    "imagePosition": "60% 42%",
+    "storyIds": [
+      "julietSavesTheSeagull"
+    ],
+    "established": [
+      "Primary setting of Juliet Saves the Seagull & The Harbor Master’s Helicopter Umbrellas following Starbeard and Juliet across a sun-bright coastal rescue day.",
+      "Includes the sunny tide-line beach where Juliet rescues a seagull from a crinkly empty orange chip bag, Starbeard shakes out a buried green blanket to dry for someone chilly by the sea, non-Newtonian wet sand turns solid under brisk stomps and liquid when still, giant nested sand hearts bloom beside palm-held sand crabs, and the wooden wharf leads past snuggling sea lions straight to the Harbor Master’s Office (earning an official Harbor Master sticker) and the cozy Wharf Seafood Grotto."
+    ],
+    "backstory": [
+      "Just down the shore from the Coastal Harbor Trail, this sun-warmed cove blends gentle neighborhood kindness—picking up stray foil bags, drying forgotten blankets, and greeting tiny shore crabs—with real harbor science, maritime placards, and celebratory paper umbrellas spinning above warm harbor bread."
+    ],
+    "relationships": [
+      {
+        "name": "Juliet",
+        "detail": "Rescued the seagull from an empty chip bag, drew giant sand hearts, cradled tiny crabs, earned her official Harbor Master sticker, and spun pink & green cocktail umbrellas like helicopter propellers."
+      },
+      {
+        "name": "Starbeard",
+        "detail": "Gave Juliet a celebratory high five, dried a sand-buried green blanket, demonstrated non-Newtonian wet sand and fizzy carbon-dioxide bubbles, carried her safely on his shoulders past sea lions, and kept a treasured coastal painting in their booth."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "julietSavesTheSeagull",
+        "location": "Cover and spreads 2–12; manuscripts/juliet-saves-the-seagull-and-harbor-master-umbrellas.md"
+      }
+    ],
+    "notes": [
+      "Keep all beach coves, Harbor Master counters, nautical placards, chip bags, and seafood grotto interiors pure, joyful, and completely free of real-world brand logos, street signs, or private details."
+    ],
+    "production": {
+      "summary": "Shift smoothly from crisp sunlit turquoise surf and golden dune sand into warm timber-and-brass Harbor Master station daylight, cozy amber Wharf Seafood Grotto lantern glow, vibrant helicopter-pink and lime-green paper umbrella accents, and molten rose-gold twilight harbor reflections.",
+      "palette": [
+        {
+          "name": "Cove Surf Turquoise",
+          "hex": "#2E8A9E",
+          "usage": "Curling daylight coastal waves & harbor channel reflections"
+        },
+        {
+          "name": "Harbor Timber Honey",
+          "hex": "#B5834C",
+          "usage": "Harbor Master’s Office paneling, wharf planks & seafood booth wood"
+        },
+        {
+          "name": "Sticker Gold",
+          "hex": "#E7BC49",
+          "usage": "Official Harbor Master ship-wheel sticker, brass bell & warm lanterns"
+        },
+        {
+          "name": "Helicopter Pink",
+          "hex": "#E86FA0",
+          "usage": "Spinning pink paper cocktail umbrella & sunset cloud highlights"
+        },
+        {
+          "name": "Helicopter Leaf Green",
+          "hex": "#66B558",
+          "usage": "Spinning green paper cocktail umbrella & dried shoreline blanket accents"
+        }
+      ],
+      "guardrails": [
+        "Keep the rescued chip bag purely geometric (orange-and-gold triangles with zero text or brand logos), and keep all Harbor Master placards and stickers purely graphic without gibberish lettering.",
+        "Preserve Starbeard’s loose unbraided copper curls (after gifting his braid hair-tie in Starbeard’s Buried Pirate Treasure) and Juliet’s heather-gray zip-up hoodie over her midnight-navy dress, accented by her gold Harbor Master sticker from Spread 8 onward."
+      ],
+      "sheets": [
+        {
+          "stage": "Book Reference Plate",
+          "title": "Cover Cove — Seagull, Sand Heart & Helicopter Umbrellas",
+          "src": "assets/juliet-saves-the-seagull-and-harbor-master-umbrellas/cover.png",
+          "alt": "Starbeard holding the rescued geometric orange chip bag beside Juliet spinning pink and green paper cocktail umbrellas above a giant nested sand heart while a white seagull glides above sea lions and harbor buildings.",
+          "caption": "Master cover plate uniting the seagull rescue, giant concentric sand heart, sea-lion dock, harbor station, and spinning helicopter umbrellas."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Non-Newtonian Tide-Line Sand Demonstration",
+          "src": "assets/juliet-saves-the-seagull-and-harbor-master-umbrellas/page-04-non-newtonian-sand.png",
+          "alt": "Juliet stomps on glistening wet sand showing a crisp footprint and liquid water pooling around her standing boot while Starbeard kneels holding her midnight-navy skirt dry.",
+          "caption": "Daylight shore science reference capturing solid boot-print impact beside liquid pooled sand ripples."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Harbor Master’s Office Counter & Maritime Stickers",
+          "src": "assets/juliet-saves-the-seagull-and-harbor-master-umbrellas/page-07-harbor-masters-office.png",
+          "alt": "Starbeard and Juliet chat at the sunlit wooden Harbor Master counter with the uniformed attendant holding a sheet of nautical stickers.",
+          "caption": "Interior station architecture, brass bell, compass-chart props, and uniformed Harbor Master attendant."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Wharf Seafood Grotto — Spinning Helicopter Umbrellas",
+          "src": "assets/juliet-saves-the-seagull-and-harbor-master-umbrellas/page-10-helicopter-umbrellas.png",
+          "alt": "Juliet laughs joyfully beside Starbeard in the amber lantern-lit seafood grotto while spinning bright pink and green paper cocktail umbrellas overhead.",
+          "caption": "Warm lantern interior palette showcasing the spinning pink and green helicopter cocktail umbrellas and official hoodie sticker."
+        }
+      ]
+    }
+  },
+  {
+    "id": "unicorn-crystal-garden-and-park",
+    "name": "The Unicorn Crystal Garden & Sunlit Park",
+    "aliases": [
+      "Unicorn Crystal Garden",
+      "The Lightning-Hair Slide",
+      "Sidewalk-Chalk Kingdoms"
+    ],
+    "kind": "place",
+    "section": "place",
+    "role": "Hexagonal crystal-growing unicorn terrarium, playroom moose-tale rug, static-spark yellow slide, chalk-castle path & golden-hour monkey bars",
+    "summary": "From a sunlit indoor craft table and wooden-block playroom rug to a breezy coastal oak park, Starbeard and Juliet grow a snowy-white porcelain unicorn inside a clear hexagonal crystal display cage—watching crystals bloom over a patient week while discovering crackling static-electricity 'lightning hair' on a yellow plastic slide, tiptoeing past winding pastel sidewalk-chalk castles, unveiling a rainbow-prism Crystal Unicorn under the oaks, and swinging rung for rung on golden-hour monkey bars.",
+    "appearance": "A clear faceted hexagonal display cage holding a smooth snowy-white porcelain unicorn encircled by translucent amethyst violet, rose-quartz pink, and ocean turquoise crystal spires; a sunlit indoor craft table and woven playroom rug scattered with wooden rainbow blocks; and a leafy oak-shaded neighborhood park featuring a bright curved yellow plastic slide, a concrete walkway decorated with pastel chalk castles, rainbows, stars, and a trotting chalk unicorn, plus metal park monkey bars beside a wooden picnic table.",
+    "image": "assets/unicorn-crystal-garden-and-lightning-hair-slide/cover.png",
+    "imageAlt": "Beneath sunlit park oak trees near chalk stars and a curved yellow slide, Juliet and Starbeard kneel cradling the glowing clear hexagonal Unicorn Crystal Garden cage.",
+    "imagePosition": "66% 48%",
+    "storyIds": [
+      "unicornCrystalSlide"
+    ],
+    "established": [
+      "Primary setting and keepsake artifact of The Unicorn Crystal Garden & The Lightning-Hair Slide.",
+      "Chronicles the full crystal-growing arc from Day One amethyst solution pouring and a week-later crusty-solution hand-wash, through indoor wooden-block building ('No, that’s okay!') and Juliet’s joyful 'real moose!' daydream story, to the sunlit oak park’s static-electricity yellow slide, secret canvas bag trail mock-pout, pastel sidewalk-chalk kingdoms, park-tree prism unveiling, and golden-hour monkey bars."
+    ],
+    "backstory": [
+      "Some treasures grow in distant galaxies, while others take shape quietly on a sunny windowsill—one tiny violet facet per day—until patience, giggling science sparks, and sidewalk chalk turn an ordinary neighborhood park into a kingdom."
+    ],
+    "relationships": [
+      {
+        "name": "Juliet",
+        "detail": "Poured the crystal solution, washed soapy hands clean, told the 'real moose!' tale, charged up dandelion lightning hair down the yellow slide, showed off winding sidewalk-chalk kingdoms, unveiled the finished Crystal Unicorn, and swung across the monkey bars."
+      },
+      {
+        "name": "Starbeard",
+        "detail": "Steadied the crystal cage, cheered her indoor toy kingdom and real moose story, explained static electricity amid fingertip spark giggles, guarded the finished Crystal Unicorn inside a canvas bag until park sunlight, and swung alongside her on the monkey bars."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "unicornCrystalSlide",
+        "location": "Cover and spreads 2–12; manuscripts/unicorn-crystal-garden-and-lightning-hair-slide.md"
+      }
+    ],
+    "notes": [
+      "Keep all indoor home rooms, park paths, chalk drawings, and playground equipment joyful, warm, and storybook-pure—free of real-world street names, store brands, or private personal identifiers."
+    ],
+    "production": {
+      "summary": "Unite sunlit craft-room wood warmth and dreamy golden moose-tale washes with translucent amethyst, rose-quartz, and turquoise prism glow, bright playground yellow, cyan-and-gold static sparks, dusty pastel sidewalk-chalk colors, and honeyed park oak foliage.",
+      "palette": [
+        {
+          "name": "Amethyst Crystal Glow",
+          "hex": "#8D68D6",
+          "usage": "Growing crystal solution & amethyst prism spires inside the hexagonal cage"
+        },
+        {
+          "name": "Rose-Quartz Prism",
+          "hex": "#EC9EC2",
+          "usage": "Faceted pink crystal blooms & pastel chalk castle turrets"
+        },
+        {
+          "name": "Turquoise Shard",
+          "hex": "#5FD0C8",
+          "usage": "Seafoam-turquoise crystals & static-spark cyan accents"
+        },
+        {
+          "name": "Lightning-Slide Yellow",
+          "hex": "#F1C44C",
+          "usage": "Curved yellow plastic park slide & chalk kingdom roads"
+        },
+        {
+          "name": "Park Oak Canopy",
+          "hex": "#587F46",
+          "usage": "Dappled oak leaves, sunlit lawn & golden-hour park shade"
+        }
+      ],
+      "guardrails": [
+        "Keep the Unicorn Crystal Garden consistently housed inside the clear faceted hexagonal display cage across pre-growth (white pebbles + violet solution), mid-growth (frosty sprouts), and finished prism unveiling (amethyst, rose, and turquoise crystals around the snowy-white porcelain unicorn).",
+        "Keep all chalk artwork textured like real dusty pastel sidewalk chalk on warm concrete without gibberish words or commercial signage."
+      ],
+      "sheets": [
+        {
+          "stage": "Pencil Sheet",
+          "title": "Crystal Garden Cage, Lightning-Hair Slide & Chalk Park Study",
+          "src": "assets/studio/unicorn-crystal-garden/crystal-garden-study.png",
+          "alt": "Four-panel studio sheet showing the pre-growth Unicorn Crystal Garden kit, finished blooming Crystal Unicorn inside its clear hexagonal cage, Juliet’s static-hair slide physics, and chalk-kingdom park path to the monkey bars.",
+          "caption": "Four-panel Studio Art Bible prop and landmark sheet aligning hexagonal cage proportions, crystal palette, static-hair curls, and park chalk layout."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Cover Tableau — Crystal Unicorn Under the Park Oaks",
+          "src": "assets/unicorn-crystal-garden-and-lightning-hair-slide/cover.png",
+          "alt": "Starbeard and Juliet kneel beside pastel chalk stars holding the glowing hexagonal Unicorn Crystal Garden cage with the yellow slide in sunny distance.",
+          "caption": "Master cover plate balancing shaded oak-path text space on the left with Starbeard, Juliet, and the prism crystal cage on the right."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Lightning-Hair Slide Static Halo",
+          "src": "assets/unicorn-crystal-garden-and-lightning-hair-slide/page-07-lightning-hair-slide.png",
+          "alt": "Juliet pops off the bottom of the curved yellow slide in mid-giggle with her wavy curls floating outward in static sparks beside laughing Starbeard.",
+          "caption": "Action reference for Juliet’s dandelion static-hair halo, cyan-and-gold sparks, and curved yellow playground slide geometry."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Winding Sidewalk-Chalk Kingdoms",
+          "src": "assets/unicorn-crystal-garden-and-lightning-hair-slide/page-10-chalk-kingdoms.png",
+          "alt": "Juliet points happily at pastel sidewalk-chalk castles, yellow road, rainbows, stars, and a chalk unicorn while Starbeard tiptoes carrying the secret bag.",
+          "caption": "Daylight walkway study establishing authentic pastel sidewalk chalk texture on sunlit park concrete."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Prism Crystal Unicorn Unveiled",
+          "src": "assets/unicorn-crystal-garden-and-lightning-hair-slide/page-11-crystal-unicorn-unveiled.png",
+          "alt": "Juliet holds up the finished clear crystal cage glowing with amethyst, rose, and turquoise crystals beneath the park oak trees beside kneeling Starbeard.",
+          "caption": "Climactic lighting reference for rainbow prism reflections across faces, glasses, and park grass."
+        }
+      ]
+    }
+  },
+  {
+    "id": "bluebird-farm",
+    "name": "Bluebird Farm & The Secret Fairy Garden",
+    "aliases": [
+      "Bluebird Farm",
+      "The Glass Greenhouse",
+      "The Secret Fairy Garden"
+    ],
+    "kind": "place",
+    "section": "place",
+    "role": "Sunlit country ranch, rain-sheltering glass greenhouse, chicken clover pasture & whispered mossy oak fairy garden",
+    "summary": "A sprawling oak-shaded country ranch where bright bluebirds perch above the timber gate, friendly farm dog Tinkerbell bounds across clover, cheeky goats and popcorn-loving ducks share pens beside mini donkeys and gentle horses, a warm glass greenhouse sparkles with ripe strawberries, sweet honey, golden Inca berries, and a spinning disco ball, and gnarled live-oak roots conceal Juliet’s whispered Secret Fairy Garden.",
+    "appearance": "Weathered split-rail wooden fencing beneath California live oaks, a classic red wooden barn across green pasture, a luminous arched timber-and-glass greenhouse with raised strawberry beds, potted tangerines, crinkly papery-husked golden Inca berries, and a hanging silver disco ball; a broad oak tire swing beside a rustic child-sized wooden farmers-market playhouse; and gnarled mossy oak roots studded with tiny arched wooden fairy doors, spotted red toadstools, smooth river-pebble paths, shimmering gems, and glowing white pearls.",
+    "image": "assets/bluebird-farm-tinkerbell-and-the-fairy-garden/cover.png",
+    "imageAlt": "On a sun-dappled oak path at Bluebird Farm overlooking the glass greenhouse, red barn, and mossy oak fairy-garden door, Starbeard and Juliet kneel beside Tinkerbell among chickens, a spotted goat, a paddling duck, bluebirds, and twinkling fairy gems.",
+    "imagePosition": "66% 50%",
+    "storyIds": [
+      "bluebirdFarmFairyGarden"
+    ],
+    "established": [
+      "Primary setting of Bluebird Farm, Tinkerbell & The Secret Fairy Garden, weaving four golden ranch visits with Starbeard and Juliet into one bright storybook day.",
+      "Encompasses the bluebird-topped wooden ranch gate, barnyard goat-and-duck pens with Blondie the bunny, donkey and gentle horse pastures, the rain-sheltering glass greenhouse with strawberries, honeycombs, golden Inca berries, and hanging disco ball, the oak tire swing and farmers-market playhouse lizard shop, and Juliet’s whispered Secret Fairy Garden beneath gnarled mossy oak roots."
+    ],
+    "backstory": [
+      "Tucked under coastal oaks that catch both Pacific rainclouds and honey-gold afternoon sun, Bluebird Farm hides a miniature world beneath almost every leaf—from papery Inca berry lanterns inside the glasshouse to tiny wooden fairy doors waiting for quiet explorers."
+    ],
+    "relationships": [
+      {
+        "name": "Juliet",
+        "detail": "Chased speckled chickens shouting 'I love chickens!', hung a leaf ornament in the rainy greenhouse, spun the greenhouse disco ball, dug up the Popcorn Pirate’s booty, and gave Starbeard a whispered tour of the Secret Fairy Garden."
+      },
+      {
+        "name": "Starbeard",
+        "detail": "Lost a shoelace to a cheeky goat, kept horse-paddock safety gentle, lifted Juliet high to spin the disco ball, tossed decoy popcorn during the pirate treasure dig, and played Rock-Paper-Scissors at the Fairy Gem Cashier stump."
+      },
+      {
+        "name": "Tinkerbell",
+        "detail": "Welcomes guests at the bluebird ranch gate with ear-protecting scratches, bounds around the oak tire swing, and sniffs for glowing gems across the Fairy Garden stump."
+      }
+    ],
+    "sources": [
+      {
+        "storyId": "bluebirdFarmFairyGarden",
+        "location": "Cover and spreads 2–12; manuscripts/bluebird-farm-tinkerbell-and-the-fairy-garden.md"
+      }
+    ],
+    "notes": [
+      "Keep Bluebird Farm, its pastures, glass greenhouse, playhouse, and Secret Fairy Garden 100% joyful, timeless, and storybook-pure—strictly free of real street addresses or private real-world identifiers."
+    ],
+    "production": {
+      "summary": "Unite sunlit California live-oak greens, split-rail timber warmth, and barn crimson with luminous rain-streaked greenhouse glass, bright red strawberries, glowing golden-orange Inca berries, mossy oak-root fairy doors, and honey-and-rose ranch twilight.",
+      "palette": [
+        {
+          "name": "Bluebird Sky Cobalt",
+          "hex": "#3B7BC4",
+          "usage": "Fluttering ranch bluebirds, fairy gems & clear afternoon skies"
+        },
+        {
+          "name": "Inca Berry Lantern Gold",
+          "hex": "#EE9B36",
+          "usage": "Ripe golden Inca berries inside papery lantern husks & sunset glow"
+        },
+        {
+          "name": "Strawberry Harvest Red",
+          "hex": "#C93B3B",
+          "usage": "Ripe greenhouse strawberries, classic ranch barn & Juliet’s cape"
+        },
+        {
+          "name": "Fairy Garden Moss",
+          "hex": "#5C8A4B",
+          "usage": "Oak-root moss cushions, clover pastures & greenhouse foliage"
+        },
+        {
+          "name": "Ranch Timber Warmth",
+          "hex": "#8B6341",
+          "usage": "Split-rail gates, greenhouse rafters, playhouse & tiny fairy doors"
+        }
+      ],
+      "guardrails": [
+        "Match the 4-panel landmark sheet across ranch spreads: bluebird timber gate & red barn, arched timber-and-glass greenhouse with hanging silver disco ball and golden Inca berries, oak tire swing beside the shuttered wooden playhouse, and gnarled mossy oak roots with arched wooden fairy doors, toadstools, river pebbles, gems, and pearls."
+      ],
+      "sheets": [
+        {
+          "stage": "Pencil Sheet",
+          "title": "Bluebird Farm, Glass Greenhouse, Tire Swing & Secret Fairy Garden Study",
+          "src": "assets/studio/bluebird-farm/landmark-study.png",
+          "alt": "Four-panel watercolor-and-ink studio sheet showing the Bluebird Farm gate and red barn, glass greenhouse with strawberries, golden Inca berries, and disco ball, oak tire swing and playhouse, and gnarled mossy oak-root Secret Fairy Garden.",
+          "caption": "Four-panel architectural and nature study uniting Bluebird Farm’s ranch gate, greenhouse, tire-swing playhouse, and Secret Fairy Garden."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Rainstorm Shelter Inside the Glass Greenhouse",
+          "src": "assets/bluebird-farm-tinkerbell-and-the-fairy-garden/page-05-rainy-greenhouse.png",
+          "alt": "Raindrops streak across the glass greenhouse roof while Juliet hangs a pierced green leaf ornament on a potted tangerine branch beside strawberries, a sleeping tabby cat, and Starbeard.",
+          "caption": "Interior glasshouse lighting plate showing external silver rain contrasted with warm dry strawberry beds and tangerine trees."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Golden Inca Berries, Honeycomb & Disco Ball Lift",
+          "src": "assets/bluebird-farm-tinkerbell-and-the-fairy-garden/page-06-inca-berries-disco.png",
+          "alt": "Starbeard lifts Juliet high inside the greenhouse to spin the silver disco ball beside golden Inca berries in papery husks, strawberries, and golden honeycomb.",
+          "caption": "Greenhouse treasure plate detailing papery Inca berry husks, dripping honeycomb frame, and overhead disco ball sparkles."
+        },
+        {
+          "stage": "Book Reference Plate",
+          "title": "Whispered Grand Tour of the Secret Fairy Garden",
+          "src": "assets/bluebird-farm-tinkerbell-and-the-fairy-garden/page-10-secret-fairy-garden.png",
+          "alt": "Juliet holds one finger to her lips saying shhh while showing kneeling Starbeard miniature arched wooden fairy doors, toadstools, river pebbles, gems, and pearls.",
+          "caption": "Fairy Garden scale and lighting plate showing mossy oak roots, arched wooden doors, pearls, and jewel-toned gems."
+        }
+      ]
+    }
   }
 ]

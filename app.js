@@ -69,6 +69,65 @@ const BOOKS = {
     starbeardPirateTreasure: {
         title: 'Starbeard’s Buried Pirate Treasure',
         templateId: 'book-starbeard-pirate-treasure-template'
+    },
+    bodhiMandaCosmos: {
+        title: 'Starlight, Hail & Rainbows at Bodhi Manda Zen Center',
+        templateId: 'book-bodhi-manda-cosmos-template'
+    },
+    washingtonTrainsForJuliet: {
+        title: 'Voices for Juliet & Otto’s Great Washington Train Adventure',
+        templateId: 'book-washington-trains-for-juliet-template'
+    },
+    ottoCosmicMudra: {
+        title: 'Otto and the Cosmic Mudra',
+        templateId: 'book-otto-cosmic-mudra-template'
+    },
+    herbieJoinsTheCrew: {
+        title: 'The Day Herbie Joined the Crew',
+        templateId: 'book-herbie-joins-the-crew-template'
+    },
+    southwestPeaceSign: {
+        title: 'Southwest Wonders: Alien Jerky, Desert Blimps & The Stone Peace Sign',
+        templateId: 'book-southwest-peace-sign-template'
+    },
+    redwoodSteamAndWhales: {
+        title: 'Redwood Steam Trains, Rail Bikes & The Singing Whales',
+        templateId: 'book-redwood-steam-and-whales-template'
+    },
+    greatEastCoastVoyage: {
+        title: 'The Great East Coast Voyage: Mountain Cabins, Maple Valleys & Big-Apple Wonders',
+        templateId: 'book-great-east-coast-voyage-template'
+    },
+    galvestonThirtyEscalators: {
+        title: 'Galveston Island: Rainforest Thunder & Thirty Escalator Rides',
+        templateId: 'book-galveston-thirty-escalators-template'
+    },
+    whiteDragonsAndLabyrinth: {
+        title: 'The White Dragons of the Blossom Temple & The River Stone Labyrinth',
+        templateId: 'book-white-dragons-labyrinth-template'
+    },
+    goslingsSleptBesideUs: {
+        title: 'The Day the Goslings Slept Beside Us',
+        templateId: 'book-goslings-slept-beside-us-template',
+        musicSrc: './assets/the-day-the-goslings-slept-beside-us/the-day-the-goslings-slept-beside-us.mp3',
+        musicTitle: 'The Day the Goslings Slept Beside Us',
+        musicVolume: 0.45
+    },
+    julietSavesTheSeagull: {
+        title: 'Juliet Saves the Seagull & The Harbor Master’s Helicopter Umbrellas',
+        templateId: 'book-juliet-saves-seagull-template'
+    },
+    bluebirdFarmFairyGarden: {
+        title: 'Bluebird Farm, Tinkerbell & The Secret Fairy Garden',
+        templateId: 'book-bluebird-farm-template'
+    },
+    unicornCrystalSlide: {
+        title: 'The Unicorn Crystal Garden & The Lightning-Hair Slide',
+        templateId: 'book-unicorn-crystal-slide-template'
+    },
+    littleMycologistStarWalk: {
+        title: 'The Little Mycologist, The Ocean Vortex & The Star Walk',
+        templateId: 'book-little-mycologist-star-walk-template'
     }
 };
 
@@ -106,12 +165,16 @@ const COPY_EDGE_GAP = 12;
 const COPY_CONTROL_GAP = 8;
 
 const BACKGROUND_MUSIC_VOLUME = 0.005;
+const DEFAULT_BACKGROUND_MUSIC_SRC = backgroundMusic.getAttribute('src')
+    || './assets/the-little-library-between-stars.mp3';
 const VOICE_STORAGE_KEY = 'juju-grand-adventures.web-speech-voice';
 const PASSAGE_BREAK_PAUSE_MS = 200;
 
 let pages = [];
 let currentBookId = '';
 let currentPageIndex = 0;
+let activeMusicSrc = DEFAULT_BACKGROUND_MUSIC_SRC;
+let activeMusicTitle = '';
 let scrollFrame = 0;
 let narrationActive = false;
 let narrationReady = false;
@@ -130,34 +193,74 @@ function moveMusicButton(targetSlot) {
     }
 }
 
+function applyBookMusicTrack(book) {
+    const targetSrc = book?.musicSrc || DEFAULT_BACKGROUND_MUSIC_SRC;
+    const targetVolume = typeof book?.musicVolume === 'number'
+        ? book.musicVolume
+        : BACKGROUND_MUSIC_VOLUME;
+    const targetTitle = book?.musicTitle || '';
+    const wasPlaying = !backgroundMusic.paused;
+
+    activeMusicTitle = targetTitle;
+    backgroundMusic.volume = targetVolume;
+
+    if (activeMusicSrc !== targetSrc) {
+        backgroundMusic.pause();
+        backgroundMusic.src = targetSrc;
+        backgroundMusic.currentTime = 0;
+        backgroundMusic.load();
+        activeMusicSrc = targetSrc;
+
+        if (wasPlaying) {
+            backgroundMusic.play().catch(function handleTrackSwapError(error) {
+                handleBackgroundMusicError();
+                reportApplicationError(error);
+            });
+        }
+    }
+
+    updateMusicButton();
+}
+
 function updateMusicButton() {
     const isPlaying = !backgroundMusic.paused;
+    const isBookSong = Boolean(activeMusicTitle);
 
     musicButton.setAttribute(
         'aria-label',
-        isPlaying ? 'Pause background music' : 'Play background music'
+        isBookSong
+            ? (isPlaying ? 'Pause song: ' : 'Play song: ') + activeMusicTitle
+            : (isPlaying ? 'Pause background music' : 'Play background music')
     );
     musicButton.setAttribute('aria-pressed', isPlaying ? 'true' : 'false');
-    musicButtonLabel.textContent = isPlaying ? 'Pause music' : 'Play music';
+    musicButtonLabel.textContent = isBookSong
+        ? (isPlaying ? 'Pause song' : 'Play song')
+        : (isPlaying ? 'Pause music' : 'Play music');
     musicButtonIcon.textContent = isPlaying ? '❚❚' : '♪';
 }
 
 function handleBackgroundMusicPlay() {
     musicButton.setAttribute('aria-busy', 'false');
     updateMusicButton();
-    musicStatus.textContent = 'Background music is playing softly.';
+    musicStatus.textContent = activeMusicTitle
+        ? 'Now playing: ' + activeMusicTitle + '.'
+        : 'Background music is playing softly.';
 }
 
 function handleBackgroundMusicPause() {
     musicButton.setAttribute('aria-busy', 'false');
     updateMusicButton();
-    musicStatus.textContent = 'Background music is paused.';
+    musicStatus.textContent = activeMusicTitle
+        ? activeMusicTitle + ' is paused.'
+        : 'Background music is paused.';
 }
 
 function handleBackgroundMusicError() {
     musicButton.setAttribute('aria-busy', 'false');
     updateMusicButton();
-    musicStatus.textContent = 'Background music could not start. Please try again.';
+    musicStatus.textContent = activeMusicTitle
+        ? 'The book song could not start. Please try again.'
+        : 'Background music could not start. Please try again.';
 }
 
 async function handleMusicButtonClick() {
@@ -167,7 +270,9 @@ async function handleMusicButtonClick() {
     }
 
     musicButton.setAttribute('aria-busy', 'true');
-    musicStatus.textContent = 'Starting background music.';
+    musicStatus.textContent = activeMusicTitle
+        ? 'Starting ' + activeMusicTitle + '.'
+        : 'Starting background music.';
 
     try {
         await backgroundMusic.play();
@@ -821,6 +926,7 @@ function openBookById(bookId, sourceButton) {
         window.history.pushState(null, '', '#book/' + bookId);
     }
     moveMusicButton(readerMusicSlot);
+    applyBookMusicTrack(book);
     stopNarration();
     lastOpenButton = sourceButton || lastOpenButton;
     currentBookId = bookId;
@@ -1035,6 +1141,7 @@ function returnToLibrary(updateLocation = true) {
     cancelCopyDrag();
     cancelPageSwipe();
     moveMusicButton(libraryMusicSlot);
+    applyBookMusicTrack(null);
     readerView.hidden = true;
     libraryView.hidden = false;
     pageBody.classList.remove('is-reading');
@@ -1089,6 +1196,10 @@ function handleStoryActionClick(event) {
 
     if (control.dataset.storyAction === 'again') {
         goToPage(0);
+    }
+
+    if (control.dataset.storyAction === 'play-song') {
+        handleMusicButtonClick();
     }
 }
 

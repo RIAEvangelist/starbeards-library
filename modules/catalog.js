@@ -44,6 +44,48 @@ export const BOOKS = {
     },
     starbeardPirateTreasure: {
         title: 'Starbeard’s Buried Pirate Treasure'
+    },
+    bodhiMandaCosmos: {
+        title: 'Starlight, Hail & Rainbows at Bodhi Manda Zen Center'
+    },
+    washingtonTrainsForJuliet: {
+        title: 'Voices for Juliet & Otto’s Great Washington Train Adventure'
+    },
+    ottoCosmicMudra: {
+        title: 'Otto and the Cosmic Mudra'
+    },
+    herbieJoinsTheCrew: {
+        title: 'The Day Herbie Joined the Crew'
+    },
+    southwestPeaceSign: {
+        title: 'Southwest Wonders: Alien Jerky, Desert Blimps & The Stone Peace Sign'
+    },
+    redwoodSteamAndWhales: {
+        title: 'Redwood Steam Trains, Rail Bikes & The Singing Whales'
+    },
+    greatEastCoastVoyage: {
+        title: 'The Great East Coast Voyage: Mountain Cabins, Maple Valleys & Big-Apple Wonders'
+    },
+    galvestonThirtyEscalators: {
+        title: 'Galveston Island: Rainforest Thunder & Thirty Escalator Rides'
+    },
+    whiteDragonsAndLabyrinth: {
+        title: 'The White Dragons of the Blossom Temple & The River Stone Labyrinth'
+    },
+    goslingsSleptBesideUs: {
+        title: 'The Day the Goslings Slept Beside Us'
+    },
+    julietSavesTheSeagull: {
+        title: 'Juliet Saves the Seagull & The Harbor Master’s Helicopter Umbrellas'
+    },
+    bluebirdFarmFairyGarden: {
+        title: 'Bluebird Farm, Tinkerbell & The Secret Fairy Garden'
+    },
+    unicornCrystalSlide: {
+        title: 'The Unicorn Crystal Garden & The Lightning-Hair Slide'
+    },
+    littleMycologistStarWalk: {
+        title: 'The Little Mycologist, The Ocean Vortex & The Star Walk'
     }
 };
 
