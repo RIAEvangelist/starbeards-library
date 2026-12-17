@@ -18,7 +18,8 @@
     "verify": "arcane verify --app juju-grand-adventures",
     "bundle": "arcane bundle --app juju-grand-adventures",
     "build": "arcane build --target browser --app juju-grand-adventures",
-    "run": "arcane run --target browser --app juju-grand-adventures"
+    "run": "arcane run --target browser --app juju-grand-adventures",
+    "test": "node --test test/*.test.mjs"
   },
   "dependencies": {
     "arcane-os": "latest"
