@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="rgb(6, 14, 43)">
+    <meta name="description" content="Read all 10 illustrated comic books from Starbeard’s Library and Admiral Pigeon’s Chronicles in an interactive page-flip comic reader.">
+    <title>Comic Book Library &amp; Reader | Starbeard’s Library</title>
+    <link rel="icon" href="./assets/cover.png" type="image/png">
+    <link rel="stylesheet" href="./node_modules/arcane-os/runtime/arcane/css/theme.css">
+    <link rel="stylesheet" href="./node_modules/arcane-os/runtime/arcane/css/primitives.css">
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="./comics.css">
+    <script type="module" src="./modules/comic-reader.js"></script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1LR8S60Q5E"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-1LR8S60Q5E', {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false,
+      page_location: window.location.origin + window.location.pathname
+    });
+  </script>
+</head>
+<body class="is-comics">
+    <main class="comics-view" id="comics-view">
+        <header class="character-bar">
+            <a class="character-library-link" href="./index.html">← <span>Library</span></a>
+            <nav class="character-bar-nav" aria-label="Starbeard’s Library navigation">
+                <a class="character-nav-pill is-current" href="./comics.html" aria-current="page">Comics</a>
+                <a class="character-nav-pill" href="./characters.html">Characters</a>
+                <a class="character-nav-pill" href="./vessels.html">Ships &amp; Vessels</a>
+                <a class="character-nav-pill" href="./plants.html">Plants &amp; Flora</a>
+                <a class="character-nav-pill" href="./places.html">Places</a>
+                <a class="character-nav-pill" href="./cosmos.html">Planets &amp; Cosmos</a>
+                <a class="character-nav-pill" href="./lore.html">Lore</a>
+                <a class="character-nav-pill" href="./art-bible.html">Art Bible</a>
+                <button class="character-theme-toggle" type="button" data-theme-toggle aria-label="Switch color theme">☀ Daylight sky</button>
+            </nav>
+        </header>
+
+        <div class="comics-scroll" id="comics-scroll">
+            <section class="comics-shelf-container" aria-labelledby="comics-hero-title">
+                <header class="lore-hero comics-hero">
+                    <p class="character-eyebrow">All 10 Complete Comic Editions · 316 Illustrated Pages</p>
+                    <h1 id="comics-hero-title" tabindex="-1">Starbeard’s Comic Shelf</h1>
+                    <p class="lore-dek">Flip through every comic adventure starring Juliet, Uni, Captain Starbeard, and Admiral Pigeon—with two-page desktop spreads, mobile swipe reading, zoom, fullscreen, and chapter jump.</p>
+                </header>
+
+                <form class="character-filters comics-filters" id="comics-filters" role="search">
+                    <label>Find a comic
+                        <input id="comics-search" type="search" placeholder="Search titles, Starbeard, Pigeon, Pluto…" autocomplete="off">
+                    </label>
+                    <label>Series
+                        <select id="comics-series-filter">
+                            <option value="">All 3 series (10 comics)</option>
+                            <option value="Juliet's Grand Adventures">Juliet's Grand Adventures</option>
+                            <option value="The Adventures of Starbeard and Uni">The Adventures of Starbeard and Uni</option>
+                            <option value="Admiral Pigeon's Chronicles">Admiral Pigeon's Chronicles</option>
+                        </select>
+                    </label>
+                    <button type="reset">Show all 10</button>
+                </form>
+
+                <p class="character-count" id="comics-count" role="status" aria-live="polite">Loading Starbeard’s Comic Shelf…</p>
+                <div class="comics-series-list" id="comics-shelf"></div>
+            </section>
+        </div>
+    </main>
+
+    <section class="comic-reader-overlay" id="comic-reader" aria-modal="true" role="dialog" aria-labelledby="comic-reader-title" hidden>
+        <header class="comic-reader-bar">
+            <div class="comic-reader-bar-left">
+                <button class="comic-btn comic-btn-back" id="comic-close-btn" type="button" aria-label="Back to comic shelf">← Shelf</button>
+                <div class="comic-reader-heading">
+                    <span class="comic-reader-series" id="comic-reader-series"></span>
+                    <h2 class="comic-reader-title" id="comic-reader-title"></h2>
+                </div>
+            </div>
+
+            <div class="comic-reader-toolbar" role="toolbar" aria-label="Comic reader controls">
+                <button class="comic-btn" id="comic-toc-btn" type="button" aria-expanded="false" aria-controls="comic-toc-drawer" title="Chapters & Pages (T)">
+                    <span aria-hidden="true">☰</span> <span class="comic-hide-xs">Chapters</span>
+                </button>
+                <button class="comic-btn" id="comic-layout-btn" type="button" title="Toggle 1-page / 2-page spread (M)">
+                    <span id="comic-layout-label">2-Page Spread</span>
+                </button>
+                <div class="comic-zoom-group" role="group" aria-label="Zoom controls">
+                    <button class="comic-btn comic-btn-icon" id="comic-zoom-out" type="button" aria-label="Zoom out" title="Zoom out (-)">−</button>
+                    <button class="comic-btn comic-zoom-readout" id="comic-zoom-reset" type="button" title="Reset zoom (0)">100%</button>
+                    <button class="comic-btn comic-btn-icon" id="comic-zoom-in" type="button" aria-label="Zoom in" title="Zoom in (+)">+</button>
+                </div>
+                <button class="comic-btn" id="comic-fullscreen-btn" type="button" aria-pressed="false" title="Fullscreen (F)">
+                    <span aria-hidden="true">⛶</span> <span class="comic-hide-xs">Fullscreen</span>
+                </button>
+            </div>
+        </header>
+
+        <div class="comic-stage-wrap" id="comic-stage-wrap">
+            <button class="comic-side-nav comic-side-prev" id="comic-prev-btn" type="button" aria-label="Previous page (Left arrow)">
+                <span aria-hidden="true">‹</span>
+            </button>
+
+            <div class="comic-stage" id="comic-stage" tabindex="0" aria-label="Comic book pages. Use arrow keys or swipe to turn pages.">
+                <div class="comic-book-viewport" id="comic-book-viewport">
+                    <div class="comic-book-spread" id="comic-book-spread"></div>
+                </div>
+            </div>
+
+            <button class="comic-side-nav comic-side-next" id="comic-next-btn" type="button" aria-label="Next page (Right arrow)">
+                <span aria-hidden="true">›</span>
+            </button>
+
+            <aside class="comic-toc-drawer" id="comic-toc-drawer" aria-label="Chapters and page jump" hidden>
+                <div class="comic-toc-header">
+                    <h3>Chapters &amp; Pages</h3>
+                    <button class="comic-btn comic-btn-icon" id="comic-toc-close" type="button" aria-label="Close chapters drawer">✕</button>
+                </div>
+                <div class="comic-toc-tabs" role="tablist">
+                    <button class="comic-toc-tab is-active" id="tab-chapters" type="button" role="tab" aria-selected="true" data-toc-tab="chapters">Chapters</button>
+                    <button class="comic-toc-tab" id="tab-pages" type="button" role="tab" aria-selected="false" data-toc-tab="pages">All Pages</button>
+                </div>
+                <div class="comic-toc-body" id="comic-toc-body"></div>
+            </aside>
+        </div>
+
+        <footer class="comic-scrubber-bar">
+            <div class="comic-scrubber-meta">
+                <span class="comic-page-readout" id="comic-page-readout" role="status" aria-live="polite">Page 1 of 1</span>
+                <span class="comic-chapter-badge" id="comic-chapter-badge"></span>
+            </div>
+            <div class="comic-scrubber-track">
+                <label class="visually-hidden" for="comic-scrubber">Jump to page</label>
+                <input id="comic-scrubber" type="range" min="1" max="1" value="1" step="1">
+            </div>
+            <div class="comic-issue-nav">
+                <button class="comic-btn comic-btn-sm" id="comic-prev-issue-btn" type="button">← Prev Issue</button>
+                <button class="comic-btn comic-btn-sm comic-btn-primary" id="comic-next-issue-btn" type="button">Next Issue →</button>
+            </div>
+        </footer>
+    </section>
+
+    <p class="site-copyright"><small>© 2021</small></p>
+</body>
+</html>

@@ -3372,6 +3372,34 @@ body.is-lore .site-copyright {
     color: rgba(17, 28, 66, 0.68);
 }
 
+.shelf-card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    align-items: center;
+}
+
+.shelf-comic-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.56rem 0.95rem;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 211, 107, 0.45);
+    background: rgba(255, 211, 107, 0.12);
+    color: var(--gold-bright);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 700;
+    transition: background 150ms ease, border-color 150ms ease, transform 140ms ease;
+}
+
+.shelf-comic-link:hover {
+    background: rgba(255, 211, 107, 0.24);
+    border-color: rgba(255, 211, 107, 0.78);
+    transform: translateY(-1px);
+}
+
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;
