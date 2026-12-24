@@ -365,6 +365,8 @@ body.is-comic-reading {
 }
 
 .comic-book-viewport {
+    display: grid;
+    place-items: center;
     margin: auto;
     perspective: 2400px;
     transform-origin: center center;
@@ -372,6 +374,8 @@ body.is-comic-reading {
 }
 
 .comic-book-spread {
+    grid-area: 1 / 1;
+    position: relative;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -381,7 +385,7 @@ body.is-comic-reading {
     box-shadow:
         0 26px 64px rgba(0, 0, 0, 0.68),
         0 0 0 1px rgba(255, 255, 255, 0.14);
-    background: rgb(14, 18, 32);
+    background: rgb(18, 24, 48);
     overflow: hidden;
 }
 
@@ -390,7 +394,7 @@ body.is-comic-reading {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: rgb(16, 20, 36);
+    background: rgb(18, 24, 48);
     cursor: pointer;
     user-select: none;
 }
@@ -441,44 +445,91 @@ body.is-comic-reading {
     width: min(620px, 44vw);
 }
 
-/* Tactile Page-Flip Animations */
-.comic-book-spread.flip-next {
-    animation: comicFlipNext 320ms cubic-bezier(0.22, 0.68, 0.36, 1) forwards;
-    transform-origin: center center;
+/* Double-Buffered Smooth Page-Flip Transitions (Zero Black Flash) */
+.comic-book-spread.is-outgoing {
+    z-index: 1;
+    pointer-events: none;
 }
 
-.comic-book-spread.flip-prev {
-    animation: comicFlipPrev 320ms cubic-bezier(0.22, 0.68, 0.36, 1) forwards;
-    transform-origin: center center;
+.comic-book-spread.is-outgoing.is-exiting-solid {
+    box-shadow: none;
+}
+
+.comic-book-spread.is-outgoing.is-exiting-fade {
+    animation: comicSpreadFadeOut 240ms cubic-bezier(0.45, 0, 1, 1) forwards;
+    will-change: opacity;
+}
+
+.comic-book-spread.is-current {
+    z-index: 2;
+}
+
+.comic-book-spread.is-current.is-entering {
+    will-change: opacity, transform;
+}
+
+.comic-book-spread.is-current.flip-next {
+    animation: comicFlipNext 240ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.comic-book-spread.is-current.flip-prev {
+    animation: comicFlipPrev 240ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.comic-book-spread.is-current.flip-fade {
+    animation: comicFlipFade 200ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
 @keyframes comicFlipNext {
     0% {
-        transform: rotateY(14deg) scale(0.985);
-        filter: brightness(0.88);
-    }
-    55% {
-        transform: rotateY(-4deg) scale(1.005);
-        filter: brightness(1.04);
+        opacity: 0;
+        transform: translate3d(12px, 0, 0) scale(0.994);
     }
     100% {
-        transform: rotateY(0deg) scale(1);
-        filter: brightness(1);
+        opacity: 1;
+        transform: translate3d(0, 0, 0) scale(1);
     }
 }
 
 @keyframes comicFlipPrev {
     0% {
-        transform: rotateY(-14deg) scale(0.985);
-        filter: brightness(0.88);
-    }
-    55% {
-        transform: rotateY(4deg) scale(1.005);
-        filter: brightness(1.04);
+        opacity: 0;
+        transform: translate3d(-12px, 0, 0) scale(0.994);
     }
     100% {
-        transform: rotateY(0deg) scale(1);
-        filter: brightness(1);
+        opacity: 1;
+        transform: translate3d(0, 0, 0) scale(1);
+    }
+}
+
+@keyframes comicFlipFade {
+    0% {
+        opacity: 0;
+        transform: scale(0.996);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes comicSpreadFadeOut {
+    0% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .comic-book-viewport,
+    .comic-book-spread.is-outgoing.is-exiting-fade,
+    .comic-book-spread.is-current.flip-next,
+    .comic-book-spread.is-current.flip-prev,
+    .comic-book-spread.is-current.flip-fade {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
     }
 }
 

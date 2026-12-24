@@ -3,6 +3,8 @@ import { initColorSchemeToggle } from './theme.js';
 const STORAGE_KEY = 'starbeard-comic-progress.v1';
 const ZOOM_LEVELS = [1, 1.35, 1.75, 2.25];
 const DESKTOP_BREAKPOINT = 900;
+const DECODED_CACHE_LIMIT = 48;
+const TRANSITION_CLEANUP_MS = 280;
 
 initColorSchemeToggle();
 
@@ -16,7 +18,12 @@ const state = {
     tocTab: 'chapters',
     tocOpen: false,
     progressMap: loadProgress(),
-    preloadedUrls: new Set(),
+    decodedCache: new Map(),
+    renderToken: 0,
+    transitionToken: 0,
+    transitionTimer: null,
+    lastRenderedKey: null,
+    lastRenderedLayout: null,
     lastFocusedTrigger: null,
 };
 
@@ -134,18 +141,71 @@ function getCurrentChapter(comic, pageNum) {
     return current || { title: 'Title & Contents', page: pageNum };
 }
 
-function preloadPages(comic, centerPage) {
-    const pages = comic.pages || [];
-    for (let offset = -1; offset <= 3; offset += 1) {
-        const idx = centerPage - 1 + offset;
-        if (idx >= 0 && idx < pages.length) {
-            const url = pages[idx];
-            if (!state.preloadedUrls.has(url)) {
-                state.preloadedUrls.add(url);
-                const img = new Image();
-                img.decoding = 'async';
-                img.src = url;
+function touchDecodedCache(url, promise) {
+    if (state.decodedCache.has(url)) {
+        state.decodedCache.delete(url);
+    }
+    state.decodedCache.set(url, promise);
+    while (state.decodedCache.size > DECODED_CACHE_LIMIT) {
+        const oldestKey = state.decodedCache.keys().next().value;
+        state.decodedCache.delete(oldestKey);
+    }
+}
+
+function waitForImageReady(img) {
+    return new Promise((resolve) => {
+        let settled = false;
+        const done = async () => {
+            if (settled) return;
+            settled = true;
+            try {
+                if (img.naturalWidth > 0 && typeof img.decode === 'function') {
+                    await img.decode();
+                }
+            } catch {
+                // Ignore decode rejections on aborted/unsupported frames; naturalWidth check still protects.
             }
+            resolve(img);
+        };
+        if (img.complete) {
+            done();
+            return;
+        }
+        img.addEventListener('load', done, { once: true });
+        img.addEventListener('error', done, { once: true });
+    });
+}
+
+function ensureImageDecoded(url) {
+    if (!url) return Promise.resolve(null);
+    if (state.decodedCache.has(url)) {
+        const existing = state.decodedCache.get(url);
+        touchDecodedCache(url, existing);
+        return existing;
+    }
+    const img = new Image();
+    img.decoding = 'async';
+    img.src = url;
+    const readyPromise = waitForImageReady(img);
+    touchDecodedCache(url, readyPromise);
+    return readyPromise;
+}
+
+function preloadPages(comic, shownPages) {
+    const pages = comic.pages || [];
+    if (!pages.length || !shownPages.length) return;
+    const firstPage = shownPages[0];
+    const lastPage = shownPages[shownPages.length - 1];
+    // Preload +/- 2 spreads (up to 4 pages ahead and 4 pages behind) in priority order.
+    const priorityOffsets = [1, 2, -1, -2, 3, 4, -3, -4];
+    const queued = new Set();
+
+    for (const offset of priorityOffsets) {
+        const pageNum = offset > 0 ? lastPage + offset : firstPage + offset;
+        const idx = pageNum - 1;
+        if (idx >= 0 && idx < pages.length && !queued.has(idx)) {
+            queued.add(idx);
+            ensureImageDecoded(pages[idx]);
         }
     }
 }
@@ -275,6 +335,15 @@ function renderShelf() {
                 const startPage = savedPage && savedPage >= 1 && savedPage <= comic.pageCount ? savedPage : 1;
                 openComic(comic.slug, startPage);
             };
+            const warmFirstSpread = () => {
+                const startPage = savedPage && savedPage >= 1 && savedPage <= comic.pageCount ? savedPage : 1;
+                const spread = getSpreadPages(comic, startPage, getEffectiveLayout());
+                for (const p of spread) {
+                    ensureImageDecoded(comic.pages[p - 1]);
+                }
+            };
+            coverBtn.addEventListener('pointerenter', warmFirstSpread, { passive: true });
+            openBtn.addEventListener('pointerenter', warmFirstSpread, { passive: true });
             coverBtn.addEventListener('click', triggerOpen);
             openBtn.addEventListener('click', triggerOpen);
 
@@ -373,25 +442,39 @@ function applyZoom() {
     }
 }
 
-function renderSpread(flipDirection = null) {
-    const comic = state.activeComic;
-    if (!comic || !els.spread) return;
+function prefersReducedMotion() {
+    return typeof window.matchMedia === 'function'
+        && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+}
 
-    const layout = getEffectiveLayout();
-    const shown = getSpreadPages(comic, state.currentPage, layout);
-    const isDouble = shown.length === 2;
-
-    els.spread.className = 'comic-book-spread';
-    if (isDouble) els.spread.classList.add('is-double');
-    if (flipDirection === 'next') {
-        void els.spread.offsetWidth;
-        els.spread.classList.add('flip-next');
-    } else if (flipDirection === 'prev') {
-        void els.spread.offsetWidth;
-        els.spread.classList.add('flip-prev');
+function clearTransitionTimer() {
+    if (state.transitionTimer !== null) {
+        window.clearTimeout(state.transitionTimer);
+        state.transitionTimer = null;
     }
+}
 
-    els.spread.replaceChildren();
+function resetViewportSpread() {
+    clearTransitionTimer();
+    state.transitionToken += 1;
+    state.lastRenderedKey = null;
+    state.lastRenderedLayout = null;
+    if (!els.viewport) return;
+    const empty = document.createElement('div');
+    empty.className = 'comic-book-spread';
+    empty.id = 'comic-book-spread';
+    els.viewport.replaceChildren(empty);
+    els.spread = empty;
+}
+
+function buildSpreadElement(comic, shown) {
+    const isDouble = shown.length === 2;
+    const spreadEl = document.createElement('div');
+    spreadEl.className = 'comic-book-spread';
+    if (isDouble) spreadEl.classList.add('is-double');
+
+    const imgReadyPromises = [];
+
     shown.forEach((pageNum, idx) => {
         const slot = document.createElement('div');
         slot.className = 'comic-page-slot';
@@ -399,9 +482,16 @@ function renderSpread(flipDirection = null) {
             slot.classList.add(idx === 0 ? 'comic-page-left' : 'comic-page-right');
         }
         const img = document.createElement('img');
-        img.src = comic.pages[pageNum - 1];
+        img.decoding = 'sync';
+        if (comic.pageWidth && comic.pageHeight) {
+            img.width = comic.pageWidth;
+            img.height = comic.pageHeight;
+        }
         img.alt = `${comic.title} — Page ${pageNum} of ${comic.pageCount}`;
-        img.decoding = 'async';
+        const url = comic.pages[pageNum - 1];
+        const readyPromise = waitForImageReady(img);
+        img.src = url;
+        imgReadyPromises.push(readyPromise);
         slot.append(img);
 
         // Clicking left page/half goes prev, right page/half goes next (when not zoomed)
@@ -418,9 +508,96 @@ function renderSpread(flipDirection = null) {
             }
         });
 
-        els.spread.append(slot);
+        spreadEl.append(slot);
     });
 
+    return { spreadEl, imgReadyPromises };
+}
+
+function commitSpreadTransition(newSpreadEl, newSlotCount, flipDirection) {
+    if (!els.viewport) return;
+
+    clearTransitionTimer();
+    const myTransitionToken = ++state.transitionToken;
+    const reduceMotion = prefersReducedMotion();
+
+    const existingCurrent = els.viewport.querySelector('.comic-book-spread.is-current');
+    const existingOutgoing = els.viewport.querySelector('.comic-book-spread.is-outgoing');
+    const hasSettledCurrent = Boolean(
+        existingCurrent
+        && existingCurrent.childElementCount > 0
+        && !existingCurrent.classList.contains('is-entering')
+    );
+
+    if (reduceMotion) {
+        newSpreadEl.id = 'comic-book-spread';
+        newSpreadEl.classList.add('is-current');
+        els.viewport.replaceChildren(newSpreadEl);
+        els.spread = newSpreadEl;
+        return;
+    }
+
+    let outgoingEl = null;
+    if (hasSettledCurrent) {
+        // Keep the settled visible spread underneath while the decoded incoming spread transitions on top.
+        if (existingOutgoing) existingOutgoing.remove();
+        outgoingEl = existingCurrent;
+        outgoingEl.removeAttribute('id');
+        outgoingEl.classList.remove('is-current', 'is-entering', 'flip-next', 'flip-prev', 'flip-fade');
+        outgoingEl.classList.add('is-outgoing');
+    } else if (existingOutgoing && existingOutgoing.childElementCount > 0) {
+        // Rapid mid-transition flip: keep the already-opaque outgoing base underneath and replace only the unfinished incoming layer.
+        if (existingCurrent) existingCurrent.remove();
+        outgoingEl = existingOutgoing;
+        outgoingEl.classList.remove('is-exiting-solid', 'is-exiting-fade');
+    } else if (existingCurrent && existingCurrent.childElementCount > 0) {
+        // Edge case: initial entrance interrupted before settling.
+        outgoingEl = existingCurrent;
+        outgoingEl.removeAttribute('id');
+        outgoingEl.classList.remove('is-current', 'is-entering', 'flip-next', 'flip-prev', 'flip-fade');
+        outgoingEl.classList.add('is-outgoing');
+    } else {
+        // Empty initial placeholder (#comic-book-spread): remove it cleanly before revealing first decoded spread.
+        els.viewport.replaceChildren();
+    }
+
+    if (outgoingEl) {
+        const outgoingSlots = outgoingEl.querySelectorAll('.comic-page-slot').length;
+        outgoingEl.classList.add(outgoingSlots > newSlotCount ? 'is-exiting-fade' : 'is-exiting-solid');
+    }
+
+    newSpreadEl.id = 'comic-book-spread';
+    newSpreadEl.classList.add('is-current', 'is-entering');
+    if (flipDirection === 'next') {
+        newSpreadEl.classList.add('flip-next');
+    } else if (flipDirection === 'prev') {
+        newSpreadEl.classList.add('flip-prev');
+    } else {
+        newSpreadEl.classList.add('flip-fade');
+    }
+
+    els.viewport.append(newSpreadEl);
+    els.spread = newSpreadEl;
+
+    const finalize = () => {
+        if (state.transitionToken !== myTransitionToken) return;
+        clearTransitionTimer();
+        newSpreadEl.classList.remove('is-entering', 'flip-next', 'flip-prev', 'flip-fade');
+        for (const oldEl of els.viewport.querySelectorAll('.comic-book-spread.is-outgoing')) {
+            oldEl.remove();
+        }
+    };
+
+    newSpreadEl.addEventListener('animationend', (event) => {
+        if (event.target === newSpreadEl) {
+            finalize();
+        }
+    }, { once: true });
+
+    state.transitionTimer = window.setTimeout(finalize, TRANSITION_CLEANUP_MS);
+}
+
+function updateReaderChrome(comic, shown, layout) {
     if (els.layoutLabel) {
         els.layoutLabel.textContent = layout === 'double' ? '2-Page Spread' : '1-Page View';
     }
@@ -456,10 +633,46 @@ function renderSpread(flipDirection = null) {
 
     saveProgress(comic.slug, shown[0]);
     syncUrlQuery(comic.slug, shown[0]);
-    preloadPages(comic, shown[shown.length - 1]);
+    preloadPages(comic, shown);
     if (state.tocOpen) {
         renderTocBody();
     }
+}
+
+async function renderSpread(flipDirection = null) {
+    const comic = state.activeComic;
+    if (!comic || !els.viewport) return;
+
+    const layout = getEffectiveLayout();
+    const shown = getSpreadPages(comic, state.currentPage, layout);
+    const renderKey = `${comic.slug}:${shown.join(',')}:${layout}`;
+
+    updateReaderChrome(comic, shown, layout);
+
+    if (
+        renderKey === state.lastRenderedKey
+        && els.spread
+        && els.spread.childElementCount > 0
+    ) {
+        return;
+    }
+
+    const token = ++state.renderToken;
+    const { spreadEl, imgReadyPromises } = buildSpreadElement(comic, shown);
+
+    // Ensure both cache warm-up and actual DOM <img> elements finish loading + decode() before revealing.
+    await Promise.all([
+        ...shown.map((pageNum) => ensureImageDecoded(comic.pages[pageNum - 1])),
+        ...imgReadyPromises,
+    ]);
+
+    if (token !== state.renderToken || state.activeComic !== comic) {
+        return;
+    }
+
+    state.lastRenderedKey = renderKey;
+    state.lastRenderedLayout = layout;
+    commitSpreadTransition(spreadEl, shown.length, flipDirection);
 }
 
 function goToPage(pageNum, direction = null) {
@@ -500,7 +713,7 @@ function openComic(slug, startPage = 1) {
     els.reader.hidden = false;
     document.body.classList.add('is-comic-reading');
     applyZoom();
-    renderSpread();
+    renderSpread('fade');
     els.stage?.focus({ preventScroll: true });
 }
 
@@ -509,6 +722,8 @@ function closeReader() {
     if (document.fullscreenElement) {
         document.exitFullscreen?.().catch(() => {});
     }
+    state.renderToken += 1;
+    resetViewportSpread();
     toggleToc(false);
     state.activeComic = null;
     els.reader.hidden = true;
@@ -552,7 +767,7 @@ function setupInteractions() {
     els.layoutBtn?.addEventListener('click', () => {
         const current = getEffectiveLayout();
         state.layoutOverride = current === 'double' ? 'single' : 'double';
-        renderSpread();
+        renderSpread('fade');
     });
 
     els.zoomInBtn?.addEventListener('click', () => {
@@ -602,7 +817,8 @@ function setupInteractions() {
     els.scrubber?.addEventListener('input', (event) => {
         const val = Number.parseInt(event.target.value, 10);
         if (Number.isFinite(val)) {
-            goToPage(val);
+            const dir = val > state.currentPage ? 'next' : val < state.currentPage ? 'prev' : null;
+            goToPage(val, dir);
         }
     });
 
@@ -621,17 +837,29 @@ function setupInteractions() {
     });
 
     // Touch swipe for mobile page turns (when unzoomed)
+    let touchActive = false;
     let touchStartX = 0;
     let touchStartY = 0;
     els.stage?.addEventListener('touchstart', (event) => {
         if (event.touches.length === 1) {
+            touchActive = true;
             touchStartX = event.touches[0].clientX;
             touchStartY = event.touches[0].clientY;
+        } else {
+            touchActive = false;
         }
     }, { passive: true });
 
+    els.stage?.addEventListener('touchcancel', () => {
+        touchActive = false;
+    }, { passive: true });
+
     els.stage?.addEventListener('touchend', (event) => {
-        if (ZOOM_LEVELS[state.zoomIndex] > 1 || event.changedTouches.length !== 1) return;
+        if (!touchActive || ZOOM_LEVELS[state.zoomIndex] > 1 || event.changedTouches.length !== 1) {
+            touchActive = false;
+            return;
+        }
+        touchActive = false;
         const dx = event.changedTouches[0].clientX - touchStartX;
         const dy = event.changedTouches[0].clientY - touchStartY;
         if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.4) {
@@ -670,7 +898,10 @@ function setupInteractions() {
 
     window.addEventListener('resize', () => {
         if (state.activeComic && state.layoutOverride === null) {
-            renderSpread();
+            const nextLayout = getEffectiveLayout();
+            if (nextLayout !== state.lastRenderedLayout) {
+                renderSpread('fade');
+            }
         }
     });
 
@@ -712,7 +943,7 @@ function setupInteractions() {
             case 'S':
                 event.preventDefault();
                 state.layoutOverride = getEffectiveLayout() === 'double' ? 'single' : 'double';
-                renderSpread();
+                renderSpread('fade');
                 break;
             case 't':
             case 'T':

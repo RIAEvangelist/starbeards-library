@@ -139,3 +139,20 @@ test('comics.html, comics.css, modules/comic-reader.js, and index.html links val
         assert.ok(content.includes('href="./comics.html"'), `${page} missing Comics nav link`);
     }
 });
+
+test('comic reader implements double-buffered decode-before-swap transitions without black flash', () => {
+    const readerJs = readText('modules/comic-reader.js');
+    const readerCss = readText('comics.css');
+
+    assert.match(readerJs, /img\.decode\(\)/);
+    assert.match(readerJs, /renderToken/);
+    assert.match(readerJs, /is-outgoing/);
+    assert.match(readerJs, /is-current/);
+    assert.match(readerJs, /prefers-reduced-motion:\s*reduce/);
+
+    assert.match(readerCss, /grid-area:\s*1\s*\/\s*1/);
+    assert.match(readerCss, /\.comic-book-spread\.is-outgoing/);
+    assert.match(readerCss, /\.comic-book-spread\.is-current\.flip-next/);
+    assert.match(readerCss, /@media\s*\(prefers-reduced-motion:\s*reduce\)/);
+    assert.doesNotMatch(readerCss, /filter:\s*brightness\(0\.88\)/);
+});
