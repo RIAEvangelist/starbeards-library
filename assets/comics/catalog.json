@@ -1,0 +1,1260 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-24T10:03:53Z",
+  "comicCount": 10,
+  "totalPages": 316,
+  "comics": [
+    {
+      "slug": "three-little-planets",
+      "title": "The Three Little Planets",
+      "subtitle": "Tonight's read-together adventure",
+      "series": "Juliet's Grand Adventures",
+      "seriesOrder": 1,
+      "issueLabel": "Volume One",
+      "linkedBookKey": "planets",
+      "description": "Three tiny worlds need a steady hand, a listening heart, and one very gentle bedtime crew when a magic map twinkles inside Starbeard's beard.",
+      "accent": "#ffd36b",
+      "pageCount": 16,
+      "pageWidth": 1500,
+      "pageHeight": 2250,
+      "coverThumb": "./assets/comics/three-little-planets/cover-thumb.webp",
+      "coverImage": "./assets/comics/three-little-planets/page-01.webp",
+      "pages": [
+        "./assets/comics/three-little-planets/page-01.webp",
+        "./assets/comics/three-little-planets/page-02.webp",
+        "./assets/comics/three-little-planets/page-03.webp",
+        "./assets/comics/three-little-planets/page-04.webp",
+        "./assets/comics/three-little-planets/page-05.webp",
+        "./assets/comics/three-little-planets/page-06.webp",
+        "./assets/comics/three-little-planets/page-07.webp",
+        "./assets/comics/three-little-planets/page-08.webp",
+        "./assets/comics/three-little-planets/page-09.webp",
+        "./assets/comics/three-little-planets/page-10.webp",
+        "./assets/comics/three-little-planets/page-11.webp",
+        "./assets/comics/three-little-planets/page-12.webp",
+        "./assets/comics/three-little-planets/page-13.webp",
+        "./assets/comics/three-little-planets/page-14.webp",
+        "./assets/comics/three-little-planets/page-15.webp",
+        "./assets/comics/three-little-planets/page-16.webp"
+      ],
+      "chapters": [
+        {
+          "title": "Front Cover",
+          "page": 1
+        },
+        {
+          "title": "One starry almost-bedtime…",
+          "page": 2
+        },
+        {
+          "title": "The beard-map wakes",
+          "page": 3
+        },
+        {
+          "title": "Little Planet One · Tumble-Turn",
+          "page": 4
+        },
+        {
+          "title": "Tumble-Turn",
+          "page": 5
+        },
+        {
+          "title": "The first path",
+          "page": 6
+        },
+        {
+          "title": "The first path",
+          "page": 7
+        },
+        {
+          "title": "Little Planet Two · Luma Bloom",
+          "page": 8
+        },
+        {
+          "title": "Luma Bloom",
+          "page": 9
+        },
+        {
+          "title": "Little Planet Three · Naptune",
+          "page": 10
+        },
+        {
+          "title": "Naptune",
+          "page": 11
+        },
+        {
+          "title": "The third path",
+          "page": 12
+        },
+        {
+          "title": "The third path",
+          "page": 13
+        },
+        {
+          "title": "Home again",
+          "page": 14
+        },
+        {
+          "title": "Home again",
+          "page": 15
+        },
+        {
+          "title": "Back Cover",
+          "page": 16
+        }
+      ],
+      "stats": {
+        "totalBytes": 11005540,
+        "minBytes": 531492,
+        "maxBytes": 821344,
+        "avgBytes": 687846
+      }
+    },
+    {
+      "slug": "doughnut-planet-map",
+      "title": "Starbeard & the Doughnut Planet Map",
+      "subtitle": "A marmalade-map adventure",
+      "series": "Juliet's Grand Adventures",
+      "seriesOrder": 2,
+      "issueLabel": "Volume Two",
+      "linkedBookKey": "doughnut",
+      "description": "When a golden map swirls out of Juliet's breakfast marmalade, she, Uni, and Starbeard follow it past the Sprinkle Belt to rescue a tiny golden moon.",
+      "accent": "#ff9e7d",
+      "pageCount": 16,
+      "pageWidth": 1500,
+      "pageHeight": 2250,
+      "coverThumb": "./assets/comics/doughnut-planet-map/cover-thumb.webp",
+      "coverImage": "./assets/comics/doughnut-planet-map/page-01.webp",
+      "pages": [
+        "./assets/comics/doughnut-planet-map/page-01.webp",
+        "./assets/comics/doughnut-planet-map/page-02.webp",
+        "./assets/comics/doughnut-planet-map/page-03.webp",
+        "./assets/comics/doughnut-planet-map/page-04.webp",
+        "./assets/comics/doughnut-planet-map/page-05.webp",
+        "./assets/comics/doughnut-planet-map/page-06.webp",
+        "./assets/comics/doughnut-planet-map/page-07.webp",
+        "./assets/comics/doughnut-planet-map/page-08.webp",
+        "./assets/comics/doughnut-planet-map/page-09.webp",
+        "./assets/comics/doughnut-planet-map/page-10.webp",
+        "./assets/comics/doughnut-planet-map/page-11.webp",
+        "./assets/comics/doughnut-planet-map/page-12.webp",
+        "./assets/comics/doughnut-planet-map/page-13.webp",
+        "./assets/comics/doughnut-planet-map/page-14.webp",
+        "./assets/comics/doughnut-planet-map/page-15.webp",
+        "./assets/comics/doughnut-planet-map/page-16.webp"
+      ],
+      "chapters": [
+        {
+          "title": "Cover",
+          "page": 1
+        },
+        {
+          "title": "The map in the marmalade",
+          "page": 2
+        },
+        {
+          "title": "Captain in the making",
+          "page": 4
+        },
+        {
+          "title": "The Sprinkle Belt",
+          "page": 6
+        },
+        {
+          "title": "The roundest horizon",
+          "page": 8
+        },
+        {
+          "title": "The moon in the middle",
+          "page": 10
+        },
+        {
+          "title": "One round rescue",
+          "page": 12
+        },
+        {
+          "title": "Round horizons",
+          "page": 14
+        },
+        {
+          "title": "Back cover",
+          "page": 16
+        }
+      ],
+      "stats": {
+        "totalBytes": 9838408,
+        "minBytes": 442862,
+        "maxBytes": 808476,
+        "avgBytes": 614900
+      }
+    },
+    {
+      "slug": "starwater",
+      "title": "Starbeard and the Starwater",
+      "subtitle": "A gentle treasure hunt beneath moon-sand",
+      "series": "Juliet's Grand Adventures",
+      "seriesOrder": 3,
+      "issueLabel": "Volume Three",
+      "linkedBookKey": "starwater",
+      "description": "A patient treasure hunt uncovers a glowing bottle of Starwater and a reminder that the finest treasures help us feel our best.",
+      "accent": "#8ee3ff",
+      "pageCount": 12,
+      "pageWidth": 1500,
+      "pageHeight": 2250,
+      "coverThumb": "./assets/comics/starwater/cover-thumb.webp",
+      "coverImage": "./assets/comics/starwater/page-01.webp",
+      "pages": [
+        "./assets/comics/starwater/page-01.webp",
+        "./assets/comics/starwater/page-02.webp",
+        "./assets/comics/starwater/page-03.webp",
+        "./assets/comics/starwater/page-04.webp",
+        "./assets/comics/starwater/page-05.webp",
+        "./assets/comics/starwater/page-06.webp",
+        "./assets/comics/starwater/page-07.webp",
+        "./assets/comics/starwater/page-08.webp",
+        "./assets/comics/starwater/page-09.webp",
+        "./assets/comics/starwater/page-10.webp",
+        "./assets/comics/starwater/page-11.webp",
+        "./assets/comics/starwater/page-12.webp"
+      ],
+      "chapters": [
+        {
+          "title": "Cover",
+          "page": 1
+        },
+        {
+          "title": "Prepare",
+          "page": 2
+        },
+        {
+          "title": "Search",
+          "page": 3
+        },
+        {
+          "title": "The space-spade",
+          "page": 4
+        },
+        {
+          "title": "Gentle digging",
+          "page": 5
+        },
+        {
+          "title": "The bottle",
+          "page": 6
+        },
+        {
+          "title": "Questions",
+          "page": 7
+        },
+        {
+          "title": "Starwater",
+          "page": 8
+        },
+        {
+          "title": "The first sips",
+          "page": 9
+        },
+        {
+          "title": "The last sip",
+          "page": 10
+        },
+        {
+          "title": "Carry kindness",
+          "page": 11
+        },
+        {
+          "title": "The End",
+          "page": 12
+        }
+      ],
+      "stats": {
+        "totalBytes": 8743772,
+        "minBytes": 676304,
+        "maxBytes": 787124,
+        "avgBytes": 728648
+      }
+    },
+    {
+      "slug": "moonlit-blossom-planet",
+      "title": "The Song of the Moonlit Blossom Planet",
+      "subtitle": "Book One · A Complete Comic Adventure",
+      "series": "The Adventures of Starbeard and Uni",
+      "seriesOrder": 4,
+      "issueLabel": "Starbeard & Uni · Book One",
+      "linkedBookKey": "moonlit",
+      "description": "A missing note leads the crew of The Cosmic Wanderer through a singing forest to a treasure that can only be given.",
+      "accent": "#c1b0ff",
+      "pageCount": 28,
+      "pageWidth": 1500,
+      "pageHeight": 2250,
+      "coverThumb": "./assets/comics/moonlit-blossom-planet/cover-thumb.webp",
+      "coverImage": "./assets/comics/moonlit-blossom-planet/page-01.webp",
+      "pages": [
+        "./assets/comics/moonlit-blossom-planet/page-01.webp",
+        "./assets/comics/moonlit-blossom-planet/page-02.webp",
+        "./assets/comics/moonlit-blossom-planet/page-03.webp",
+        "./assets/comics/moonlit-blossom-planet/page-04.webp",
+        "./assets/comics/moonlit-blossom-planet/page-05.webp",
+        "./assets/comics/moonlit-blossom-planet/page-06.webp",
+        "./assets/comics/moonlit-blossom-planet/page-07.webp",
+        "./assets/comics/moonlit-blossom-planet/page-08.webp",
+        "./assets/comics/moonlit-blossom-planet/page-09.webp",
+        "./assets/comics/moonlit-blossom-planet/page-10.webp",
+        "./assets/comics/moonlit-blossom-planet/page-11.webp",
+        "./assets/comics/moonlit-blossom-planet/page-12.webp",
+        "./assets/comics/moonlit-blossom-planet/page-13.webp",
+        "./assets/comics/moonlit-blossom-planet/page-14.webp",
+        "./assets/comics/moonlit-blossom-planet/page-15.webp",
+        "./assets/comics/moonlit-blossom-planet/page-16.webp",
+        "./assets/comics/moonlit-blossom-planet/page-17.webp",
+        "./assets/comics/moonlit-blossom-planet/page-18.webp",
+        "./assets/comics/moonlit-blossom-planet/page-19.webp",
+        "./assets/comics/moonlit-blossom-planet/page-20.webp",
+        "./assets/comics/moonlit-blossom-planet/page-21.webp",
+        "./assets/comics/moonlit-blossom-planet/page-22.webp",
+        "./assets/comics/moonlit-blossom-planet/page-23.webp",
+        "./assets/comics/moonlit-blossom-planet/page-24.webp",
+        "./assets/comics/moonlit-blossom-planet/page-25.webp",
+        "./assets/comics/moonlit-blossom-planet/page-26.webp",
+        "./assets/comics/moonlit-blossom-planet/page-27.webp",
+        "./assets/comics/moonlit-blossom-planet/page-28.webp"
+      ],
+      "chapters": [
+        {
+          "title": "Front Cover",
+          "page": 1
+        },
+        {
+          "title": "FAR BEYOND THE MOON",
+          "page": 2
+        },
+        {
+          "title": "ABOARD THE COSMIC WANDERER",
+          "page": 3
+        },
+        {
+          "title": "THEIR YOUNGEST EXPLORER",
+          "page": 4
+        },
+        {
+          "title": "A GOLDEN NEEDLE",
+          "page": 5
+        },
+        {
+          "title": "THE PLANET OF FLOWERS",
+          "page": 6
+        },
+        {
+          "title": "UNDER THE THREE MOONS",
+          "page": 7
+        },
+        {
+          "title": "BEHIND A GIANT BLUE BLOSSOM",
+          "page": 8
+        },
+        {
+          "title": "THE MOONLIGHT SONG",
+          "page": 9
+        },
+        {
+          "title": "INTO THE SINGING FOREST",
+          "page": 10
+        },
+        {
+          "title": "FIVE GLOWING FLOWERS",
+          "page": 11
+        },
+        {
+          "title": "THE LARGEST FLOWER",
+          "page": 12
+        },
+        {
+          "title": "DING. DING. DONG. DING.",
+          "page": 13
+        },
+        {
+          "title": "THE FIRST FLOWER",
+          "page": 14
+        },
+        {
+          "title": "A TREASURE THAT MUST BE GIVEN",
+          "page": 15
+        },
+        {
+          "title": "THREE DIFFERENT VOICES",
+          "page": 16
+        },
+        {
+          "title": "THE MOONLIGHT SONG",
+          "page": 17
+        },
+        {
+          "title": "SOFTLY · SLOWLY · QUIETLY",
+          "page": 18
+        },
+        {
+          "title": "A LULLABY",
+          "page": 19
+        },
+        {
+          "title": "BENEATH THE THREE MOONS",
+          "page": 20
+        },
+        {
+          "title": "THE GREATEST TREASURE",
+          "page": 21
+        },
+        {
+          "title": "HOME AMONG THE STARS",
+          "page": 22
+        },
+        {
+          "title": "BEYOND THE ROUND WINDOW",
+          "page": 23
+        },
+        {
+          "title": "UNDER A BLANKET OF STARS",
+          "page": 24
+        },
+        {
+          "title": "UNDER A BLANKET OF STARS",
+          "page": 25
+        },
+        {
+          "title": "The Moonlight Song",
+          "page": 26
+        },
+        {
+          "title": "The friends who found the song",
+          "page": 27
+        },
+        {
+          "title": "Back Cover",
+          "page": 28
+        }
+      ],
+      "stats": {
+        "totalBytes": 16866166,
+        "minBytes": 109990,
+        "maxBytes": 752246,
+        "avgBytes": 602363
+      }
+    },
+    {
+      "slug": "great-galactic-sock-caper",
+      "title": "The Great Galactic Sock Caper",
+      "subtitle": "One missing purple sock, one cozy mystery",
+      "series": "The Adventures of Starbeard and Uni",
+      "seriesOrder": 5,
+      "issueLabel": "Starbeard & Uni · Book Two",
+      "linkedBookKey": "sockCaper",
+      "description": "A missing purple sock turns laundry day aboard the ship into a quiet galactic mystery—and an adventure exactly big enough for today.",
+      "accent": "#b99cff",
+      "pageCount": 28,
+      "pageWidth": 1500,
+      "pageHeight": 2250,
+      "coverThumb": "./assets/comics/great-galactic-sock-caper/cover-thumb.webp",
+      "coverImage": "./assets/comics/great-galactic-sock-caper/page-01.webp",
+      "pages": [
+        "./assets/comics/great-galactic-sock-caper/page-01.webp",
+        "./assets/comics/great-galactic-sock-caper/page-02.webp",
+        "./assets/comics/great-galactic-sock-caper/page-03.webp",
+        "./assets/comics/great-galactic-sock-caper/page-04.webp",
+        "./assets/comics/great-galactic-sock-caper/page-05.webp",
+        "./assets/comics/great-galactic-sock-caper/page-06.webp",
+        "./assets/comics/great-galactic-sock-caper/page-07.webp",
+        "./assets/comics/great-galactic-sock-caper/page-08.webp",
+        "./assets/comics/great-galactic-sock-caper/page-09.webp",
+        "./assets/comics/great-galactic-sock-caper/page-10.webp",
+        "./assets/comics/great-galactic-sock-caper/page-11.webp",
+        "./assets/comics/great-galactic-sock-caper/page-12.webp",
+        "./assets/comics/great-galactic-sock-caper/page-13.webp",
+        "./assets/comics/great-galactic-sock-caper/page-14.webp",
+        "./assets/comics/great-galactic-sock-caper/page-15.webp",
+        "./assets/comics/great-galactic-sock-caper/page-16.webp",
+        "./assets/comics/great-galactic-sock-caper/page-17.webp",
+        "./assets/comics/great-galactic-sock-caper/page-18.webp",
+        "./assets/comics/great-galactic-sock-caper/page-19.webp",
+        "./assets/comics/great-galactic-sock-caper/page-20.webp",
+        "./assets/comics/great-galactic-sock-caper/page-21.webp",
+        "./assets/comics/great-galactic-sock-caper/page-22.webp",
+        "./assets/comics/great-galactic-sock-caper/page-23.webp",
+        "./assets/comics/great-galactic-sock-caper/page-24.webp",
+        "./assets/comics/great-galactic-sock-caper/page-25.webp",
+        "./assets/comics/great-galactic-sock-caper/page-26.webp",
+        "./assets/comics/great-galactic-sock-caper/page-27.webp",
+        "./assets/comics/great-galactic-sock-caper/page-28.webp"
+      ],
+      "chapters": [
+        {
+          "title": "Front cover",
+          "page": 1
+        },
+        {
+          "title": "1. Victory sneeze",
+          "page": 2
+        },
+        {
+          "title": "2. Laundry is dangerous",
+          "page": 3
+        },
+        {
+          "title": "3. One royal hoof-warmer",
+          "page": 4
+        },
+        {
+          "title": "4. Sector Nine",
+          "page": 5
+        },
+        {
+          "title": "5. A better mission name",
+          "page": 6
+        },
+        {
+          "title": "6. Every possibility",
+          "page": 7
+        },
+        {
+          "title": "7. A suspicious pillow",
+          "page": 8
+        },
+        {
+          "title": "8. The Celestial Passageway",
+          "page": 9
+        },
+        {
+          "title": "9. Teleportation regulations",
+          "page": 10
+        },
+        {
+          "title": "10. The Wormhole of Warm Underwear",
+          "page": 11
+        },
+        {
+          "title": "11. What washing machines know",
+          "page": 12
+        },
+        {
+          "title": "12. One important rule",
+          "page": 13
+        },
+        {
+          "title": "13. The wrong sock",
+          "page": 14
+        },
+        {
+          "title": "14. Admiral Pigeon",
+          "page": 15
+        },
+        {
+          "title": "15. Too enormous",
+          "page": 16
+        },
+        {
+          "title": "16. Nothing to prove",
+          "page": 17
+        },
+        {
+          "title": "17. The finest adventurers",
+          "page": 18
+        },
+        {
+          "title": "18. The hat he is not wearing",
+          "page": 19
+        },
+        {
+          "title": "19. The golden toe",
+          "page": 20
+        },
+        {
+          "title": "20. Stolen sock property",
+          "page": 21
+        },
+        {
+          "title": "21. Static Cling",
+          "page": 22
+        },
+        {
+          "title": "22. The captain’s sentence",
+          "page": 23
+        },
+        {
+          "title": "23. The whole galaxy",
+          "page": 24
+        },
+        {
+          "title": "24. Exactly big enough",
+          "page": 25
+        },
+        {
+          "title": "25. The towels",
+          "page": 26
+        },
+        {
+          "title": "26. Until the next load",
+          "page": 27
+        },
+        {
+          "title": "Back cover",
+          "page": 28
+        }
+      ],
+      "stats": {
+        "totalBytes": 20520384,
+        "minBytes": 570994,
+        "maxBytes": 867642,
+        "avgBytes": 732871
+      }
+    },
+    {
+      "slug": "pluto-luminous-labyrinth",
+      "title": "The Treasure of Pluto and the Luminous Labyrinth",
+      "subtitle": "Volume Three · A Cosmic Maze Adventure",
+      "series": "The Adventures of Starbeard and Uni",
+      "seriesOrder": 6,
+      "issueLabel": "Starbeard & Uni · Book Three",
+      "linkedBookKey": "pluto",
+      "description": "Beyond the asteroids and frozen blue ice of Pluto waits a golden maze, new friends, and a treasure an explorer carries home.",
+      "accent": "#7fd4ff",
+      "pageCount": 32,
+      "pageWidth": 1500,
+      "pageHeight": 2250,
+      "coverThumb": "./assets/comics/pluto-luminous-labyrinth/cover-thumb.webp",
+      "coverImage": "./assets/comics/pluto-luminous-labyrinth/page-01.webp",
+      "pages": [
+        "./assets/comics/pluto-luminous-labyrinth/page-01.webp",
+        "./assets/comics/pluto-luminous-labyrinth/page-02.webp",
+        "./assets/comics/pluto-luminous-labyrinth/page-03.webp",
+        "./assets/comics/pluto-luminous-labyrinth/page-04.webp",
+        "./assets/comics/pluto-luminous-labyrinth/page-05.webp",
+        "./assets/comics/pluto-luminous-labyrinth/page-06.webp",
+        "./assets/comics/pluto-luminous-labyrinth/page-07.webp",
+        "./assets/comics/pluto-luminous-labyrinth/page-08.webp",
+        "./assets/comics/pluto-luminous-labyrinth/page-09.webp",
+        "./assets/comics/pluto-luminous-labyrinth/page-10.webp",
+        "./assets/comics/pluto-luminous-labyrinth/page-11.webp",
+        "./assets/comics/pluto-luminous-labyrinth/page-12.webp",
+        "./assets/comics/pluto-luminous-labyrinth/page-13.webp",
+        "./assets/comics/pluto-luminous-labyrinth/page-14.webp",
+        "./assets/comics/pluto-luminous-labyrinth/page-15.webp",
+        "./assets/comics/pluto-luminous-labyrinth/page-16.webp",
+        "./assets/comics/pluto-luminous-labyrinth/page-17.webp",
+        "./assets/comics/pluto-luminous-labyrinth/page-18.webp",
+        "./assets/comics/pluto-luminous-labyrinth/page-19.webp",
+        "./assets/comics/pluto-luminous-labyrinth/page-20.webp",
+        "./assets/comics/pluto-luminous-labyrinth/page-21.webp",
+        "./assets/comics/pluto-luminous-labyrinth/page-22.webp",
+        "./assets/comics/pluto-luminous-labyrinth/page-23.webp",
+        "./assets/comics/pluto-luminous-labyrinth/page-24.webp",
+        "./assets/comics/pluto-luminous-labyrinth/page-25.webp",
+        "./assets/comics/pluto-luminous-labyrinth/page-26.webp",
+        "./assets/comics/pluto-luminous-labyrinth/page-27.webp",
+        "./assets/comics/pluto-luminous-labyrinth/page-28.webp",
+        "./assets/comics/pluto-luminous-labyrinth/page-29.webp",
+        "./assets/comics/pluto-luminous-labyrinth/page-30.webp",
+        "./assets/comics/pluto-luminous-labyrinth/page-31.webp",
+        "./assets/comics/pluto-luminous-labyrinth/page-32.webp"
+      ],
+      "chapters": [
+        {
+          "title": "Cover",
+          "page": 1
+        },
+        {
+          "title": "The journey",
+          "page": 2
+        },
+        {
+          "title": "The asteroids",
+          "page": 3
+        },
+        {
+          "title": "Pluto",
+          "page": 6
+        },
+        {
+          "title": "The alien planet",
+          "page": 10
+        },
+        {
+          "title": "The asteroid station",
+          "page": 13
+        },
+        {
+          "title": "The cosmic café",
+          "page": 16
+        },
+        {
+          "title": "The Celestial Isles",
+          "page": 18
+        },
+        {
+          "title": "The Luminous Labyrinth",
+          "page": 21
+        },
+        {
+          "title": "Home base",
+          "page": 25
+        },
+        {
+          "title": "The shared dream",
+          "page": 28
+        }
+      ],
+      "stats": {
+        "totalBytes": 19866360,
+        "minBytes": 99250,
+        "maxBytes": 811646,
+        "avgBytes": 620824
+      }
+    },
+    {
+      "slug": "little-pigeon-great-stone-wall",
+      "title": "The Little Pigeon in the Great Stone Wall",
+      "subtitle": "Before He Was Admiral Pigeon · Book One",
+      "series": "Admiral Pigeon's Chronicles",
+      "seriesOrder": 7,
+      "issueLabel": "Admiral Pigeon · Book One",
+      "linkedBookKey": "admiralPigeonOne",
+      "description": "Before the command and the reputation, a young gray pigeon in an ancient cavern home learns to fly and answers an Airforce rescue.",
+      "accent": "#9ee7d2",
+      "pageCount": 52,
+      "pageWidth": 1500,
+      "pageHeight": 2250,
+      "coverThumb": "./assets/comics/little-pigeon-great-stone-wall/cover-thumb.webp",
+      "coverImage": "./assets/comics/little-pigeon-great-stone-wall/page-01.webp",
+      "pages": [
+        "./assets/comics/little-pigeon-great-stone-wall/page-01.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-02.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-03.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-04.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-05.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-06.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-07.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-08.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-09.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-10.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-11.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-12.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-13.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-14.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-15.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-16.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-17.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-18.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-19.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-20.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-21.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-22.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-23.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-24.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-25.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-26.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-27.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-28.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-29.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-30.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-31.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-32.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-33.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-34.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-35.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-36.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-37.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-38.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-39.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-40.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-41.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-42.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-43.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-44.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-45.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-46.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-47.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-48.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-49.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-50.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-51.webp",
+        "./assets/comics/little-pigeon-great-stone-wall/page-52.webp"
+      ],
+      "chapters": [
+        {
+          "title": "1. A Home with a Very Large Ceiling",
+          "page": 3
+        },
+        {
+          "title": "2. The Pigeon Who Came Back",
+          "page": 7
+        },
+        {
+          "title": "3. When the Wings Were Ready",
+          "page": 11
+        },
+        {
+          "title": "4. The Fastest Way to Be Last",
+          "page": 15
+        },
+        {
+          "title": "5. The Weight of a Bowl",
+          "page": 19
+        },
+        {
+          "title": "6. Weather at the Window",
+          "page": 23
+        },
+        {
+          "title": "7. What the Cloth Could Tell Them",
+          "page": 27
+        },
+        {
+          "title": "8. The Passage That Sang",
+          "page": 31
+        },
+        {
+          "title": "9. Fourteen at the Door",
+          "page": 35
+        },
+        {
+          "title": "10. The Long Way Home",
+          "page": 39
+        },
+        {
+          "title": "11. Breakfast for a Flock",
+          "page": 43
+        },
+        {
+          "title": "12. His Own Place in the Sky",
+          "page": 47
+        }
+      ],
+      "stats": {
+        "totalBytes": 21692798,
+        "minBytes": 99384,
+        "maxBytes": 805120,
+        "avgBytes": 417169
+      }
+    },
+    {
+      "slug": "pigeon-beyond-the-sky",
+      "title": "The Pigeon Beyond the Sky",
+      "subtitle": "Before He Was Admiral Pigeon · Book Two",
+      "series": "Admiral Pigeon's Chronicles",
+      "seriesOrder": 8,
+      "issueLabel": "Admiral Pigeon · Book Two",
+      "linkedBookKey": "admiralPigeonTwo",
+      "description": "Pigeon, Bramble, and Tiller join the Galactic Pigean Space Corps and guide a stranded convoy safely past a perilous blockade.",
+      "accent": "#8cc8ff",
+      "pageCount": 52,
+      "pageWidth": 1500,
+      "pageHeight": 2250,
+      "coverThumb": "./assets/comics/pigeon-beyond-the-sky/cover-thumb.webp",
+      "coverImage": "./assets/comics/pigeon-beyond-the-sky/page-01.webp",
+      "pages": [
+        "./assets/comics/pigeon-beyond-the-sky/page-01.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-02.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-03.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-04.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-05.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-06.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-07.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-08.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-09.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-10.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-11.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-12.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-13.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-14.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-15.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-16.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-17.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-18.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-19.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-20.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-21.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-22.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-23.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-24.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-25.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-26.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-27.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-28.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-29.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-30.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-31.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-32.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-33.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-34.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-35.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-36.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-37.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-38.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-39.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-40.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-41.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-42.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-43.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-44.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-45.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-46.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-47.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-48.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-49.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-50.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-51.webp",
+        "./assets/comics/pigeon-beyond-the-sky/page-52.webp"
+      ],
+      "chapters": [
+        {
+          "title": "Cover",
+          "page": 1
+        },
+        {
+          "title": "Chapter One: Pebble Through a Window",
+          "page": 3
+        },
+        {
+          "title": "Chapter Two: The Problem with Stopping",
+          "page": 7
+        },
+        {
+          "title": "Chapter Three: An Extremely Serious Deck",
+          "page": 11
+        },
+        {
+          "title": "Chapter Four: The Long Way Round",
+          "page": 15
+        },
+        {
+          "title": "Chapter Five: Three Ships Waiting",
+          "page": 18
+        },
+        {
+          "title": "Chapter Six: The Places Between",
+          "page": 22
+        },
+        {
+          "title": "Chapter Seven: Cargo and Courage",
+          "page": 26
+        },
+        {
+          "title": "Chapter Eight: A Very Brief Victory",
+          "page": 30
+        },
+        {
+          "title": "Chapter Nine: A Map with Everyone on It",
+          "page": 34
+        },
+        {
+          "title": "Chapter Ten: The Last Lamp",
+          "page": 38
+        },
+        {
+          "title": "Chapter Eleven: Bring Me Along",
+          "page": 42
+        },
+        {
+          "title": "Chapter Twelve: The Name on the Perch",
+          "page": 48
+        }
+      ],
+      "stats": {
+        "totalBytes": 30759172,
+        "minBytes": 99032,
+        "maxBytes": 856636,
+        "avgBytes": 591523
+      }
+    },
+    {
+      "slug": "admiral-pigeons-poop-deck",
+      "title": "Admiral of the Pigeon's Poop Deck",
+      "subtitle": "Before He Was Admiral Pigeon · Book Three",
+      "series": "Admiral Pigeon's Chronicles",
+      "seriesOrder": 9,
+      "issueLabel": "Admiral Pigeon · Book Three",
+      "linkedBookKey": "admiralPigeonThree",
+      "description": "A courageous commander, a flock of indispensable friends, and some spectacular space poop turn the Great War and earn an iconic title.",
+      "accent": "#ffd36b",
+      "pageCount": 52,
+      "pageWidth": 1500,
+      "pageHeight": 2250,
+      "coverThumb": "./assets/comics/admiral-pigeons-poop-deck/cover-thumb.webp",
+      "coverImage": "./assets/comics/admiral-pigeons-poop-deck/page-01.webp",
+      "pages": [
+        "./assets/comics/admiral-pigeons-poop-deck/page-01.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-02.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-03.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-04.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-05.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-06.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-07.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-08.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-09.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-10.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-11.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-12.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-13.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-14.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-15.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-16.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-17.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-18.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-19.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-20.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-21.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-22.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-23.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-24.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-25.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-26.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-27.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-28.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-29.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-30.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-31.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-32.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-33.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-34.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-35.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-36.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-37.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-38.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-39.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-40.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-41.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-42.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-43.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-44.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-45.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-46.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-47.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-48.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-49.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-50.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-51.webp",
+        "./assets/comics/admiral-pigeons-poop-deck/page-52.webp"
+      ],
+      "chapters": [
+        {
+          "title": "Chapter One: A Crumb on the Commander's Map",
+          "page": 3
+        },
+        {
+          "title": "Chapter Two: The Gate and the Teacup",
+          "page": 7
+        },
+        {
+          "title": "Chapter Three: A Very Clean Problem",
+          "page": 11
+        },
+        {
+          "title": "Chapter Four: The Wrong People to Rescue",
+          "page": 15
+        },
+        {
+          "title": "Chapter Five: What the Map Left Out",
+          "page": 19
+        },
+        {
+          "title": "Chapter Six: The Practice Nobody Clapped For",
+          "page": 23
+        },
+        {
+          "title": "Chapter Seven: All the Small Wings",
+          "page": 27
+        },
+        {
+          "title": "Chapter Eight: The Commander Who Wasn't There",
+          "page": 31
+        },
+        {
+          "title": "Chapter Nine: A Sky Full of Decisions",
+          "page": 35
+        },
+        {
+          "title": "Chapter Ten: The End of the Great War",
+          "page": 40
+        },
+        {
+          "title": "Chapter Eleven: An Extremely Important Poop Deck",
+          "page": 44
+        },
+        {
+          "title": "Chapter Twelve: The Little Home in the Wall",
+          "page": 48
+        }
+      ],
+      "stats": {
+        "totalBytes": 36213946,
+        "minBytes": 78364,
+        "maxBytes": 842628,
+        "avgBytes": 696422
+      }
+    },
+    {
+      "slug": "runaway-cup",
+      "title": "Captain Star Beard & Admiral Pigeon: The Runaway Cup",
+      "subtitle": "Adventures in the Prism Galaxy · Book One",
+      "series": "Admiral Pigeon's Chronicles",
+      "seriesOrder": 10,
+      "issueLabel": "Prism Galaxy · Book One",
+      "linkedBookKey": "prismGalaxy",
+      "description": "A frightened magical AI cup, a giant ancient crystal, and the first adventure that turned a young captain and Admiral Pigeon into lifelong friends.",
+      "accent": "#ff8574",
+      "pageCount": 28,
+      "pageWidth": 1500,
+      "pageHeight": 2250,
+      "coverThumb": "./assets/comics/runaway-cup/cover-thumb.webp",
+      "coverImage": "./assets/comics/runaway-cup/page-01.webp",
+      "pages": [
+        "./assets/comics/runaway-cup/page-01.webp",
+        "./assets/comics/runaway-cup/page-02.webp",
+        "./assets/comics/runaway-cup/page-03.webp",
+        "./assets/comics/runaway-cup/page-04.webp",
+        "./assets/comics/runaway-cup/page-05.webp",
+        "./assets/comics/runaway-cup/page-06.webp",
+        "./assets/comics/runaway-cup/page-07.webp",
+        "./assets/comics/runaway-cup/page-08.webp",
+        "./assets/comics/runaway-cup/page-09.webp",
+        "./assets/comics/runaway-cup/page-10.webp",
+        "./assets/comics/runaway-cup/page-11.webp",
+        "./assets/comics/runaway-cup/page-12.webp",
+        "./assets/comics/runaway-cup/page-13.webp",
+        "./assets/comics/runaway-cup/page-14.webp",
+        "./assets/comics/runaway-cup/page-15.webp",
+        "./assets/comics/runaway-cup/page-16.webp",
+        "./assets/comics/runaway-cup/page-17.webp",
+        "./assets/comics/runaway-cup/page-18.webp",
+        "./assets/comics/runaway-cup/page-19.webp",
+        "./assets/comics/runaway-cup/page-20.webp",
+        "./assets/comics/runaway-cup/page-21.webp",
+        "./assets/comics/runaway-cup/page-22.webp",
+        "./assets/comics/runaway-cup/page-23.webp",
+        "./assets/comics/runaway-cup/page-24.webp",
+        "./assets/comics/runaway-cup/page-25.webp",
+        "./assets/comics/runaway-cup/page-26.webp",
+        "./assets/comics/runaway-cup/page-27.webp",
+        "./assets/comics/runaway-cup/page-28.webp"
+      ],
+      "chapters": [
+        {
+          "title": "Front cover",
+          "page": 1
+        },
+        {
+          "title": "Title page",
+          "page": 2
+        },
+        {
+          "title": "1. A Captain with a Very Small Beard",
+          "page": 3
+        },
+        {
+          "title": "2. Three Steps and a Look Back",
+          "page": 4
+        },
+        {
+          "title": "3. The School for New Beginnings",
+          "page": 5
+        },
+        {
+          "title": "4. Everything, All at Once",
+          "page": 6
+        },
+        {
+          "title": "5. The Fastest Cup on Luma",
+          "page": 7
+        },
+        {
+          "title": "6. The Trouble with Shortcuts",
+          "page": 8
+        },
+        {
+          "title": "7. Into Crystal Cave",
+          "page": 9
+        },
+        {
+          "title": "8. A Hundred Captains Shouting",
+          "page": 10
+        },
+        {
+          "title": "9. The Oldest Crystal",
+          "page": 11
+        },
+        {
+          "title": "10. Two Explorers, One Plan",
+          "page": 12
+        },
+        {
+          "title": "11. The First Handhold",
+          "page": 13
+        },
+        {
+          "title": "12. The Admiral's Better Idea",
+          "page": 14
+        },
+        {
+          "title": "13. A Rest Above the Rainbows",
+          "page": 15
+        },
+        {
+          "title": "14. A Cup in the Crown",
+          "page": 16
+        },
+        {
+          "title": "15. The First Question",
+          "page": 17
+        },
+        {
+          "title": "16. A Place to Learn",
+          "page": 18
+        },
+        {
+          "title": "17. A Much Quieter Introduction",
+          "page": 19
+        },
+        {
+          "title": "18. The Captain's Most Precious Passenger",
+          "page": 20
+        },
+        {
+          "title": "19. Where Did the Rainbows Go?",
+          "page": 21
+        },
+        {
+          "title": "20. One Small Try",
+          "page": 22
+        },
+        {
+          "title": "21. The Way Back Together",
+          "page": 23
+        },
+        {
+          "title": "22. Pip",
+          "page": 24
+        },
+        {
+          "title": "23. The First Lesson",
+          "page": 25
+        },
+        {
+          "title": "24. Room for an Admiral",
+          "page": 26
+        },
+        {
+          "title": "About this edition",
+          "page": 27
+        },
+        {
+          "title": "Back cover",
+          "page": 28
+        }
+      ],
+      "stats": {
+        "totalBytes": 18665262,
+        "minBytes": 82084,
+        "maxBytes": 869182,
+        "avgBytes": 666616
+      }
+    }
+  ]
+}
