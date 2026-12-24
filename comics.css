@@ -456,7 +456,7 @@ body.is-comic-reading {
 }
 
 .comic-book-spread.is-outgoing.is-exiting-fade {
-    animation: comicSpreadFadeOut 240ms cubic-bezier(0.45, 0, 1, 1) forwards;
+    animation: comicSpreadFadeOut 240ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
     will-change: opacity;
 }
 
@@ -480,10 +480,22 @@ body.is-comic-reading {
     animation: comicFlipFade 200ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
+.comic-book-spread.is-current.is-crossfade-enter.flip-next {
+    animation: comicFlipNextCrossfade 240ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.comic-book-spread.is-current.is-crossfade-enter.flip-prev {
+    animation: comicFlipPrevCrossfade 240ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.comic-book-spread.is-current.is-crossfade-enter.flip-fade {
+    animation: comicFlipFadeCrossfade 200ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
 @keyframes comicFlipNext {
     0% {
-        opacity: 0;
-        transform: translate3d(12px, 0, 0) scale(0.994);
+        opacity: 0.92;
+        transform: translate3d(10px, 0, 0) scale(0.996);
     }
     100% {
         opacity: 1;
@@ -493,8 +505,8 @@ body.is-comic-reading {
 
 @keyframes comicFlipPrev {
     0% {
-        opacity: 0;
-        transform: translate3d(-12px, 0, 0) scale(0.994);
+        opacity: 0.92;
+        transform: translate3d(-10px, 0, 0) scale(0.996);
     }
     100% {
         opacity: 1;
@@ -504,8 +516,50 @@ body.is-comic-reading {
 
 @keyframes comicFlipFade {
     0% {
+        opacity: 0.92;
+        transform: scale(0.997);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes comicFlipNextCrossfade {
+    0% {
         opacity: 0;
-        transform: scale(0.996);
+        transform: translate3d(10px, 0, 0) scale(0.996);
+    }
+    55% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) scale(1);
+    }
+}
+
+@keyframes comicFlipPrevCrossfade {
+    0% {
+        opacity: 0;
+        transform: translate3d(-10px, 0, 0) scale(0.996);
+    }
+    55% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) scale(1);
+    }
+}
+
+@keyframes comicFlipFadeCrossfade {
+    0% {
+        opacity: 0;
+        transform: scale(0.997);
+    }
+    55% {
+        opacity: 1;
     }
     100% {
         opacity: 1;
@@ -517,6 +571,9 @@ body.is-comic-reading {
     0% {
         opacity: 1;
     }
+    58% {
+        opacity: 1;
+    }
     100% {
         opacity: 0;
     }
@@ -525,6 +582,7 @@ body.is-comic-reading {
 @media (prefers-reduced-motion: reduce) {
     .comic-book-viewport,
     .comic-book-spread.is-outgoing.is-exiting-fade,
+    .comic-book-spread.is-current.is-entering,
     .comic-book-spread.is-current.flip-next,
     .comic-book-spread.is-current.flip-prev,
     .comic-book-spread.is-current.flip-fade {

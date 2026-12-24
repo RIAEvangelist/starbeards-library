@@ -543,7 +543,7 @@ function commitSpreadTransition(newSpreadEl, newSlotCount, flipDirection) {
         if (existingOutgoing) existingOutgoing.remove();
         outgoingEl = existingCurrent;
         outgoingEl.removeAttribute('id');
-        outgoingEl.classList.remove('is-current', 'is-entering', 'flip-next', 'flip-prev', 'flip-fade');
+        outgoingEl.classList.remove('is-current', 'is-entering', 'is-crossfade-enter', 'flip-next', 'flip-prev', 'flip-fade');
         outgoingEl.classList.add('is-outgoing');
     } else if (existingOutgoing && existingOutgoing.childElementCount > 0) {
         // Rapid mid-transition flip: keep the already-opaque outgoing base underneath and replace only the unfinished incoming layer.
@@ -554,20 +554,26 @@ function commitSpreadTransition(newSpreadEl, newSlotCount, flipDirection) {
         // Edge case: initial entrance interrupted before settling.
         outgoingEl = existingCurrent;
         outgoingEl.removeAttribute('id');
-        outgoingEl.classList.remove('is-current', 'is-entering', 'flip-next', 'flip-prev', 'flip-fade');
+        outgoingEl.classList.remove('is-current', 'is-entering', 'is-crossfade-enter', 'flip-next', 'flip-prev', 'flip-fade');
         outgoingEl.classList.add('is-outgoing');
     } else {
         // Empty initial placeholder (#comic-book-spread): remove it cleanly before revealing first decoded spread.
         els.viewport.replaceChildren();
     }
 
+    const isShrinkingSpread = Boolean(
+        outgoingEl && outgoingEl.querySelectorAll('.comic-page-slot').length > newSlotCount
+    );
+
     if (outgoingEl) {
-        const outgoingSlots = outgoingEl.querySelectorAll('.comic-page-slot').length;
-        outgoingEl.classList.add(outgoingSlots > newSlotCount ? 'is-exiting-fade' : 'is-exiting-solid');
+        outgoingEl.classList.add(isShrinkingSpread ? 'is-exiting-fade' : 'is-exiting-solid');
     }
 
     newSpreadEl.id = 'comic-book-spread';
     newSpreadEl.classList.add('is-current', 'is-entering');
+    if (isShrinkingSpread) {
+        newSpreadEl.classList.add('is-crossfade-enter');
+    }
     if (flipDirection === 'next') {
         newSpreadEl.classList.add('flip-next');
     } else if (flipDirection === 'prev') {
@@ -579,20 +585,39 @@ function commitSpreadTransition(newSpreadEl, newSlotCount, flipDirection) {
     els.viewport.append(newSpreadEl);
     els.spread = newSpreadEl;
 
+    let incomingDone = false;
+    let outgoingDone = !isShrinkingSpread;
+
     const finalize = () => {
         if (state.transitionToken !== myTransitionToken) return;
         clearTransitionTimer();
-        newSpreadEl.classList.remove('is-entering', 'flip-next', 'flip-prev', 'flip-fade');
+        newSpreadEl.classList.remove('is-entering', 'is-crossfade-enter', 'flip-next', 'flip-prev', 'flip-fade');
         for (const oldEl of els.viewport.querySelectorAll('.comic-book-spread.is-outgoing')) {
             oldEl.remove();
         }
     };
 
-    newSpreadEl.addEventListener('animationend', (event) => {
-        if (event.target === newSpreadEl) {
+    const tryFinalize = () => {
+        if (incomingDone && outgoingDone) {
             finalize();
         }
+    };
+
+    newSpreadEl.addEventListener('animationend', (event) => {
+        if (event.target === newSpreadEl) {
+            incomingDone = true;
+            tryFinalize();
+        }
     }, { once: true });
+
+    if (isShrinkingSpread && outgoingEl) {
+        outgoingEl.addEventListener('animationend', (event) => {
+            if (event.target === outgoingEl) {
+                outgoingDone = true;
+                tryFinalize();
+            }
+        }, { once: true });
+    }
 
     state.transitionTimer = window.setTimeout(finalize, TRANSITION_CLEANUP_MS);
 }

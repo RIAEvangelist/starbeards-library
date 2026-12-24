@@ -104,8 +104,9 @@ test('comics.html, comics.css, modules/comic-reader.js, and index.html links val
     assert.ok(pkgConfig.include.includes('comics.css'));
 
     assert.match(comicsHtml, /G-1LR8S60Q5E/);
-    assert.match(comicsHtml, /<script\s+type="module"\s+src="\.\/modules\/comic-reader\.js"><\/script>/);
-    assert.match(comicsHtml, /<link\s+rel="stylesheet"\s+href="\.\/comics\.css">/);
+    assert.match(comicsHtml, /<link\s+rel="stylesheet"\s+href="\.\/styles\.css\?v=[^"]+">/);
+    assert.match(comicsHtml, /<link\s+rel="stylesheet"\s+href="\.\/comics\.css\?v=[^"]+">/);
+    assert.match(comicsHtml, /<script\s+type="module"\s+src="\.\/modules\/comic-reader\.js\?v=[^"]+"><\/script>/);
 
     const localRefs = [...comicsHtml.matchAll(/(?:src|href)="([^"]+)"/gi)]
         .map((m) => m[1])
@@ -148,11 +149,15 @@ test('comic reader implements double-buffered decode-before-swap transitions wit
     assert.match(readerJs, /renderToken/);
     assert.match(readerJs, /is-outgoing/);
     assert.match(readerJs, /is-current/);
+    assert.match(readerJs, /is-crossfade-enter/);
     assert.match(readerJs, /prefers-reduced-motion:\s*reduce/);
 
     assert.match(readerCss, /grid-area:\s*1\s*\/\s*1/);
     assert.match(readerCss, /\.comic-book-spread\.is-outgoing/);
     assert.match(readerCss, /\.comic-book-spread\.is-current\.flip-next/);
+    assert.match(readerCss, /\.comic-book-spread\.is-current\.is-crossfade-enter\.flip-next/);
+    assert.match(readerCss, /58%\s*\{\s*opacity:\s*1;\s*\}/);
+    assert.match(readerCss, /opacity:\s*0\.92;/);
     assert.match(readerCss, /@media\s*\(prefers-reduced-motion:\s*reduce\)/);
     assert.doesNotMatch(readerCss, /filter:\s*brightness\(0\.88\)/);
 });
