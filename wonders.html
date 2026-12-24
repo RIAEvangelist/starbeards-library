@@ -14,6 +14,18 @@
         import { initColorSchemeToggle } from './modules/theme.js';
         initColorSchemeToggle();
     </script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-1LR8S60Q5E"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-1LR8S60Q5E', {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false,
+      page_location: window.location.origin + window.location.pathname
+    });
+  </script>
 </head>
 <body class="is-lore">
     <main class="lore-view" id="lore-view">
