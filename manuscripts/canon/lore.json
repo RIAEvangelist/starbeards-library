@@ -25,7 +25,7 @@
       "era": "Prequel · Prism Galaxy",
       "title": "First Meeting at Starling Academy",
       "storyId": "prismGalaxy",
-      "summary": "On his first assignment as Admiral, Pigeon arrives at Starling Academy on the moon Luma just as young Captain Star Beard lands on his very first voyage. Together with Teacher Mira, they gently calm a frightened newly awakened magical AI cup who chooses the name Pip. Before departing, Star Beard invites Admiral Pigeon aboard as navigator."
+      "summary": "On his first assignment as Admiral, Pigeon arrives at Starling Academy on the moon Luma just as young Captain Star Beard lands on his very first voyage. Together with Teacher Mira, they gently calm a frightened newly awakened magical Augmented Intelligence cup who chooses the name Pip. Before departing, Star Beard invites Admiral Pigeon aboard as navigator."
     },
     {
       "era": "Juliet’s Grand Adventures",
@@ -143,9 +143,9 @@
     },
     {
       "era": "New Horizons",
-      "title": "The Expanded Crew & Herbie the AI Shuttle",
+      "title": "The Expanded Crew & Herbie the Augmented Intelligence Shuttle",
       "storyId": "",
-      "summary": "As the shared library grows into new stories, Starblaze (Blaze) steps out from behind the communicator alongside Herbie—a cheerful, self-piloting AI transport shuttle—joined by young explorers Otto and Hana, Noodle the giant goofy Great Dane who believes she is a lap dog, warm-hearted Uncle Tio (“Un Gran Abrazo!”), science-wizard E, steady Deacon, Chief Cartographer Master Mapper Geo, and Winged-Heart Sanctuary founders Warden Valen and Clara Quill."
+      "summary": "As the shared library grows into new stories, Starblaze (Blaze) steps out from behind the communicator alongside Herbie—a cheerful, self-piloting Augmented Intelligence transport shuttle—joined by young explorers Otto and Hana, Noodle the giant goofy Great Dane who believes she is a lap dog, warm-hearted Uncle Tio (“Un Gran Abrazo!”), science-wizard E, steady Deacon, Chief Cartographer Master Mapper Geo, and Winged-Heart Sanctuary founders Warden Valen and Clara Quill."
     }
   ],
   "worldsAndVessels": [
@@ -185,9 +185,9 @@
       "summary": "Each voyage preserves its own named vessel: Moonlit’s quilted Cosmic Wanderer, Sock Caper’s Starlight Wanderer, Captain Vela’s silver carrier Homeward, and the hearth freighters Apricot, Kettle, and Lantern."
     },
     {
-      "name": "Herbie — The AI Transport Shuttle",
-      "category": "AI Vessel & Character",
-      "summary": "A cheerful, retro-futuristic electric-and-starlight transport shuttle with a self-piloting AI mind—part love-bus, part cozy exploration van—capable of carrying the whole crew, Noodle’s giant pillow, and gear across planetary roads and starways."
+      "name": "Herbie — The Augmented Intelligence Transport Shuttle",
+      "category": "Augmented Intelligence Vessel & Character",
+      "summary": "A cheerful, retro-futuristic electric-and-starlight transport shuttle with a self-piloting Augmented Intelligence mind—part love-bus, part cozy exploration van—capable of carrying the whole crew, Noodle’s giant pillow, and gear across planetary roads and starways."
     },
     {
       "name": "Caramel Cove, Yose Might & The Blue Pearl",
@@ -284,7 +284,7 @@
     },
     {
       "title": "Blaze & Herbie’s Separate Identities",
-      "rule": "Starblaze (Blaze)—first heard over the communicator in The Great Galactic Sock Caper—is a warm, radiant, sharp-minded explorer and co-captain. Herbie is an independent sentient AI transport shuttle (a cosmic love-bus van) with a personality of its own, not just an inanimate prop."
+      "rule": "Starblaze (Blaze)—first heard over the communicator in The Great Galactic Sock Caper—is a warm, radiant, sharp-minded explorer and co-captain. Herbie is an independent sentient Augmented Intelligence transport shuttle (a cosmic love-bus van) with a personality of its own, not just an inanimate prop."
     },
     {
       "title": "Uni’s Magic & Limits",

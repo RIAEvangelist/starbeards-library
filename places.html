@@ -5,13 +5,39 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="color-scheme" content="light dark">
     <meta name="theme-color" content="rgb(6, 14, 43)">
-    <meta name="description" content="Explore the sanctuaries, stations, gates, harbors, and gathered communities of Starbeard’s Library.">
+    <meta name="description" content="Explore the sanctuaries, stations, gates, charging harbors, and gathered communities across the worlds of Starbeard’s Library.">
+    <link rel="canonical" href="https://starbeards-library.thewizardnexus.com/places.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Starbeard’s Library">
+    <meta property="og:title" content="Places &amp; Communities | Starbeard’s Field Guide">
+    <meta property="og:description" content="Explore the sanctuaries, stations, gates, charging harbors, and gathered communities across the worlds of Starbeard’s Library.">
+    <meta property="og:url" content="https://starbeards-library.thewizardnexus.com/places.html">
+    <meta property="og:image" content="https://starbeards-library.thewizardnexus.com/assets/social-card.png">
+    <meta property="og:image:width" content="1731">
+    <meta property="og:image:height" content="909">
+    <meta property="og:image:alt" content="Juliet, Uni, and Starbeard beneath three glowing planets in Starbeard’s Library.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Places &amp; Communities | Starbeard’s Field Guide">
+    <meta name="twitter:description" content="Explore the sanctuaries, stations, gates, charging harbors, and gathered communities across the worlds of Starbeard’s Library.">
+    <meta name="twitter:image" content="https://starbeards-library.thewizardnexus.com/assets/social-card.png">
+    <meta name="twitter:image:alt" content="Juliet, Uni, and Starbeard beneath three glowing planets in Starbeard’s Library.">
     <title>Places &amp; Communities | Starbeard’s Field Guide</title>
     <link rel="icon" href="./assets/cover.png" type="image/png">
     <link rel="stylesheet" href="./node_modules/arcane-os/runtime/arcane/css/theme.css">
     <link rel="stylesheet" href="./node_modules/arcane-os/runtime/arcane/css/primitives.css">
     <link rel="stylesheet" href="./styles.css">
     <script type="module" src="./modules/page-directory.js"></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "Places & Communities | Starbeard’s Field Guide",
+        "description": "Explore the sanctuaries, stations, gates, charging harbors, and gathered communities across the worlds of Starbeard’s Library.",
+        "url": "https://starbeards-library.thewizardnexus.com/places.html",
+        "isPartOf": { "@id": "https://starbeards-library.thewizardnexus.com/#website" },
+        "publisher": { "@type": "Organization", "name": "The Wizard Nexus", "url": "https://thewizardnexus.com/" }
+      }
+    </script>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-1LR8S60Q5E"></script>
   <script>
@@ -26,10 +52,11 @@
   </script>
 </head>
 <body class="is-characters" data-catalog-page="place">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <main class="character-view" id="character-view">
         <header class="character-bar">
             <a class="character-library-link" href="./index.html">← <span>Library</span></a>
-            <nav class="character-bar-nav" aria-label="Starbeard’s Field Guide navigation">
+            <nav class="character-bar-nav" aria-label="Primary">
                 <a class="character-nav-pill" href="./comics.html">Comics</a>
                 <a class="character-nav-pill" href="./characters.html">Characters</a>
                 <a class="character-nav-pill" href="./vessels.html">Ships &amp; Vessels</a>
@@ -41,7 +68,7 @@
                 <button class="character-theme-toggle" type="button" data-theme-toggle aria-label="Switch color theme">☀ Daylight sky</button>
             </nav>
         </header>
-        <div class="character-scroll" id="character-scroll">
+        <div class="character-scroll" id="main-content" tabindex="-1">
             <section class="character-directory" aria-labelledby="places-title">
                 <header class="lore-hero">
                     <p class="character-eyebrow">Sanctuaries, stations, harbors, landmarks &amp; crews</p>
@@ -59,6 +86,6 @@
             </section>
         </div>
     </main>
-    <p class="site-copyright"><small>© 2021</small></p>
+    <footer class="site-copyright"><small>© 2021</small></footer>
 </body>
 </html>

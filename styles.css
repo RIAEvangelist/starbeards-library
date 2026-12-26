@@ -76,6 +76,30 @@ select:focus-visible {
     white-space: nowrap;
 }
 
+.skip-link {
+    position: fixed;
+    top: 0.75rem;
+    left: 0.75rem;
+    z-index: 9999;
+    padding: 0.65rem 1.1rem;
+    border: 2px solid var(--gold-bright);
+    border-radius: 999px;
+    background: var(--night);
+    color: var(--gold-bright);
+    font-weight: 750;
+    text-decoration: none;
+    box-shadow: 0 8px 24px rgba(2, 6, 22, 0.72);
+    transform: translateY(-220%);
+    transition: transform 140ms ease;
+}
+
+.skip-link:focus,
+.skip-link:focus-visible {
+    transform: translateY(0);
+    outline: 3px solid var(--gold-bright);
+    outline-offset: 3px;
+}
+
 [hidden] {
     display: none !important;
 }
@@ -403,6 +427,7 @@ body.is-lore {
 .character-hero-art img {
     display: block;
     width: 100%;
+    height: auto;
     aspect-ratio: 1.08;
     object-fit: cover;
     object-position: 22% center;
@@ -1038,7 +1063,7 @@ body.is-lore {
     background: var(--modal-background);
 }
 
-.lore-info-card h3 {
+.lore-info-card :is(h2, h3) {
     margin: 0.2rem 0 0.6rem;
     font-family: Georgia, "Times New Roman", serif;
     font-size: 1.3rem;

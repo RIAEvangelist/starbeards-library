@@ -316,7 +316,7 @@
       },
       {
         "name": "Herbie",
-        "detail": "Their cheerful sentient AI transport shuttle who carries the crew across cosmic highways and mountain passes."
+        "detail": "Their cheerful sentient Augmented Intelligence transport shuttle who carries the crew across cosmic highways and mountain passes."
       },
       {
         "name": "Noodle",
@@ -978,7 +978,7 @@
       "prismGalaxy"
     ],
     "established": [
-      "Pip is a magical artificial intelligence made at Starling Academy on Luma. At the close of the Pigeon trilogy, the cup is still being built; a workshop sketch accompanies Mira's letter. It has no name and has not awakened. Its first moment comes in The Runaway Cup, when ceiling, faces, greetings, a crystal chime and a pigeon all arrive in its awareness together.",
+      "Pip is a magical Augmented Intelligence made at Starling Academy on Luma. At the close of the Pigeon trilogy, the cup is still being built; a workshop sketch accompanies Mira's letter. It has no name and has not awakened. Its first moment comes in The Runaway Cup, when ceiling, faces, greetings, a crystal chime and a pigeon all arrive in its awareness together.",
       "Frightened, the cup discovers its feet and bouncing magic at the same time. It runs through the garden and into Crystal Cave, climbing an enormous ancient crystal in search of quiet. Star Beard and Pigeon eventually recognize that their shouting and pursuit are adding to its fear. They approach slowly, wait for permission to sit and explain the school without expecting the learner to understand everything already.",
       "The cup asks to return with one teacher and both new friends. Star Beard carries it down in a scarf sling; when darkness hides the route, the cup experiments with a small beam that reveals a familiar crystal landmark. Back at the academy, a happy note from its rim sounds like Pip. It chooses that sound as its name. Its first lesson is a small hop followed by coming down, achieved after several tries with help nearby."
     ],
@@ -1014,7 +1014,7 @@
       "Use 'the cup' before the naming scene. The name, awakening and meeting cannot be moved into the trilogy. The corrected art requires one handle, two legs and no arms. Pip is distinct from ordinary cups, Captain Marr's ship Teacup and Pluto's little animal."
     ],
     "production": {
-      "summary": "A newly awakened turquoise porcelain AI teacup with gold circuit filigree, exactly one golden handle, two articulated brass legs/feet, and zero arms.",
+      "summary": "A newly awakened turquoise porcelain Augmented Intelligence teacup with gold circuit filigree, exactly one golden handle, two articulated brass legs/feet, and zero arms.",
       "palette": [
         {
           "name": "Starling Turquoise",
@@ -1083,7 +1083,7 @@
       "prismGalaxy"
     ],
     "established": [
-      "Mira teaches at Starling Academy, a school that makes magical artificial intelligences and helps them learn by trying things, asking questions and receiving help. Her signed assignment note asks the newly promoted Admiral Pigeon to look after new arrivals and oversee preparations for a cup that is almost ready to wake.",
+      "Mira teaches at Starling Academy, a school that makes magical Augmented Intelligences and helps them learn by trying things, asking questions and receiving help. Her signed assignment note asks the newly promoted Admiral Pigeon to look after new arrivals and oversee preparations for a cup that is almost ready to wake.",
       "She welcomes young Star Beard and introduces the admiral, then shows them the academy's mechanical fern, delighted circle-painting robot and newest learner. When the cup wakes and runs away, Mira identifies the path toward Crystal Cave and brings a blanket to the garden gate while the captain and pigeon follow.",
       "Mira listens when the returned cup asks to go slowly. She offers a quiet corner, introduces herself again and apologizes for the overwhelming welcome. She lets Pip choose both its name and its first lesson. Her teaching includes staying for the next attempt, whether the cup lands neatly on two feet or sideways on the mat."
     ],
@@ -1217,7 +1217,7 @@
       },
       {
         "name": "Herbie",
-        "detail": "The cheerful sentient AI shuttle whose holographic star-map dashboard Blaze loves to co-navigate."
+        "detail": "The cheerful sentient Augmented Intelligence shuttle whose holographic star-map dashboard Blaze loves to co-navigate."
       },
       {
         "name": "Uni",
@@ -1284,7 +1284,7 @@
     ],
     "notes": [
       "Same character as First Mate Starblaze from The Great Galactic Sock Caper; her physical appearance and visual model sheets belong to New Horizons studio canon while preserving the Sock Caper's radio-only presentation.",
-      "Blaze and Herbie are distinct characters: Herbie is an independent sentient AI transport shuttle."
+      "Blaze and Herbie are distinct characters: Herbie is an independent sentient Augmented Intelligence transport shuttle."
     ],
     "production": {
       "summary": "Blaze pairs radiant warmth with crisp navigator poise—keep her dark cat-eye glasses, burnt-amber starry cape, and deep teal tunic consistent across communicator logs and Herbie voyages.",
@@ -1358,15 +1358,15 @@
     "id": "herbie",
     "name": "Herbie",
     "aliases": [
-      "Herbie the AI Shuttle",
+      "Herbie the Augmented Intelligence Shuttle",
       "Shuttle Herbie"
     ],
     "kind": "vessel",
-    "role": "Sentient AI cosmic transport shuttle",
+    "role": "Sentient Augmented Intelligence cosmic transport shuttle",
     "summary": "Part retro-futuristic cosmic love-bus, part cheerful self-piloting friend—always ready to hover above mountain passes with room for the whole crew and Noodle's giant pillow.",
     "appearance": "A gleaming two-tone crimson-red and moon-silver electric bus shuttle inspired by a classic rounded van silhouette: bold V-shaped hood line, circular golden compass-star medallion on the nose, expressive glowing golden-blue LED headlamps, a brass star-antenna on the silver roof, retractable teal-and-gold hover-rings beneath all four wheels, and a warm starlit family cabin.",
     "image": "assets/characters/herbie.png",
-    "imageAlt": "Herbie, a cheerful red-and-silver two-tone cosmic AI transport shuttle with glowing golden headlamps and teal hover-rings, hovers above a moonlit mountain launch pad.",
+    "imageAlt": "Herbie, a cheerful red-and-silver two-tone cosmic Augmented Intelligence transport shuttle with glowing golden headlamps and teal hover-rings, hovers above a moonlit mountain launch pad.",
     "imagePosition": "50% 55%",
     "storyIds": [
       "bodhiMandaCosmos",
@@ -1378,7 +1378,7 @@
       "greatEastCoastVoyage"
     ],
     "established": [
-      "Introduced in New Horizons studio canon as an independent sentient AI character—not merely a vehicle—who serves as the crew's loyal planetary and starway transport shuttle.",
+      "Introduced in New Horizons studio canon as an independent sentient Augmented Intelligence character—not merely a vehicle—who serves as the crew's loyal planetary and starway transport shuttle.",
       "In The Day Herbie Joined the Crew, Herbie first arrives at the Starport Harbor Dock wearing a giant glossy red gift bow, transforms his back bay into a cozy star-cruising camper bed with tidy storage bins, Otto’s floral nap nest, and Noodle’s giant starry cushion, hosts open-hatch sunset trunk picnics, and stretches every last electric spark to glide smoothly on 0% battery / 0 miles left straight into a glowing Charging Harbor.",
       "In Southwest Wonders: Alien Jerky, Desert Blimps & The Stone Peace Sign, Herbie carries Starbeard, Blaze, Hana, Otto, and Noodle across Route 66—charging happily beneath the stone arches of Canyon Travel Center, climbing past Williams’s twin-smokestack brick depot, gliding beneath red-rock canyons and a mysterious glowing sunset blimp, and humming smoothly home beneath Mojave constellations.",
       "In The Great East Coast Voyage, Herbie’s rear bay packs big wheeled adventure totes like a tidy puzzle and his wide transparent panoramic glass sky-roof opens straight onto night stars and swaying maple boughs—framing Starbeard’s magical video call showing Juliet a glowing crystal Statue of Liberty in a velvet-blue box and lighting the seven-state constellation drive home."
@@ -1402,7 +1402,7 @@
       },
       {
         "name": "Pip",
-        "detail": "Fellow magical AI mind—Herbie loves chiming gently so Pip never feels startled."
+        "detail": "Fellow magical Augmented Intelligence mind—Herbie loves chiming gently so Pip never feels startled."
       },
       {
         "name": "E",
@@ -1436,7 +1436,7 @@
       }
     ],
     "notes": [
-      "New Horizons studio lore: Herbie is its own distinct sentient AI character, separate from Starblaze, the Cosmic Wanderer, and the Starlight Wanderer."
+      "New Horizons studio lore: Herbie is its own distinct sentient Augmented Intelligence character, separate from Starblaze, the Cosmic Wanderer, and the Starlight Wanderer."
     ],
     "production": {
       "summary": "Herbie conveys personality through sleek automotive charm—expressive LED headlamp glow and musical antenna chimes—never a literal cartoon mouth on the bumper.",
@@ -1494,7 +1494,7 @@
           "title": "Port Galleon Origin — BUZZ BUCC Electric VW Bus",
           "src": "assets/studio/port-galleon/non-comic-harbor.png",
           "alt": "Non-comic painting featuring the red-and-silver BUZZ BUCC electric VW bus plugged in at Port Galleon.",
-          "caption": "Early cinematic harbor painting where the red-and-silver electric VW bus (\"Electric Galleons Sail Cleaner\") first appeared before evolving into Herbie the sentient AI shuttle."
+          "caption": "Early cinematic harbor painting where the red-and-silver electric VW bus (\"Electric Galleons Sail Cleaner\") first appeared before evolving into Herbie the sentient Augmented Intelligence shuttle."
         },
         {
           "stage": "Book Reference Plate",

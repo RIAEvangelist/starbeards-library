@@ -5,13 +5,39 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="color-scheme" content="light dark">
     <meta name="theme-color" content="rgb(6, 14, 43)">
-    <meta name="description" content="Complete Studio Art Bible, model sheets, book reference plates, and canonical color palettes across every character, ship, plant, place, and planet in Starbeard’s Library.">
+    <meta name="description" content="Complete Studio Art Bible, turnaround model sheets, book reference plates, and canonical color palettes for Starbeard’s Library.">
+    <link rel="canonical" href="https://starbeards-library.thewizardnexus.com/art-bible.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Starbeard’s Library">
+    <meta property="og:title" content="Studio Art Bible | Starbeard’s Library">
+    <meta property="og:description" content="Complete Studio Art Bible, turnaround model sheets, book reference plates, and canonical color palettes for Starbeard’s Library.">
+    <meta property="og:url" content="https://starbeards-library.thewizardnexus.com/art-bible.html">
+    <meta property="og:image" content="https://starbeards-library.thewizardnexus.com/assets/social-card.png">
+    <meta property="og:image:width" content="1731">
+    <meta property="og:image:height" content="909">
+    <meta property="og:image:alt" content="Juliet, Uni, and Starbeard beneath three glowing planets in Starbeard’s Library.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Studio Art Bible | Starbeard’s Library">
+    <meta name="twitter:description" content="Complete Studio Art Bible, turnaround model sheets, book reference plates, and canonical color palettes for Starbeard’s Library.">
+    <meta name="twitter:image" content="https://starbeards-library.thewizardnexus.com/assets/social-card.png">
+    <meta name="twitter:image:alt" content="Juliet, Uni, and Starbeard beneath three glowing planets in Starbeard’s Library.">
     <title>Studio Art Bible | Starbeard’s Library</title>
     <link rel="icon" href="./assets/cover.png" type="image/png">
     <link rel="stylesheet" href="./node_modules/arcane-os/runtime/arcane/css/theme.css">
     <link rel="stylesheet" href="./node_modules/arcane-os/runtime/arcane/css/primitives.css">
     <link rel="stylesheet" href="./styles.css">
     <script type="module" src="./modules/page-art-bible.js"></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "Studio Art Bible | Starbeard’s Library",
+        "description": "Complete Studio Art Bible, turnaround model sheets, book reference plates, and canonical color palettes for Starbeard’s Library.",
+        "url": "https://starbeards-library.thewizardnexus.com/art-bible.html",
+        "isPartOf": { "@id": "https://starbeards-library.thewizardnexus.com/#website" },
+        "publisher": { "@type": "Organization", "name": "The Wizard Nexus", "url": "https://thewizardnexus.com/" }
+      }
+    </script>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-1LR8S60Q5E"></script>
   <script>
@@ -26,10 +52,11 @@
   </script>
 </head>
 <body class="is-lore">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <main class="lore-view" id="lore-view">
         <header class="character-bar">
             <a class="character-library-link" href="./index.html">← <span>Library</span></a>
-            <nav class="character-bar-nav" aria-label="Starbeard’s Library navigation">
+            <nav class="character-bar-nav" aria-label="Primary">
                 <a class="character-nav-pill" href="./comics.html">Comics</a>
                 <a class="character-nav-pill" href="./characters.html">Characters</a>
                 <a class="character-nav-pill" href="./vessels.html">Ships &amp; Vessels</a>
@@ -41,7 +68,7 @@
                 <button class="character-theme-toggle" type="button" data-theme-toggle aria-label="Switch color theme">☀ Daylight sky</button>
             </nav>
         </header>
-        <div class="lore-scroll" id="lore-scroll">
+        <div class="lore-scroll" id="main-content" tabindex="-1">
             <div class="lore-content">
                 <header class="lore-hero">
                     <p class="character-eyebrow">Every character, ship, plant, place &amp; planet — palettes &amp; plates</p>
@@ -70,6 +97,6 @@
             </div>
         </div>
     </main>
-    <p class="site-copyright"><small>© 2021</small></p>
+    <footer class="site-copyright"><small>© 2021</small></footer>
 </body>
 </html>

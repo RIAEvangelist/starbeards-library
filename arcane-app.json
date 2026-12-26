@@ -27,6 +27,8 @@
       "modules",
       "places.html",
       "plants.html",
+      "robots.txt",
+      "sitemap.xml",
       "speech-consumer.mjs",
       "styles.css",
       "vessels.html",

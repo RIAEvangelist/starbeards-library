@@ -5,6 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="color-scheme" content="light dark">
     <meta name="theme-color" content="rgb(6, 14, 43)">
+    <meta name="description" content="Navigate the dedicated atlas of plants, places, planets, cosmos, and starships across the illustrated universe of Starbeard’s Library.">
+    <link rel="canonical" href="https://starbeards-library.thewizardnexus.com/wonders.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Starbeard’s Library">
+    <meta property="og:title" content="Universe Atlas | Starbeard’s Field Guide">
+    <meta property="og:description" content="Navigate the dedicated atlas of plants, places, planets, cosmos, and starships across the illustrated universe of Starbeard’s Library.">
+    <meta property="og:url" content="https://starbeards-library.thewizardnexus.com/wonders.html">
+    <meta property="og:image" content="https://starbeards-library.thewizardnexus.com/assets/social-card.png">
+    <meta property="og:image:width" content="1731">
+    <meta property="og:image:height" content="909">
+    <meta property="og:image:alt" content="Juliet, Uni, and Starbeard beneath three glowing planets in Starbeard’s Library.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Universe Atlas | Starbeard’s Field Guide">
+    <meta name="twitter:description" content="Navigate the dedicated atlas of plants, places, planets, cosmos, and starships across the illustrated universe of Starbeard’s Library.">
+    <meta name="twitter:image" content="https://starbeards-library.thewizardnexus.com/assets/social-card.png">
+    <meta name="twitter:image:alt" content="Juliet, Uni, and Starbeard beneath three glowing planets in Starbeard’s Library.">
     <title>Universe Atlas | Starbeard’s Field Guide</title>
     <link rel="icon" href="./assets/cover.png" type="image/png">
     <link rel="stylesheet" href="./node_modules/arcane-os/runtime/arcane/css/theme.css">
@@ -13,6 +29,17 @@
     <script type="module">
         import { initColorSchemeToggle } from './modules/theme.js';
         initColorSchemeToggle();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "Universe Atlas | Starbeard’s Field Guide",
+        "description": "Navigate the dedicated atlas of plants, places, planets, cosmos, and starships across the illustrated universe of Starbeard’s Library.",
+        "url": "https://starbeards-library.thewizardnexus.com/wonders.html",
+        "isPartOf": { "@id": "https://starbeards-library.thewizardnexus.com/#website" },
+        "publisher": { "@type": "Organization", "name": "The Wizard Nexus", "url": "https://thewizardnexus.com/" }
+      }
     </script>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-1LR8S60Q5E"></script>
@@ -28,10 +55,11 @@
   </script>
 </head>
 <body class="is-lore">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <main class="lore-view" id="lore-view">
         <header class="character-bar">
             <a class="character-library-link" href="./index.html">← <span>Library</span></a>
-            <nav class="character-bar-nav" aria-label="Starbeard’s Field Guide navigation">
+            <nav class="character-bar-nav" aria-label="Primary">
                 <a class="character-nav-pill" href="./comics.html">Comics</a>
                 <a class="character-nav-pill" href="./characters.html">Characters</a>
                 <a class="character-nav-pill" href="./vessels.html">Ships &amp; Vessels</a>
@@ -43,7 +71,7 @@
                 <button class="character-theme-toggle" type="button" data-theme-toggle aria-label="Switch color theme">☀ Daylight sky</button>
             </nav>
         </header>
-        <div class="lore-scroll">
+        <div class="lore-scroll" id="main-content" tabindex="-1">
             <div class="lore-content">
                 <header class="lore-hero">
                     <p class="character-eyebrow">Starbeard’s Library · Dedicated Atlas Sections</p>
@@ -53,25 +81,25 @@
                 <div class="lore-cards-grid">
                     <article class="lore-info-card">
                         <p class="character-eyebrow">10 botanical profiles</p>
-                        <h3>Plants &amp; Cosmic Flora</h3>
+                        <h2>Plants &amp; Cosmic Flora</h2>
                         <p>Bubble trees, humming seeds, bell flowers, chiming sugar trees, singing cacti, moonlit blossoms, and mechanical ferns.</p>
                         <a class="character-text-link" href="./plants.html">Open Plants &amp; Flora →</a>
                     </article>
                     <article class="lore-info-card">
                         <p class="character-eyebrow">18 landmarks &amp; crews</p>
-                        <h3>Places &amp; Communities</h3>
+                        <h2>Places &amp; Communities</h2>
                         <p>Old Wing Cavern, Bellflower Gate, Starling Academy, Cosmic Café, Luminous Labyrinth, Caramel Cove’s Charging Harbors, Winged-Heart Sanctuary, and gathered crews.</p>
                         <a class="character-text-link" href="./places.html">Open Places &amp; Communities →</a>
                     </article>
                     <article class="lore-info-card">
                         <p class="character-eyebrow">16 planetary &amp; cosmic profiles</p>
-                        <h3>Planets &amp; Galactic Wonders</h3>
+                        <h2>Planets &amp; Galactic Wonders</h2>
                         <p>Tumble-Turn, Luma Bloom, Naptune, Rosegold Ring, Sprinkle Belt, Moonlit Blossom Planet, Pebble, Luma, Pluto’s caverns, and the Warm Underwear Wormhole.</p>
                         <a class="character-text-link" href="./cosmos.html">Open Planets &amp; Cosmos →</a>
                     </article>
                     <article class="lore-info-card">
                         <p class="character-eyebrow">7 starships &amp; shuttles</p>
-                        <h3>Ships &amp; Vessels</h3>
+                        <h2>Ships &amp; Vessels</h2>
                         <p>Herbie, The Blue Pearl, The Golden Whale, Cosmic Wanderer, Starlight Wanderer, Homeward, and the Hearth Convoy ships.</p>
                         <a class="character-text-link" href="./vessels.html">Open Ships &amp; Vessels →</a>
                     </article>
@@ -79,6 +107,6 @@
             </div>
         </div>
     </main>
-    <p class="site-copyright"><small>© 2021</small></p>
+    <footer class="site-copyright"><small>© 2021</small></footer>
 </body>
 </html>
