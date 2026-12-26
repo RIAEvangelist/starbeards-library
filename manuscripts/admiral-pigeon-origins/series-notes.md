@@ -55,7 +55,7 @@ Each of the thirty-nine reader pages has its own illustration under `assets/admi
 
 ### Ending at the next story's doorstep
 
-Book Three resolves the battle, the award, and a return to the little family home before its short final coda. The new assignment is to **Starling Academy**, on the moon **Luma** in the **Prism Galaxy**, to look after new arrivals and oversee preparations for a magical artificial intelligence in a turquoise cup. The cup is **still being built**, with gold circuit filigree, one golden handle, two brass legs, and no arms.
+Book Three resolves the battle, the award, and a return to the little family home before its short final coda. The new assignment is to **Starling Academy**, on the moon **Luma** in the **Prism Galaxy**, to look after new arrivals and oversee preparations for a magical Augmented Intelligence in a turquoise cup. The cup is **still being built**, with gold circuit filigree, one golden handle, two brass legs, and no arms.
 
 The cup has no name yet and does not wake in this trilogy. In **The Runaway Cup**, it wakes, becomes frightened, is helped home, and only then chooses **Pip** as its name. **Teacher Mira** can sign the assignment letter. Pigeon and young **Captain Star Beard** have not met. Their first meeting, the captain's first voyage in his unnamed secondhand blue-and-brass ship, and their joint cup rescue belong to that following book. Keep those discoveries intact.
 

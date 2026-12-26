@@ -53,7 +53,7 @@ Sensei, the Lumi elder and the cosmic elder remain three separate figures. Pluto
 - Golden dream seed, humming seed and three-petaled porch starflower are separate things. Naptune's moon is awake before the dream seed returns. The starflower has exactly three petals even where an older image differs.
 - The family cloth records routes, and current weather knowledge can correct an old route. It never guarantees rescue by itself.
 - Space flight bubbles provide air and thrusters. Nib's fictional splat pods combine pigeon poop and stardew gel to obscure external viewing lenses temporarily. They do not disable engines or navigation instruments. Opponents adapt, and the convoy rescue does not instantly end the war.
-- Pip's golden circuits help it think, and magic helps it act. Fear causes early uncontrolled hopping; practiced control emerges gradually. Being an artificial intelligence does not remove its need for patient teaching.
+- Pip's golden circuits help it think, and magic helps it act. Fear causes early uncontrolled hopping; practiced control emerges gradually. Being an Augmented Intelligence does not remove its need for patient teaching.
 - The Heart of the Isles is a glowing sphere in Pluto's manuscript; older heart-shaped artwork does not change that description. Memory imagery should depict the established journey rather than add undocumented lion, fairy or dragon encounters.
 - The cosmic elder's tiny stars are gifts within the shared dream; waking powers are unestablished.
 - The Sock Thief is reported in conversation and absent from the present investigation. “Static Cling” is a joke. A missing sock does not establish an actual new theft.

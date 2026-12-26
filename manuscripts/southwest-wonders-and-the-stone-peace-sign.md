@@ -2,7 +2,7 @@
 
 ## Book Six: Southwest Wonders — Alien Jerky, Desert Blimps & The Stone Peace Sign
 
-A long picture-book road adventure following Starbeard, Starblaze (Blaze), Hana, Otto, and giant Great Dane Noodle aboard sentient AI shuttle Herbie across Route 66 and the desert Southwest—from the World’s Tallest Thermometer in Baker and the neon Alien Fresh Jerky outpost to golden Route 66 tepees, cozy Thanksgiving in pine-scented Williams, towering red-rock canyons, a mysterious glowing blimp drifting across sunset clouds, and a still desert canyon lake at dusk where Blaze cradles a delicate white wildflower beside a giant stone peace sign built together on the shore.
+A long picture-book road adventure following Starbeard, Starblaze (Blaze), Hana, Otto, and giant Great Dane Noodle aboard sentient Augmented Intelligence shuttle Herbie across Route 66 and the desert Southwest—from the World’s Tallest Thermometer in Baker and the neon Alien Fresh Jerky outpost to golden Route 66 tepees, cozy Thanksgiving in pine-scented Williams, towering red-rock canyons, a mysterious glowing blimp drifting across sunset clouds, and a still desert canyon lake at dusk where Blaze cradles a delicate white wildflower beside a giant stone peace sign built together on the shore.
 
 ---
 

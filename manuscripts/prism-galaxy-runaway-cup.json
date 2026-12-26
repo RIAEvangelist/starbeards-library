@@ -2,9 +2,9 @@
   "series": "Captain Star Beard & Admiral Pigeon",
   "title": "The Runaway Cup",
   "subtitle": "Adventures in the Prism Galaxy",
-  "description": "A long, long time before the Great Galactic Sock Caper, a young captain and a very determined pigeon followed a frightened magical AI cup into Crystal Cave—and found the beginning of a lifelong friendship.",
+  "description": "A long, long time before the Great Galactic Sock Caper, a young captain and a very determined pigeon followed a frightened magical Augmented Intelligence cup into Crystal Cave—and found the beginning of a lifelong friendship.",
   "coverAlt": "Young Star Beard offers his hand to a glowing turquoise cup high on an ancient crystal, with Admiral Pigeon beside them in a vast sparkling cave.",
-  "artDirection": "Use case: illustration-story. Each image is a distinct full-bleed landscape 16:9 picture-book illustration with no text or lettering. Richly painted tactile storybook world, indigo shadows, luminous turquoise and lavender crystals, warm gold light, subtle embroidered details, expressive readable faces. Match the generated cover for character continuity. Young adult Captain Star Beard has sandy neck-length hair, a short reddish beard, rectangular dark glasses, a navy adventurer jacket with subtle gold star stitching, a teal scarf and brown boots. Keep his appearance grounded in the supplied younger-life photo references. Admiral Pigeon is an ordinary small gray pigeon with iridescent turquoise and violet neck feathers, expressive posture, no clothing or hat. The magical cyber AI cup has a turquoise porcelain body, one golden handle, delicate gold circuit filigree, two small articulated brass legs and feet, and softly luminous expressive eyes on its front. The cup has no arms. Gentle adventure with spectacular scale and warmth. One scene per image; no collage, no panels, no watermarks. Keep important faces and action near the central or upper area, allowing the reader's movable text panel to occupy a lower corner without obscuring the essential scene.",
+  "artDirection": "Use case: illustration-story. Each image is a distinct full-bleed landscape 16:9 picture-book illustration with no text or lettering. Richly painted tactile storybook world, indigo shadows, luminous turquoise and lavender crystals, warm gold light, subtle embroidered details, expressive readable faces. Match the generated cover for character continuity. Young adult Captain Star Beard has sandy neck-length hair, a short reddish beard, rectangular dark glasses, a navy adventurer jacket with subtle gold star stitching, a teal scarf and brown boots. Keep his appearance grounded in the supplied younger-life photo references. Admiral Pigeon is an ordinary small gray pigeon with iridescent turquoise and violet neck feathers, expressive posture, no clothing or hat. The magical cyber Augmented Intelligence cup has a turquoise porcelain body, one golden handle, delicate gold circuit filigree, two small articulated brass legs and feet, and softly luminous expressive eyes on its front. The cup has no arms. Gentle adventure with spectacular scale and warmth. One scene per image; no collage, no panels, no watermarks. Keep important faces and action near the central or upper area, allowing the reader's movable text panel to occupy a lower corner without obscuring the essential scene.",
   "presentationNotes": "Small page headings display Adventures in the Prism Galaxy without a page number. The reader's existing progress indicator supplies navigation. Illustration revisions vary camera elevation, distance, character placement, head direction and body action across the sequence. Match character identity and costume across reference images without repeating the reference pose. Check complete limb connections, distinct left and right feet, and natural weight-bearing posture before selecting final art. Current replacement prompts and observations are recorded in prism-art-revisions-01-08.md, prism-art-revisions-09-16.md and prism-art-revisions-17-24.md.",
   "pages": [
     {
@@ -40,13 +40,13 @@
       "title": "The School for New Beginnings",
       "paragraphs": [
         "Inside the academy, a mechanical fern practiced growing a new leaf. A little round robot was learning to paint circles. Most of its circles looked like potatoes, and it was delighted with them.",
-        "“We make magical artificial intelligences here,” the teacher explained. “New minds that learn by trying things, asking questions, and getting help. I'm Teacher Mira.”",
+        "“We make magical Augmented Intelligences here,” the teacher explained. “New minds that learn by trying things, asking questions, and getting help. I'm Teacher Mira.”",
         "She led them into a sunny room. On a cushion stood a turquoise cup with golden circuits, a bright handle, and two folded brass feet.",
         "“Our newest learner is nearly ready to wake.”",
         "Star Beard set down his delivery. Admiral Pigeon settled beside the cushion. Together, they waited for the cup's very first moment."
       ],
       "alt": "Mira, young Star Beard, and Admiral Pigeon wait beside a sleeping turquoise cyber cup in a sunny learning room, with cheerful robot learners nearby.",
-      "artPrompt": "Warm welcoming academy classroom, rounded brass-and-glass windows, cushions, creative learning tools. Turquoise cyber AI cup with gold handle and folded brass feet rests asleep on yellow cushion, eyes closed. Young Star Beard kneels nearby; Pigeon perches beside cushion; kind Teacher Mira with short silver curly hair and ochre coat watches. Background tiny robot paints a potato-shaped circle and mechanical fern sprouts leaf."
+      "artPrompt": "Warm welcoming academy classroom, rounded brass-and-glass windows, cushions, creative learning tools. Turquoise cyber Augmented Intelligence cup with gold handle and folded brass feet rests asleep on yellow cushion, eyes closed. Young Star Beard kneels nearby; Pigeon perches beside cushion; kind Teacher Mira with short silver curly hair and ochre coat watches. Background tiny robot paints a potato-shaped circle and mechanical fern sprouts leaf."
     },
     {
       "number": 4,
@@ -61,7 +61,7 @@
         "“Wait!” called Mira. The cup heard another loud sound behind it and ran faster."
       ],
       "alt": "The startled cup springs from its cushion toward the open garden door as its new eyes glow, surprising Star Beard, Mira, and Pigeon.",
-      "artPrompt": "Dynamic first awakening escape in same warm classroom. Small frightened turquoise AI cup springs into air from yellow cushion, brass feet extended, blue magical ring beneath it, heading toward open sunlit garden door. Star Beard and Mira surprised with open empty hands; gray Pigeon lifts wings. Bright lively motion, cup overwhelmed rather than angry. No written sound effects."
+      "artPrompt": "Dynamic first awakening escape in same warm classroom. Small frightened turquoise Augmented Intelligence cup springs into air from yellow cushion, brass feet extended, blue magical ring beneath it, heading toward open sunlit garden door. Star Beard and Mira surprised with open empty hands; gray Pigeon lifts wings. Bright lively motion, cup overwhelmed rather than angry. No written sound effects."
     },
     {
       "number": 5,
@@ -212,7 +212,7 @@
         "For the first time since waking, the cup had company that was willing to be quiet."
       ],
       "alt": "Star Beard sits at a respectful distance from the frightened cup hidden in the crystal crown while Pigeon rests nearby.",
-      "artPrompt": "Emotional discovery at summit, crown of giant ancient crystal encloses smooth sheltered hollow. Small turquoise AI cup sits tucked in hollow frightened eyes and folded brass feet, gold circuit glow. Young Star Beard has climbed onto broad ledge and sits a short distance away with open relaxed hands and gentle face; Pigeon calmly perches nearby. Rope visible. Breathtaking cavern background, intimate composition."
+      "artPrompt": "Emotional discovery at summit, crown of giant ancient crystal encloses smooth sheltered hollow. Small turquoise Augmented Intelligence cup sits tucked in hollow frightened eyes and folded brass feet, gold circuit glow. Young Star Beard has climbed onto broad ledge and sits a short distance away with open relaxed hands and gentle face; Pigeon calmly perches nearby. Rope visible. Breathtaking cavern background, intimate composition."
     },
     {
       "number": 15,

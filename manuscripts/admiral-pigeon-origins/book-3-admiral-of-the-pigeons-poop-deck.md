@@ -952,7 +952,7 @@ The next morning, a letter awaited him.
 
 It bore the mark of Starling Academy, on the moon Luma in the Prism Galaxy. His first assignment as admiral was ready.
 
-Teacher Mira had added a note beneath the formal arrangements. The academy created and taught magical artificial intelligences, and it was preparing a new arrival who would live in a cup. She hoped Pigeon would oversee the preparations and help look after the academy's newcomers.
+Teacher Mira had added a note beneath the formal arrangements. The academy created and taught magical Augmented Intelligences, and it was preparing a new arrival who would live in a cup. She hoped Pigeon would oversee the preparations and help look after the academy's newcomers.
 
 Enclosed was a drawing from the workshop.
 

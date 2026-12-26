@@ -22,6 +22,8 @@ const lightboxCaption = document.querySelector('#art-lightbox-caption');
 const lightboxStage = document.querySelector('#art-lightbox-stage');
 const lightboxClose = document.querySelector('#art-lightbox-close');
 
+const LIGHTBOX_PLACEHOLDER = 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
+
 function openLightbox(sheet) {
     if (!lightbox || !lightboxImage) return;
     lightboxImage.src = sheet.src;
@@ -43,6 +45,12 @@ if (lightbox && lightboxClose) {
     });
     lightbox.addEventListener('click', function backdropClose(event) {
         if (event.target === lightbox) lightbox.close();
+    });
+    lightbox.addEventListener('close', function resetLightbox() {
+        if (lightboxImage) {
+            lightboxImage.src = LIGHTBOX_PLACEHOLDER;
+            lightboxImage.alt = '';
+        }
     });
 }
 

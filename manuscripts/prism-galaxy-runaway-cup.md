@@ -36,7 +36,7 @@ The admiral puffed out his chest. Star Beard glanced at his crooked star and sto
 
 Inside the academy, a mechanical fern practiced growing a new leaf. A little round robot was learning to paint circles. Most of its circles looked like potatoes, and it was delighted with them.
 
-“We make magical artificial intelligences here,” the teacher explained. “New minds that learn by trying things, asking questions, and getting help. I'm Teacher Mira.”
+“We make magical Augmented Intelligences here,” the teacher explained. “New minds that learn by trying things, asking questions, and getting help. I'm Teacher Mira.”
 
 She led them into a sunny room. On a cushion stood a turquoise cup with golden circuits, a bright handle, and two folded brass feet.
 
